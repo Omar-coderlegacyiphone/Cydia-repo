@@ -43,10 +43,10 @@ Architecture: iphoneos-arm
 Maintainer: Thr0wback
 Depends: firmware (>= 4.0)
 Filename: debs/thr0wback_0.1.11_iphoneos-arm.deb
-Size: 7268
-MD5sum: cbca4cda2959c0a57d689355d5b0b757
-SHA1: 14957d90d2199248771c819a1a60cc10cadf8d46
-SHA256: ef5b4f347eb1d449dc1be6264fde208eaed369bbda7f92cc9b721cb29189f230
+Size: 19336
+MD5sum: 500a7256ff6a541614571594f816c04f
+SHA1: 9994cffaf10e768bb1ea41a9c5177183c1a16429
+SHA256: ee2721c5e6bc47e10a4c44dab033397cb75cd855661ae63e4199dbea4c0309b0
 Section: Experimental_(May_Brick_Device)
 Priority: optional
 Homepage: https://github.com/Omar-coderlegacyiphone/thr0wback
