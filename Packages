@@ -88,6 +88,23 @@ Description: Standalone Thr0wback setup-screen app (UIWebView wrapper around the
 Author: User
 Name: Thr0wback
 
+Package: com.throwback.app
+Version: 1.5
+Architecture: iphoneos-arm
+Maintainer: User
+Installed-Size: 88
+Depends: firmware (>= 4.0)
+Filename: debs/com.throwback.app_1.5_iphoneos-arm.deb
+Size: 13004
+MD5sum: 572cc7411cdbe7d1021949da29132dbf
+SHA1: a4da585458a0f41538e8c5af37308170f81ac05e
+SHA256: 5144fe91c8bf50760bca24d31c82a35eb782f9a58646fa53f1b7e9e9c71b46f1
+Section: Applications
+Priority: optional
+Description: Standalone Thr0wback setup-screen app (UIWebView wrapper around the JailbreakMe-slider-based HTML).
+Author: User
+Name: Thr0wback
+
 Package: uk.invoxiplaygames.checkmatestore
 Version: 1.0.1
 Architecture: iphoneos-arm
