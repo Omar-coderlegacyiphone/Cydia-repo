@@ -16,34 +16,6 @@ Author: Requis, Electimon
 Depiction: http://cydia.skyglow.es/depictions/com.skyglow.weatherx/depictions/index.html
 Name: Weather & Stocks
 
-Package: com.thr0wback.app
-Version: 1.0.0
-Architecture: iphoneos-arm
-Maintainer: thr0wback Dev <dev@thr0wback.local>
-Filename: debs/com.thr0wback.all-in-one_1.0.0_iphoneos-arm.deb
-Size: 3932
-MD5sum: d9e73aa3626c332ed9e32f8f9865f589
-SHA1: e30e3e2a343d3b6cb8cc70e8322ba3d1c76b2fad
-SHA256: af22f5156866b0ed4ce0c5fb89d928a4bf36ee151af1fd579d8d26fc68b8c50d
-Section: Experimental_(May_Brick_Device)
-Priority: optional
-Description: Welcome to thr0wback classic slide-to-boot screen for iOS 1-6.
-Name: thr0wback
-
-Package: com.thr0wback.app
-Version: 1.0.1
-Architecture: iphoneos-arm
-Maintainer: thr0wback Dev <dev@thr0wback.local>
-Filename: debs/com.thr0wback.all-in-one_1.0.1_iphoneos-arm.deb
-Size: 3882
-MD5sum: 1955c60f496de2c0061c8a8387874305
-SHA1: ce213493ceaffd86f48185ae6c74853fe3a5e064
-SHA256: 2624bf52a2b808f15e9e38ee2e96a2b4667353a5651a2f7e7771f75520222be3
-Section: Experimental_(May_Brick_Device)
-Priority: optional
-Description: Welcome to thr0wback classic slide-to-boot screen for iOS 1-6.
-Name: thr0wback
-
 Package: com.thr0wback.booter
 Version: 0.1.10
 Architecture: iphoneos-arm
@@ -81,38 +53,6 @@ Priority: optional
 Description: Standalone Thr0wback setup-screen app (UIWebView wrapper around the JailbreakMe-slider-based HTML).
 Author: User
 Name: Thr0wback
-
-Package: com.throwback.setup
-Version: 1.0
-Architecture: iphoneos-arm
-Maintainer: User
-Depends: firmware (>= 1.0)
-Filename: debs/thr0wback-setup_1.0_iphoneos-arm.deb
-Size: 4078
-MD5sum: 002ebda439ead32678138cb9b3311be2
-SHA1: db98ef04b8a9daa0d9149abd835cbe04e0f50a01
-SHA256: 6d9ae3c2f25e188d544746669066165dfc34be883e970759260b4efa9330ceaf
-Section: Experimental_(May_Brick_Device)
-Priority: optional
-Description: iOS era "slide to downgrade" setup screen replica (HTML), built on the JailbreakMe 3.0 slider UI assets.
-Author: User
-Name: Thr0wback Setup Screen
-
-Package: com.throwback.setup
-Version: 1.1
-Architecture: iphoneos-arm
-Maintainer: User
-Depends: firmware (>= 1.0)
-Filename: debs/thr0wback-setup_1.1_iphoneos-arm.deb
-Size: 6168
-MD5sum: 4aece2500b12b42bcd68ac1cc8c17e17
-SHA1: f59e4729a2f979057632eeefa482818a1bce12d3
-SHA256: 19d10271e06961d2b51ea564554cb86f5462838e5341a29acdc0e76f5c7c3043
-Section: Experimental_(May_Brick_Device)
-Priority: optional
-Description: iOS era "slide to downgrade" setup screen replica, installed as a home-screen WebClip (built on the JailbreakMe 3.0 slider UI assets).
-Author: User
-Name: Thr0wback Setup Screen
 
 Package: uk.invoxiplaygames.checkmatestore
 Version: 1.0.1
