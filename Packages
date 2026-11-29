@@ -37,6 +37,27 @@ Description: Boot an older iOS as a second OS on a jailbroken 32-bit iPhone (exp
 Author: Thr0wback
 Name: Thr0wback
 
+Package: com.thr0wback.booter
+Version: 0.1.11
+Architecture: iphoneos-arm
+Maintainer: Thr0wback
+Depends: firmware (>= 4.0)
+Filename: debs/thr0wback_0.1.11_iphoneos-arm.deb
+Size: 7268
+MD5sum: cbca4cda2959c0a57d689355d5b0b757
+SHA1: 14957d90d2199248771c819a1a60cc10cadf8d46
+SHA256: ef5b4f347eb1d449dc1be6264fde208eaed369bbda7f92cc9b721cb29189f230
+Section: Experimental_(May_Brick_Device)
+Priority: optional
+Homepage: https://github.com/Omar-coderlegacyiphone/thr0wback
+Description: Boot an older iOS as a second OS on a jailbroken 32-bit iPhone (experimental)
+ Phone-only CoolBooter-style loader. Uses kloader to boot a prepared second-OS
+ bootchain from the running jailbroken iOS. For hardware you own, with your own
+ firmware. Experimental: iOS 4.0 is the realistic target on iPhone 4; iOS 3 is a
+ moonshot that may not boot.
+Author: Thr0wback
+Name: Thr0wback
+
 Package: com.throwback.app
 Version: 1.0
 Architecture: iphoneos-arm
