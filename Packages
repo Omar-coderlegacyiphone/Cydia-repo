@@ -1,13 +1,13 @@
 Package: com.danzatt.hfsplused
-Version: 0.0.4
+Version: 0.0.5
 Architecture: iphoneos-arm
 Maintainer: danzatt
 Installed-Size: 120
-Filename: debs/hfs_resize_0.0.4_iphoneos-arm.deb
-Size: 5092
-MD5sum: e5015fb21613e9233bd7a569a6eaaec0
-SHA1: 9bfc6c61a2173de78de4e55a69199aae6b516811
-SHA256: 7e371907af1690f9c51ebc7b986c7128979797561392061acae04e2dd4076341
+Filename: debs/hfs_resize_0.0.5_iphoneos-arm.deb
+Size: 5726
+MD5sum: 1d0b63830a3b6d6d3a277aff91d26c9b
+SHA1: 5ffee37742f5df0ddb411361d9bbd52749f067dd
+SHA256: 2c4f236724848259e53c81f3442e2e26d63374c34c642d5b703955a977527507
 Section: System
 Priority: optional
 Description: Simple tool to resize HFS partitons.
