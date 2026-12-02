@@ -7,3 +7,4 @@ com.skyglow.weatherx  fix broken apps
 com.thr0wback.booter  Experimental (May Brick Device)
 com.throwback.app  Applications
 com.danzatt.hfsplused  System
+com.thr0wback.decryptrootfs  System

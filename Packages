@@ -75,6 +75,22 @@ Description: Boot an older iOS as a second OS on a jailbroken 32-bit iPhone (exp
 Author: Thr0wback
 Name: Thr0wback
 
+Package: com.thr0wback.decryptrootfs
+Version: 0.0.1
+Architecture: iphoneos-arm
+Maintainer: User
+Installed-Size: 68
+Filename: debs/com.thr0wback.decryptrootfs_0.0.1_iphoneos-arm.deb
+Size: 5212
+MD5sum: 0544977c225cdffb4e62155c461fe47a
+SHA1: 70a8e76ab8e2a6418fdbcab0858d2c3d7cf6f876
+SHA256: 249d4b2767c6ffdab62dcd3b33277d6b5cb81d529ebdf8f4f13ecfda44ce5ce4
+Section: System
+Priority: optional
+Description: Decrypts an Apple encrcdsa v2 RootFS disk image on-device, given the published AES+HMAC key.
+Author: User
+Name: RootFS decrypt
+
 Package: com.throwback.app
 Version: 1.0
 Architecture: iphoneos-arm
