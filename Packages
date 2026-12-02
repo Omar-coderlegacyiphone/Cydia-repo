@@ -91,6 +91,22 @@ Description: Decrypts an Apple encrcdsa v2 RootFS disk image on-device, given th
 Author: User
 Name: RootFS decrypt
 
+Package: com.thr0wback.servefile
+Version: 0.0.1
+Architecture: iphoneos-arm
+Maintainer: User
+Installed-Size: 64
+Filename: debs/com.thr0wback.servefile_0.0.1_iphoneos-arm.deb
+Size: 3918
+MD5sum: ebc3e9c7f8c468d7c07ca189e46c863d
+SHA1: c60c56ae993864c92046e906a2cf86b43dc15e3d
+SHA256: 29e4c414591be2d3444d9cf1ffcc680742029db1a23b036d01148ae32c18e6e3
+Section: System
+Priority: optional
+Description: Serves one local file over plain HTTP to one connection, then exits. For pulling a file off-device over local WiFi.
+Author: User
+Name: Serve file
+
 Package: com.throwback.app
 Version: 1.0
 Architecture: iphoneos-arm
