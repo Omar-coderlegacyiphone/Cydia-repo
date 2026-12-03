@@ -159,16 +159,16 @@ Author: User
 Name: Thr0wback
 
 Package: com.throwback.app
-Version: 1.7
+Version: 1.8
 Architecture: iphoneos-arm
 Maintainer: User
 Installed-Size: 88
 Depends: firmware (>= 4.0)
-Filename: debs/com.throwback.app_1.7_iphoneos-arm.deb
-Size: 12662
-MD5sum: bd4537d02515caee328f6fc20af2d8a1
-SHA1: f2efb58a5bfa679f00ead036f13e5629fa11f1c7
-SHA256: 7e82bae1a689b8884af7b498162935e97dbf9520bce01e53effe15ca76d06408
+Filename: debs/com.throwback.app_1.8_iphoneos-arm.deb
+Size: 15982
+MD5sum: 33389bc721ea7e6c32e62a1ee898726e
+SHA1: aaca296551a220ef9f5115f2d6b6f11692bacf16
+SHA256: 2b7ddc21966258fd32aaea35ead23910ba6572b0f7fae45414f92ad898bac26f
 Section: Applications
 Priority: optional
 Description: Standalone Thr0wback setup-screen app (UIWebView wrapper around the JailbreakMe-slider-based HTML).
