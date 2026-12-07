@@ -125,19 +125,19 @@ Author: User
 Name: Thr0wback
 
 Package: com.throwback.app
-Version: 1.12
+Version: 1.13
 Architecture: iphoneos-arm
 Maintainer: User
-Installed-Size: 312
+Installed-Size: 316
 Depends: firmware (>= 4.0), com.thr0wback.decryptrootfs (>= 0.1.27)
-Filename: debs/com.throwback.app_1.12_iphoneos-arm.deb
-Size: 149936
-MD5sum: 120416ae9eb4fe802286a26b5bb88be2
-SHA1: d7d260afae3564e6cccda12f5b14c9321598487d
-SHA256: cb825bc66ae957dd41afdac7b68c46b69e54752675037c937cfa51bd84712b1a
+Filename: debs/com.throwback.app_1.13_iphoneos-arm.deb
+Size: 151138
+MD5sum: 000f27b3fa8522683a95035eb0d15d21
+SHA1: 270ca3537bf49d9321d9a4535f2c6066ccdb7384
+SHA256: 24e46eb6759dddd15b27f8da9f46705802b53e3f889b6af2dc5cd5329c6c3dfe
 Section: Applications
 Priority: optional
-Description: Slide to start iOS 3 (it runs ios3_boot go for you, no Terminal). Extras: send the report, the screen map, get iOS 3 ready.
+Description: Slide to start iOS 3 (it runs ios3_boot go for you, no Terminal). Extras: send the report, the screen map, get iOS 3 ready, and Tools: the old Thr0wback tool's phone info, disk and test log (they only look).
 Author: User
 Name: Thr0wback
 
