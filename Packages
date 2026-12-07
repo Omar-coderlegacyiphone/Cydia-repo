@@ -125,19 +125,19 @@ Author: User
 Name: Thr0wback
 
 Package: com.throwback.app
-Version: 1.11
+Version: 1.12
 Architecture: iphoneos-arm
 Maintainer: User
-Installed-Size: 252
-Depends: firmware (>= 4.0)
-Filename: debs/com.throwback.app_1.11_iphoneos-arm.deb
-Size: 142436
-MD5sum: b6cc8694a2a5ba0007a7624dcbddfd87
-SHA1: e9da7939f36678a5c625f5a53410c16b445d3719
-SHA256: 3b9a28a375e81a3bc2070f5bc05d7c1828b26158430a8758b10d69126aedba4c
+Installed-Size: 312
+Depends: firmware (>= 4.0), com.thr0wback.decryptrootfs (>= 0.1.27)
+Filename: debs/com.throwback.app_1.12_iphoneos-arm.deb
+Size: 149936
+MD5sum: 120416ae9eb4fe802286a26b5bb88be2
+SHA1: d7d260afae3564e6cccda12f5b14c9321598487d
+SHA256: cb825bc66ae957dd41afdac7b68c46b69e54752675037c937cfa51bd84712b1a
 Section: Applications
 Priority: optional
-Description: Standalone Thr0wback setup-screen app (UIWebView wrapper around the JailbreakMe-slider-based HTML).
+Description: Slide to start iOS 3 (it runs ios3_boot go for you, no Terminal). Extras: send the report, the screen map, get iOS 3 ready.
 Author: User
 Name: Thr0wback
 
