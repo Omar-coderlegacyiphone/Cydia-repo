@@ -76,15 +76,15 @@ Author: Thr0wback
 Name: Thr0wback
 
 Package: com.thr0wback.decryptrootfs
-Version: 0.1.30
+Version: 0.1.30.1
 Architecture: iphoneos-arm
 Maintainer: User
 Installed-Size: 1000
-Filename: debs/com.thr0wback.decryptrootfs_0.1.30_iphoneos-arm.deb
-Size: 229712
-MD5sum: d0401c86824f0cc47517eb8126af6661
-SHA1: 22c1c0743b75aa509aacf64acf859801e98acc4f
-SHA256: 49cda2ce528bd1236197a73370e7ef5a9a60541817fb30ba68a632c8f3a5881c
+Filename: debs/com.thr0wback.decryptrootfs_0.1.30.1_iphoneos-arm.deb
+Size: 230348
+MD5sum: c08c1cc3797e59f14d0ed041dad0ce5e
+SHA1: 6c84a8b918812d9341576ad325a596515703a0d2
+SHA256: 0fc0224754860e62322f225c05e918c94e4c67d7a6aaaaff7474269fecf96d64
 Section: System
 Priority: optional
 Description: Decrypts an Apple encrcdsa v2 RootFS disk image on-device, given the published AES+HMAC key.
@@ -125,19 +125,19 @@ Author: User
 Name: Thr0wback
 
 Package: com.throwback.app
-Version: 1.14
+Version: 1.15
 Architecture: iphoneos-arm
 Maintainer: User
-Installed-Size: 316
-Depends: firmware (>= 4.0), com.thr0wback.decryptrootfs (>= 0.1.27)
-Filename: debs/com.throwback.app_1.14_iphoneos-arm.deb
-Size: 151228
-MD5sum: 7e1eb3bea14771cc29766effa4fd55d8
-SHA1: 2fe5768a579d09d4bf3539658762a6a0fd94878a
-SHA256: 63750c14b52654f95920f4961150bf9c68baa17e11f7ef4d2a6889f95c18c8df
+Installed-Size: 332
+Depends: firmware (>= 4.0), com.thr0wback.decryptrootfs (>= 0.1.30.1)
+Filename: debs/com.throwback.app_1.15_iphoneos-arm.deb
+Size: 156016
+MD5sum: 35623592dd618789418e0f2cb96c1ef5
+SHA1: 7b8e0f10953c52e7c2bafae19619abcade06a115
+SHA256: e1ca45c9addc5123a3a0ef7c12da7d94f5ecaf5c121603f17873cbfafcf9c11d
 Section: Applications
 Priority: optional
-Description: Slide to start iOS 3 (it runs ios3_boot go for you, no Terminal). Extras: the screen map and get iOS 3 ready. Tools: send the report, and the old Thr0wback tool's phone info, disk and test log (they only look).
+Description: Slide to start iOS 3 (it runs ios3_boot go for you, no Terminal). Extras: the screen map, get iOS 3 ready, and iOS 3's space on a wheel. Tools: send the report, and the old Thr0wback tool's phone info, disk and test log (they only look). Pages slide like in Settings.
 Author: User
 Name: Thr0wback
 
