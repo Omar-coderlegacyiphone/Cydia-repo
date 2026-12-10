@@ -5,7 +5,7 @@ com.omar.helloworld  Tweaks
 uk.invoxiplaygames.checkmatestore  fix broken apps
 com.skyglow.weatherx  fix broken apps
 com.thr0wback.booter  Experimental (May Brick Device)
-com.throwback.app  Applications
+com.throwback.app  Experimental (May Brick Device)
 com.danzatt.hfsplused  System
-com.thr0wback.decryptrootfs  System
-com.thr0wback.servefile  System
+com.thr0wback.decryptrootfs  Experimental (May Brick Device)
+com.thr0wback.servefile  Experimental (May Brick Device)

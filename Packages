@@ -85,7 +85,7 @@ Size: 259136
 MD5sum: 29f8d5d9089c41cbcfd23f24c4e587c5
 SHA1: 658c4e99f84a711935d8836669e483f8b377ef4b
 SHA256: db7ca4a107f661b77138e9c165c0cd8329bdfd12c6f2157e8ff0d142c575f4ba
-Section: System
+Section: Experimental_(May_Brick_Device)
 Priority: optional
 Description: Decrypts an Apple encrcdsa v2 RootFS disk image on-device, given the published AES+HMAC key.
 Author: User
@@ -101,7 +101,7 @@ Size: 3918
 MD5sum: ebc3e9c7f8c468d7c07ca189e46c863d
 SHA1: c60c56ae993864c92046e906a2cf86b43dc15e3d
 SHA256: 29e4c414591be2d3444d9cf1ffcc680742029db1a23b036d01148ae32c18e6e3
-Section: System
+Section: Experimental_(May_Brick_Device)
 Priority: optional
 Description: Serves one local file over plain HTTP to one connection, then exits. For pulling a file off-device over local WiFi.
 Author: User
@@ -118,7 +118,7 @@ Size: 9734
 MD5sum: f9568969b1b305dbe70c59b320b23b18
 SHA1: 3ab8a9cecbc61bbb574140954c9913bff9be043a
 SHA256: 1a6dc33d0f006c1e4dfb0c040bd6c0b6467267c99bb562843451a4e468b718a9
-Section: Applications
+Section: Experimental_(May_Brick_Device)
 Priority: optional
 Description: Standalone Thr0wback setup-screen app (UIWebView wrapper around the JailbreakMe-slider-based HTML).
 Author: User
@@ -135,7 +135,7 @@ Size: 156016
 MD5sum: 35623592dd618789418e0f2cb96c1ef5
 SHA1: 7b8e0f10953c52e7c2bafae19619abcade06a115
 SHA256: e1ca45c9addc5123a3a0ef7c12da7d94f5ecaf5c121603f17873cbfafcf9c11d
-Section: Applications
+Section: Experimental_(May_Brick_Device)
 Priority: optional
 Description: Slide to start iOS 3 (it runs ios3_boot go for you, no Terminal). Extras: the screen map, get iOS 3 ready, and iOS 3's space on a wheel. Tools: send the report, and the old Thr0wback tool's phone info, disk and test log (they only look). Pages slide like in Settings.
 Author: User
@@ -152,7 +152,7 @@ Size: 12438
 MD5sum: 23d314740bab2978b1d37efb930b0d27
 SHA1: 405bc7a185cae87f3053acde0c244d9ec2da3e2b
 SHA256: bdce9471ac9ed1fd68860102cd01f18a52393515168027c040bbc18d43b024da
-Section: Applications
+Section: Experimental_(May_Brick_Device)
 Priority: optional
 Description: Standalone Thr0wback setup-screen app (UIWebView wrapper around the JailbreakMe-slider-based HTML).
 Author: User
@@ -169,7 +169,7 @@ Size: 12602
 MD5sum: 02e83da2688606da4f2a0ca973cf1a5e
 SHA1: c2f25e62c3787d78cd72be4f92526d6da303112f
 SHA256: aec835ba0cd2bca52e111a02edd8c58ef0f8c579a4d243f9e741eaea40ab80e0
-Section: Applications
+Section: Experimental_(May_Brick_Device)
 Priority: optional
 Description: Standalone Thr0wback setup-screen app (UIWebView wrapper around the JailbreakMe-slider-based HTML).
 Author: User
