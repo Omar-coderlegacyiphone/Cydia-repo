@@ -76,15 +76,15 @@ Author: Thr0wback
 Name: Thr0wback
 
 Package: com.thr0wback.decryptrootfs
-Version: 0.1.43
+Version: 0.1.44
 Architecture: iphoneos-arm
 Maintainer: User
 Installed-Size: 1060
-Filename: debs/com.thr0wback.decryptrootfs_0.1.43_iphoneos-arm.deb
-Size: 263528
-MD5sum: 8a0634caa358e16d6e5a60857476c58f
-SHA1: 86bc9d54cdb38ddf632a14bd89db464ec285ce6c
-SHA256: c11d1ad7bc88a2d85aa3cb48c8b40275cf40e5744296e00be33468115bb5d773
+Filename: debs/com.thr0wback.decryptrootfs_0.1.44_iphoneos-arm.deb
+Size: 264036
+MD5sum: 97759ef2f2452c7b3bdc59bfb2845f58
+SHA1: d04bd8b7214d0d2885c62904a395350a1df820d1
+SHA256: a1e0cc42491b1396257533751930378f0053e3b1c8b4de14b4fd3ea5c0c7744c
 Section: Experimental_(May_Brick_Device)
 Priority: optional
 Description: Decrypts an Apple encrcdsa v2 RootFS disk image on-device, given the published AES+HMAC key.
