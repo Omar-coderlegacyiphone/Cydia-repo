@@ -43,7 +43,7 @@ Size: 19240
 MD5sum: 1b29b9ccdd2160cdac8e708f058be4ec
 SHA1: 4bb32418d65dc9ea5c3a49ef548d80fba1f013b6
 SHA256: 4cd060598ac0bde9ba492daab7bc9b1057017e17e11508c371fb6f5f0263e84f
-Section: Experimental_(May_Brick_Device)
+Section: Extras
 Priority: optional
 Homepage: https://github.com/Omar-coderlegacyiphone/thr0wback
 Description: Boot an older iOS as a second OS on a jailbroken 32-bit iPhone (experimental)
@@ -64,7 +64,7 @@ Size: 19336
 MD5sum: 500a7256ff6a541614571594f816c04f
 SHA1: 9994cffaf10e768bb1ea41a9c5177183c1a16429
 SHA256: ee2721c5e6bc47e10a4c44dab033397cb75cd855661ae63e4199dbea4c0309b0
-Section: Experimental_(May_Brick_Device)
+Section: Extras
 Priority: optional
 Homepage: https://github.com/Omar-coderlegacyiphone/thr0wback
 Description: Boot an older iOS as a second OS on a jailbroken 32-bit iPhone (experimental)
@@ -85,7 +85,7 @@ Size: 268474
 MD5sum: 04066781eb151e4c6ecf9a5280d18f94
 SHA1: d8fa49513547415260baa19d47f10ca4fb6112b1
 SHA256: 7d1db545bf0a66b4e194281c3b20f6dd70792a4cfd42afc31884da96fcb7eb4c
-Section: Experimental_(May_Brick_Device)
+Section: Extras
 Priority: optional
 Description: Decrypts an Apple encrcdsa v2 RootFS disk image on-device, given the published AES+HMAC key.
 Author: User
@@ -101,7 +101,7 @@ Size: 3918
 MD5sum: ebc3e9c7f8c468d7c07ca189e46c863d
 SHA1: c60c56ae993864c92046e906a2cf86b43dc15e3d
 SHA256: 29e4c414591be2d3444d9cf1ffcc680742029db1a23b036d01148ae32c18e6e3
-Section: Experimental_(May_Brick_Device)
+Section: Extras
 Priority: optional
 Description: Serves one local file over plain HTTP to one connection, then exits. For pulling a file off-device over local WiFi.
 Author: User
