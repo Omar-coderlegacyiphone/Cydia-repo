@@ -76,20 +76,21 @@ Author: Thr0wback
 Name: Thr0wback
 
 Package: com.thr0wback.decryptrootfs
-Version: 0.1.79
+Version: 0.1.80
 Architecture: iphoneos-arm
 Maintainer: User
-Installed-Size: 1096
-Filename: debs/com.thr0wback.decryptrootfs_0.1.79_iphoneos-arm.deb
-Size: 290538
-MD5sum: 3ec1691b68825e5da93f65b25d0bedc6
-SHA1: 8ce5e1708b18a8e54266803836d95c4d35ce3f36
-SHA256: 62c4303d414f78d51153bd93c55c6adf3be0164998ca3a1770a0b1f5b18b80bb
+Installed-Size: 0
+Depends: com.throwback.app (>= 2.0)
+Filename: debs/com.thr0wback.decryptrootfs_0.1.80_iphoneos-arm.deb
+Size: 652
+MD5sum: 673dc557cbebfe7f571bb74bb16c8610
+SHA1: 8257b27fbe866e6418f13be7bc62e46e24320618
+SHA256: 099abec316333f7511aed993fd17bb0c20e65b75e462167fd1b39a7244fe483c
 Section: Extras
 Priority: optional
-Description: Decrypts an Apple encrcdsa v2 RootFS disk image on-device, given the published AES+HMAC key.
+Description: Now part of Thr0wback: this empty package only moves you over. It can be removed.
 Author: User
-Name: RootFS decrypt
+Name: RootFS decrypt (now in Thr0wback)
 
 Package: com.thr0wback.servefile
 Version: 0.0.1
@@ -125,23 +126,6 @@ Author: User
 Name: Thr0wback
 
 Package: com.throwback.app
-Version: 1.16
-Architecture: iphoneos-arm
-Maintainer: User
-Installed-Size: 336
-Depends: firmware (>= 4.0), com.thr0wback.decryptrootfs (>= 0.1.78)
-Filename: debs/com.throwback.app_1.16_iphoneos-arm.deb
-Size: 158120
-MD5sum: 90f6f6b3ca9b327d4cfa06c6f387cf5b
-SHA1: 88d0d0ee2abce0313bd39075732281fbeb65a322
-SHA256: be8489bc6a9ecb66c1ee4c045935bef226d3696fd84adc77872595405ad44409
-Section: App_Releases
-Priority: optional
-Description: Install iOS 3 (from Apple), then slide to start it (it runs ios3_boot go for you, no Terminal). Extras: the screen map, get iOS 3 ready, iOS 3's space on a wheel, and Delete iOS 3. Tools: send the report, and the old Thr0wback tool's phone info, disk and test log (they only look). Pages slide like in Settings.
-Author: User
-Name: Thr0wback
-
-Package: com.throwback.app
 Version: 1.2
 Architecture: iphoneos-arm
 Maintainer: User
@@ -172,6 +156,24 @@ SHA256: aec835ba0cd2bca52e111a02edd8c58ef0f8c579a4d243f9e741eaea40ab80e0
 Section: App_Releases
 Priority: optional
 Description: Standalone Thr0wback setup-screen app (UIWebView wrapper around the JailbreakMe-slider-based HTML).
+Author: User
+Name: Thr0wback
+
+Package: com.throwback.app
+Version: 2.0
+Architecture: iphoneos-arm
+Maintainer: User
+Installed-Size: 1432
+Depends: firmware (>= 4.0)
+Replaces: com.thr0wback.decryptrootfs (<< 0.1.80)
+Filename: debs/com.throwback.app_2.0_iphoneos-arm.deb
+Size: 449308
+MD5sum: a89677e79071624f339b2f9ed2bfb087
+SHA1: a727cb116ef18c680f37203759a6838cc2052c22
+SHA256: 5dd16b9355d5d9695064de8f7f769c817211295693f36c1cf240e083ed2059dc
+Section: App_Releases
+Priority: optional
+Description: All in one: makes iOS 3's space, installs iOS 3 (from Apple), then slide to start it. Extras: the screen map, get iOS 3 ready, iOS 3's space, and Delete iOS 3. Tools: send the report, phone info, disk and test log. Includes the iOS 3 tools (ios3_boot, ios3_disk, RootFS decrypt).
 Author: User
 Name: Thr0wback
 
