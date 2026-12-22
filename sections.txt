@@ -32,3 +32,9 @@ ch.xxtou.hudapp.jb  Tweaks
 com.yves.crescendo  Tweaks
 com.aronsz26.lockscreenrestore  Tweaks
 com.burc334.hidebreadcrumbs  Tweaks
+com.ios4music.tempo  Extras
+org.scummvm.scummvm  Extras
+org.xbmc.xbmc-ios  Extras
+org.xbmc.kodi-ios  Extras
+ru.computershik.venetium  Extras
+local.perfoverlay  Tweaks
