@@ -14,10 +14,10 @@
     x.onerror=function(){ done(false); }; x.send();
   }
 
-  var VS="attribute vec3 p;attribute vec3 n;attribute vec2 t;uniform mat4 M;uniform mat4 P;varying vec3 N;varying vec3 W;varying vec2 T;"+
-  "void main(){vec4 w=M*vec4(p/64.,1.);W=w.xyz;N=mat3(M)*n;T=t/8192.;gl_Position=P*w;}";
+  var VS="attribute vec3 p;attribute vec3 n;attribute vec2 t;uniform mat4 M;uniform mat4 P;varying vec3 N;varying vec3 W;varying vec2 T;varying vec3 L;varying vec3 F;"+
+  "void main(){L=p/64.;F=n;vec4 w=M*vec4(L,1.);W=w.xyz;N=mat3(M)*n;T=t/8192.;gl_Position=P*w;}";
   var FS="#ifdef GL_FRAGMENT_PRECISION_HIGH\nprecision highp float;\n#else\nprecision mediump float;\n#endif\n"+
-  "varying vec3 N;varying vec3 W;varying vec2 T;uniform float E;uniform int K;uniform float C;uniform sampler2D S;"+
+  "varying vec3 N;varying vec3 W;varying vec2 T;varying vec3 L;varying vec3 F;uniform float E;uniform int K;uniform float C;uniform sampler2D S;"+
   // a photo studio: a big light overhead, a strip each side, a dim floor. b blurs it for brushed steel
   "float env(vec3 r,float b){float u=-r.y;"+
   "float e=.05+.10*smoothstep(-1.,1.,u);"+
@@ -28,7 +28,7 @@
   "void main(){vec3 n=normalize(N),v=normalize(vec3(0.,0.,E)-W);if(dot(n,v)<0.)n=-n;"+
   "vec3 r=normalize(reflect(-v,n)+W*vec3(.0011,.0011,.0004));float nv=max(dot(n,v),0.),f=pow(1.-nv,5.);vec3 c;"+
   "float key=max(dot(n,normalize(vec3(-.35,-.55,.8))),0.);"+
-  "if(K==0||K==4){float b=K==4?.12:.30;float h=.5+.5*sin(r.x*5.+r.y*3.6+1.2);c=vec3(.80,.81,.84)*(env(r,b)*.60+env(n,.5)*.20+key*.22+.42*h*h);c+=f*.25;c*=mix(1.,.74,C);}"+
+  "if(K==0||K==4){float b=K==4?.12:.30;float h=.5+.5*sin(r.x*5.+r.y*3.6+1.2);c=vec3(.80,.81,.84)*(env(r,b)*.60+env(n,.5)*.20+key*.22+.42*h*h);c+=f*.25;c*=mix(vec3(1.),vec3(.50,.49,.475),C);}"+
   "else if(K==5){c=vec3(.012)+env(r,.2)*.05;}"+
   "else if(K==6||K==7){vec3 m=lin(texture2D(S,K==6?T*1.6:T).rgb);c=m*(.25+key*.75)*.7;}"+
   "else{vec3 a=vec3(0.);float ink=0.,cam=0.;"+
@@ -37,12 +37,19 @@
   "if(K==2){vec2 q=(vec2(T.x,1.-T.y)*2000.-vec2(938.,253.))/128.;a=lin(texture2D(S,q).rgb)*2.2;cam=1.-smoothstep(.17,.19,length(q-.5));}"+
   "if(K==3)a=lin(texture2D(S,vec2(T.x,1.-T.y)).rgb);"+
   "ink=clamp(max(a.r,max(a.g,a.b))*2.2,0.,1.);"+
-  "vec3 w=mix(vec3(.80,.81,.82)*(.62+.42*key),vec3(K==3?.42:.16),ink);"+
+  // the white one: bright glass with a soft diagonal shine, a dark seam at the steel, a mirror logo, sensor holes
+  "vec2 e=abs(L.xy-vec2(.8,2.6))-vec2(133.,313.);float sd=length(max(e,0.))+min(max(e.x,e.y),0.)-49.;"+
+  "float wall=1.-smoothstep(.5,.85,abs(F.z)),seam=K==3?0.:smoothstep(-2.6,-1.,sd)*(1.-wall);"+
+  "vec3 w=vec3(.93,.935,.94)*(.87+.10*key+.06*smoothstep(3.,-3.,L.x*.9+L.y*.43-30.));"+
+  "w*=(1.-.8*seam)*(1.-.45*wall);"+
+  "if(K==2){vec2 g=L.xy-vec2(1.,-334.);if(abs(g.x)<21.&&abs(g.y)<5.9)w*=1.-.45*(1.-smoothstep(1.,1.6,length(mod(g+vec2(2.),4.)-2.)));}"+
+  "if(K==3){float d=length(L.xy-vec2(.9,303.8));w*=1.-.38*smoothstep(31.,34.5,d);}"+
+  "w=mix(w,K==3?vec3(.40):vec3(.018)+env(r,.12)*.22,ink);"+
   "vec3 k=a+vec3(.0008);"+
   "c=mix(k*(.7+.5*key),mix(w,a,cam),C);"+
   "float g=K==3?env(r,.35)*.35:env(r,.05);"+
   "c+=(.012+.75*f)*g*(K==1?1.4:.6);}"+
-  "gl_FragColor=vec4(sqrt(c/(1.+max(max(c.r,max(c.g,c.b))-.75,0.))),1.);}";
+  "gl_FragColor=vec4(sqrt(c/(1.+max(max(c.r,max(c.g,c.b))-.92,0.))),1.);}";
 
   // persp: the CSS perspective of the element the canvas sits in; its middle is the point you look at
   window.Phone3D=function(canvas,persp,ready){

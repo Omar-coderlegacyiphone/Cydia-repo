@@ -170,7 +170,7 @@
   }
   window.addEventListener("resize",place,false);
   each("#colors button",function(b){ b.onclick=function(){
-    white=b.getAttribute("data-c")==="white"?1:0;
+    white=b.getAttribute("data-c")==="white"?1:0; stage.className=white?"white":"";
     each("#colors button",function(x){ x.setAttribute("aria-pressed",x===b?"true":"false"); });
     place("turn");
   }; });
