@@ -12,62 +12,110 @@
 <link rel="stylesheet" href="site/style.css">
 </head>
 <body>
+<script>document.body.className="js"</script>
 
 <div id="nav">
   <div class="wrap">
     <a class="brand" href="#top">Omar's Repo</a>
-    <a class="navbtn" href="#add">Add repo</a>
+    <a class="navlink" href="#add">Add repo</a>
     <a class="navlink" href="#packages">Packages</a>
-    <a class="navlink" href="#how">How it works</a>
+    <a class="navlink first" href="#look">Closer look</a>
   </div>
 </div>
 
-<div id="top" class="hero">
-  <div class="wrap">
-    <div class="hero-text">
-      <img class="appicon" src="site/icon.png" width="76" height="76" alt="">
-      <h1>iOS 3 is back on iPhone 4.</h1>
-      <p class="lead">Thr0wback starts iOS 3.1.3 right from the iOS 4.1 you already have. Try the slider and see.</p>
-      <p class="actions">
-        <a class="btn" data-get="com.throwback.app" href="debs/com.throwback.app_2.49_iphoneos-arm.deb">Get Thr0wback</a>
-        <a class="more" href="#add">Add the repo</a>
-      </p>
-      <p class="small">Beta <span data-version="com.throwback.app">2.49</span>. For a jailbroken iPhone 4 on iOS 4.1.</p>
-    </div>
+<!-- follows you down the page once the opening is gone (new browsers only) -->
+<div id="bar" aria-hidden="true"><div class="barin">
+  <a class="barname" href="#top">Thr0wback</a>
+  <a class="btn tiny" data-get="com.throwback.app" href="debs/com.throwback.app_2.49_iphoneos-arm.deb">Get</a>
+  <a class="btn tiny line" href="#packages">Packages</a>
+</div></div>
 
-    <div class="stage">
-      <div id="phone">
-        <div class="ear"></div><div class="cam"></div>
-        <div id="screen">
+<div id="top" class="hero">
+  <div class="beam" aria-hidden="true"></div>
+  <div class="floor" aria-hidden="true"></div>
+  <div class="word" aria-hidden="true">iOS <span id="digit">3</span></div>
+  <div class="hstage" aria-hidden="true"><div id="hphone" class="p3d"><div class="ph"><i class="ear"></i><i class="cam"></i><div class="scr"><img src="site/ios3.png" width="320" height="480" alt=""></div><i class="hb"><b></b></i></div></div></div>
+  <div class="herofoot">
+    <div class="herotitle">
+      <p class="name">Thr0wback</p>
+      <h1>Rewind your iPhone 4.</h1>
+    </div>
+    <div class="buy">
+      <p>Free beta <span data-version="com.throwback.app">2.49</span><br>For a jailbroken iPhone 4 on iOS 4.1</p>
+      <a class="btn" data-get="com.throwback.app" href="debs/com.throwback.app_2.49_iphoneos-arm.deb">Get</a>
+    </div>
+  </div>
+</div>
+
+<div id="highlights" class="coal">
+  <div class="wrap"><h2>Get the highlights.</h2></div>
+  <div class="gal"><div id="rail">
+    <div class="card c1">
+      <h3>iOS 3.1.3, right up to its home screen.</h3>
+      <div class="crop"><div class="ph"><i class="ear"></i><i class="cam"></i><div class="scr"><img src="site/ios3.png" width="320" height="480" alt=""></div><i class="hb"><b></b></i></div></div>
+    </div>
+    <div class="card c2">
+      <h3>iOS 3 runs on top. iOS 4 stays underneath.</h3>
+      <div class="iso"><div class="layer l3">iPhone 4</div><div class="layer l2">iOS 4.1</div><div class="layer l1">iOS 3.1.3</div></div>
+    </div>
+    <div class="card c3">
+      <h3>The firmware comes straight from Apple. All 291 MB.</h3>
+      <div class="sheet"><b>Install iOS 3</b><span class="track"><span></span></span><small>Use Wi-Fi and plug in the charger.</small></div>
+    </div>
+    <div class="card c4">
+      <h3>Hold Power and Home for 10 seconds. You're back on iOS 4.</h3>
+      <div class="crop low"><div class="ph"><i class="ear"></i><i class="cam"></i><div class="scr"><img src="site/ios3.png" width="320" height="480" alt=""></div><i class="hb"><b></b></i></div><i class="ring"></i></div>
+    </div>
+    <div class="card c5">
+      <h3>iOS 2.2.1 is on its way. Still in progress.</h3>
+      <div class="two" aria-hidden="true">2</div>
+    </div>
+  </div></div>
+  <div class="ctl"><span id="dots"></span><button type="button" id="play" aria-label="Pause"><i></i></button></div>
+</div>
+
+<div id="how" class="dark center">
+  <div class="wrap">
+    <h2 class="huge">iOS 4 never leaves.</h2>
+    <p class="say" id="say">Thr0wback starts iOS 3 on top of the iOS 4.1 you already have. The kernel and launchd keep running underneath, and iOS 3 lives in a space of its own. The bootchain and the baseband stay exactly as they are.</p>
+    <div class="facts">
+      <div><b>1 GB</b><span>of space for iOS 3</span></div>
+      <div><b>30 to 60 min</b><span>to install, on Wi-Fi</span></div>
+      <div><b>10 seconds</b><span>to go back to iOS 4</span></div>
+      <div class="clear"></div>
+    </div>
+  </div>
+</div>
+
+<div id="look" class="coal">
+  <div class="wrap wide">
+    <h2>Take a closer look.</h2>
+    <div class="lookcard">
+      <div id="stage"><div id="phone" class="p3d"><div class="ph">
+        <i class="ear"></i><i class="cam"></i>
+        <div class="scr">
           <img class="linen" src="site/linen.jpg" width="320" height="480" alt="">
           <img class="wordmark" src="site/wordmark.png" width="320" height="80" alt="Thr0wback">
           <div class="pill pill-l">iOS 3 &#9662;</div>
           <div class="pill pill-r">Extras</div>
-          <div class="bar">
-            <div id="track">
-              <div id="hint">slide to downgrade</div>
-              <button type="button" id="knob" aria-label="Slide to start iOS 3"><img src="site/arrow.png" width="27" height="16" alt=""></button>
-            </div>
-          </div>
+          <div class="sbar"><div id="track">
+            <div id="hint">slide to downgrade</div>
+            <button type="button" id="knob" aria-label="Slide to start iOS 3"><img src="site/arrow.png" width="27" height="16" alt=""></button>
+          </div></div>
           <div id="black"></div>
           <img id="ios3" src="site/ios3.png" width="320" height="480" alt="Drawing of an iOS 3 home screen">
         </div>
-        <button type="button" id="homebtn" aria-label="Go back to Thr0wback"><span></span></button>
+        <button type="button" class="hb" id="homebtn" aria-label="Go back to Thr0wback"><b></b></button>
+      </div></div></div>
+      <div id="pills">
+        <div class="opt open" data-pose="slide"><button type="button" aria-expanded="true">Slide to start</button><p>Drag the slider on the phone. iOS 3 starts, just like in the app. Press Home to go back.</p></div>
+        <div class="opt" data-pose="home"><button type="button" aria-expanded="false">Home screen</button><p>iOS 3.1.3 runs its own home screen and apps, in its own space.</p></div>
+        <div class="opt" data-pose="pick"><button type="button" aria-expanded="false">iOS picker</button><p>Choose which iOS the slider starts: iOS 3, or iOS 2 while it's in progress.</p></div>
+        <div class="opt" data-pose="extras"><button type="button" aria-expanded="false">Extras</button><p>Change how much space iOS 3 has, delete it, or send a report when something goes wrong.</p></div>
+        <div class="opt" data-pose="back"><button type="button" aria-expanded="false">Going back</button><p>Hold Power, on the top edge, together with Home for 10 seconds. The phone restarts into iOS 4.</p></div>
       </div>
       <p id="caption" class="small" aria-live="polite">Slide to start iOS 3.</p>
-    </div>
-    <div class="clear"></div>
-  </div>
-</div>
-
-<div id="how" class="dark">
-  <div class="wrap">
-    <h2>iOS 4 never leaves.</h2>
-    <p class="lead">Its kernel stays in charge while iOS 3 runs on top, in a space of its own. To go back, hold Power and Home for 10 seconds.</p>
-    <div class="stack">
-      <div class="slab s1"><b>iOS 3.1.3</b><span>Its home screen and apps, in their own space</span></div>
-      <div class="slab s2"><b>iOS 4.1</b><span>The kernel and launchd keep running</span></div>
-      <div class="slab s3"><b>iPhone 4</b><span>Bootchain and baseband stay as they are</span></div>
+      <div class="clear"></div>
     </div>
   </div>
 </div>
@@ -145,7 +193,7 @@
 
 <div class="foot">
   <div class="wrap small">
-    <p>Thr0wback was made by Omar with Claude, an AI by Anthropic. Other packages belong to their authors. The iOS 3 screen above is a drawing, not a screenshot.</p>
+    <p>Thr0wback was made by Omar with Claude, an AI by Anthropic. Other packages belong to their authors. The iOS 3 screens on this page are drawings, not screenshots.</p>
     <p>Not affiliated with Apple. iPhone and iOS are trademarks of their owners. <a href="https://github.com/Omar-coderlegacyiphone/thr0wback">Thr0wback on GitHub</a></p>
   </div>
 </div>

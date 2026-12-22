@@ -1,30 +1,151 @@
 // Written in old JavaScript on purpose: iOS 4's Safari runs this too.
+// "modern" turns on the 3D phones, the opening and the bar that follows you; iOS 4 gets the still version.
 (function(){
   function $(id){ return document.getElementById(id); }
-  function each(sel,fn){ var l=document.querySelectorAll(sel); for(var i=0;i<l.length;i++) fn(l[i]); }
+  function each(sel,fn,root){ var l=(root||document).querySelectorAll(sel); for(var i=0;i<l.length;i++) fn(l[i],i); }
+  var modern=!!(window.CSS && CSS.supports && CSS.supports("transform-style","preserve-3d") && window.requestAnimationFrame);
+  var calm=!!(window.matchMedia && matchMedia("(prefers-reduced-motion:reduce)").matches);
+  if(modern) document.body.className="js modern"+(calm?" calm":"");
+  function tf(n,v){ n.style.webkitTransform=v; n.style.transform=v; }
 
-  // ---- the phone: slide to start iOS 3 ----
-  var phone=$("phone"), track=$("track"), knob=$("knob"), hint=$("hint"), caption=$("caption");
-  var MIN=2, MAX=219, left=MIN, startX=0, startLeft=MIN, dragging=false, busy=false, timers=[];
-
-  function setLeft(x){
-    left=x; knob.style.left=x+"px";
-    var o=1-(x-MIN)/70; hint.style.opacity=o<0?0:o;
+  // ---- the 3D iPhone 4: a front, a back, flat steel sides, and thin slices that round the corners ----
+  var STEEL=["#6d7076","#9b9ea4","#d9dbdf","#eceef0","#c3c6ca","#b2b5ba","#c3c6ca","#eceef0","#d9dbdf","#9b9ea4","#6d7076"];
+  function solid(p){
+    var z, n, i;
+    function part(cls,css,html){ n=document.createElement("div"); n.className=cls; n.style.cssText=css; if(html) n.innerHTML=html; p.appendChild(n); }
+    for(z=-29;z<=29;z+=2){
+      if(Math.abs(z)>23) part("slice","background:#08080a;left:2px;top:2px;right:2px;bottom:2px;border-radius:56px;transform:translateZ("+z+"px)");
+      else { i=Math.round((z+23)/46*(STEEL.length-1)); part("slice","background:"+STEEL[i]+";transform:translateZ("+z+"px)"); }
+    }
+    part("side sl","", "<u style='top:44px;height:34px'></u><u class='o' style='top:118px'></u><u class='o' style='top:190px'></u><s style='bottom:20px'></s>");
+    part("side sr","", "<s style='bottom:20px'></s>");
+    part("side st","", "<u class='pw'></u><em></em>");
+    part("side sb","", "<u class='dock'></u>");
+    part("ph rear","", "<i class='lens'></i><i class='flash'></i><img src='site/wordmark.png' width='240' height='60' alt=''>");
   }
+  if(modern) each(".p3d",solid);
+
+  // ---- the opening: the number rewinds from 9 to 3, then the phone swings in ----
+  var hero=$("top"), hphone=$("hphone"), digit=$("digit");
+  function fitHero(){
+    if(!modern) return;
+    var w=hero.offsetWidth, h=hero.offsetHeight;
+    hphone.style.setProperty("--s",Math.min(w*(w<760?0.6:0.68)/739,h*0.92/739,1.25).toFixed(3));
+  }
+  fitHero();
+  window.addEventListener("resize",fitHero,false);
+  if(modern && !calm){
+    // Counted in drawn frames, so it waits for you if the page opens in a background tab.
+    var flips=[1000,1090,1185,1295,1435,1625,1905], t0=0;
+    digit.innerHTML="9"; hero.className="hero wait";
+    var tick=function(now){
+      if(!t0){ t0=now; hero.className="hero play"; }
+      var n=9; while(n>3 && now-t0>=flips[9-n]) n--;
+      if(digit.innerHTML!==String(n)) digit.innerHTML=n;
+      if(n===3) hero.className="hero play lit"; else requestAnimationFrame(tick);
+    };
+    requestAnimationFrame(tick);
+  }
+
+  // ---- highlights: plays by itself while you can see it; dots, pause and swipe ----
+  var rail=$("rail"), cards=rail.querySelectorAll(".card"), dots=$("dots"), playb=$("play");
+  var at=0, playing=!calm, seen=false, timer=null;
+  function paint(){
+    each("button",function(b,i){ b.className=i===at?(playing && seen?"on run":"on"):""; if(i===at) b.setAttribute("aria-current","true"); else b.removeAttribute("aria-current"); },dots);
+    playb.className=playing?"":"paused"; playb.setAttribute("aria-label",playing?"Pause":"Play");
+    each(".card",function(c,i){ var k=c.className.replace(/ now/g,""); c.className=i===at?k+" now":k; },rail);
+  }
+  function go(i){
+    at=(i+cards.length)%cards.length;
+    tf(rail,"translateX("+(cards[0].offsetLeft-cards[at].offsetLeft)+"px)");
+    paint(); wait();
+  }
+  function wait(){ clearTimeout(timer); if(playing && seen) timer=setTimeout(function(){ go(at+1); },6000); }
+  each(".card",function(c,i){
+    var b=document.createElement("button"); b.type="button"; b.innerHTML="<i></i>";
+    b.setAttribute("aria-label","Highlight "+(i+1)); b.onclick=function(){ go(i); }; dots.appendChild(b);
+  },rail);
+  playb.onclick=function(){ playing=!playing; paint(); wait(); };
+  window.addEventListener("resize",function(){ go(at); },false);
+  var sx=null, sy=0;
+  rail.addEventListener("touchstart",function(e){ sx=e.touches[0].clientX; sy=e.touches[0].clientY; },false);
+  rail.addEventListener("touchend",function(e){
+    var t=e.changedTouches[0], dx=t.clientX-sx;
+    if(sx!==null && Math.abs(dx)>40 && Math.abs(dx)>Math.abs(t.clientY-sy)) go(Math.max(0,Math.min(cards.length-1,at+(dx<0?1:-1))));
+    sx=null;
+  },false);
+
+  // ---- scrolling: the bar, the gallery's start and stop, and the words that light up ----
+  var say=$("say"), words=[], bar=$("bar");
+  if(modern && !calm){
+    var parts=say.innerHTML.split(" "); say.innerHTML="";
+    for(var q=0;q<parts.length;q++){ var sp=document.createElement("span"); sp.innerHTML=parts[q]; say.appendChild(sp); say.appendChild(document.createTextNode(" ")); words.push(sp); }
+  }
+  function onScroll(){
+    var vh=window.innerHeight, r=rail.getBoundingClientRect(), v=r.top<vh*0.75 && r.bottom>vh*0.2;
+    if(v!==seen){ seen=v; paint(); wait(); }
+    if(!modern) return;
+    var past=hero.getBoundingClientRect().bottom<60;
+    if(past!==(bar.className==="show")){ bar.className=past?"show":""; bar.setAttribute("aria-hidden",past?"false":"true"); }
+    if(words.length){
+      var s=say.getBoundingClientRect(), p=(vh*0.86-s.top)/(vh*0.42+s.height);
+      for(var i=0;i<words.length;i++) words[i].className=i/words.length<p?"lit":"";
+    }
+  }
+  window.addEventListener("scroll",onScroll,false);
+  go(0); onScroll();
+
+  // ---- closer look: each button turns the phone; drag it to turn it yourself ----
+  var phone=$("phone"), stage=$("stage"), track=$("track"), knob=$("knob"), hint=$("hint"), caption=$("caption");
+  var rx=0, ry=-18, zoom=1, tx=0, ty=0;
+  var POSE={slide:[0,-18,1,0,0], home:[4,20,1,0,0], pick:[0,-8,1.7,98,-109], extras:[0,8,1.7,-90,-109], back:[-34,-26,1,0,20]};
+  function fitted(){ return Math.min(1,(stage.offsetHeight-44)/739); }
+  function place(){
+    var s=fitted()*zoom, m="translate(-50%,-50%) ";
+    if(!modern){ tf(phone,"scale("+fitted()+")"); return; }
+    tf(phone,m+"translate("+(tx*s)+"px,"+(ty*s)+"px) scale3d("+s+","+s+","+s+") rotateX("+rx+"deg) rotateY("+ry+"deg)");
+  }
+  function pose(k){ var p=POSE[k]; rx=p[0]; ry=ry-((ry-p[1])%360+540)%360+180; zoom=p[2]; tx=p[3]; ty=p[4]; phone.style.transitionDuration=""; place(); }
+  each(".opt",function(o){
+    o.querySelector("button").onclick=function(){
+      each(".opt",function(x){ var on=x===o; x.className=on?"opt open":"opt"; x.querySelector("button").setAttribute("aria-expanded",on?"true":"false"); });
+      var k=o.getAttribute("data-pose");
+      if(k==="home") start(); else reset();
+      pose(k);
+    };
+  });
+  var turning=false, lx=0, ly=0;
+  if(modern){
+    stage.addEventListener("pointerdown",function(e){
+      if(e.target.closest("button")) return;
+      turning=true; lx=e.clientX; ly=e.clientY; phone.style.transitionDuration="0s"; stage.setPointerCapture(e.pointerId);
+    },false);
+    stage.addEventListener("pointermove",function(e){
+      if(!turning) return;
+      ry+=(e.clientX-lx)*0.5; rx=Math.max(-50,Math.min(50,rx-(e.clientY-ly)*0.3)); lx=e.clientX; ly=e.clientY; place();
+    },false);
+    var stop=function(){ turning=false; };
+    stage.addEventListener("pointerup",stop,false); stage.addEventListener("pointercancel",stop,false);
+  }
+  window.addEventListener("resize",place,false);
+  place();
+
+  // ---- the slider ----
+  var MIN=2, MAX=219, left=MIN, startX=0, startLeft=MIN, dragging=false, busy=false, timers=[];
+  function setLeft(x){ left=x; knob.style.left=x+"px"; var o=1-(x-MIN)/70; hint.style.opacity=o<0?0:o; }
   function scale(){ var r=track.getBoundingClientRect(); return (r.right-r.left)/284 || 1; }
   function pos(e){ return e.touches && e.touches.length ? e.touches[0].clientX : e.clientX; }
   function later(fn,ms){ timers.push(setTimeout(fn,ms)); }
-
   function start(){
     if(busy) return;
     busy=true; knob.className="snap"; setLeft(MAX);
-    later(function(){ phone.className="boot"; caption.innerHTML="Starting iOS 3."; },300);
-    later(function(){ phone.className="on"; caption.innerHTML="That's iOS 3. Press Home to go back."; },1500);
+    later(function(){ phone.className="p3d boot"; caption.innerHTML="Starting iOS 3."; },300);
+    later(function(){ phone.className="p3d on"; caption.innerHTML="That's iOS 3. Press Home to go back."; },1500);
   }
   function reset(){
     if(!busy) return;
     while(timers.length) clearTimeout(timers.pop());
-    busy=false; phone.className=""; knob.className="snap"; setLeft(MIN);
+    busy=false; phone.className="p3d"; knob.className="snap"; setLeft(MIN);
     caption.innerHTML="Slide to start iOS 3.";
   }
   function down(e){
