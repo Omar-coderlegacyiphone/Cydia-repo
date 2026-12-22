@@ -8,7 +8,7 @@
   if(modern) document.body.className="js modern"+(calm?" calm":"");
   function tf(n,v){ n.style.webkitTransform=v; n.style.transform=v; }
 
-  // ---- the 3D iPhone 4: a front, a back, flat steel sides, and thin slices that round the corners ----
+  // ---- the spare 3D iPhone 4, for browsers with no WebGL: a front, a back, flat steel sides, and thin slices that round the corners ----
   var STEEL=["#6d7076","#9b9ea4","#d9dbdf","#eceef0","#c3c6ca","#b2b5ba","#c3c6ca","#eceef0","#d9dbdf","#9b9ea4","#6d7076"];
   function solid(p){
     var z, n, i;
@@ -23,26 +23,44 @@
     part("side sb","", "<u class='dock'></u>");
     part("ph rear","", "<i class='lens'></i><i class='flash'></i><img src='site/wordmark.png' width='240' height='60' alt=''>");
   }
-  if(modern) each(".p3d",solid);
+  // The real model (phone3d.js) draws the body on a canvas; the page's own screen sits on its glass.
+  var heroGL=null, lookGL=null, spare=!modern;
+  function noGL(){ if(spare) return; spare=true; document.body.className=document.body.className.replace(" gl",""); each(".p3d",solid); fitHero(); place(); }
 
   // ---- the opening: the number rewinds from 9 to 3, then the phone swings in ----
   var hero=$("top"), hphone=$("hphone"), digit=$("digit");
+  var hs=1, hk=calm?1:0, hgo=0; // the phone's size, and how far its swing has got (0 to 1)
+  function drawHero(){
+    if(!heroGL || !heroGL.ok) return;
+    var k=1-Math.pow(1-hk,4), rx=90-32*k, rz=98-8*k;
+    heroGL.draw(Phone3D.matrix(0,0,hs,rx,0,rz),0);
+    tf(hphone,"scale3d("+hs+","+hs+","+hs+") rotateX("+rx+"deg) rotateZ("+rz+"deg)");
+    hphone.parentNode.style.opacity=Math.min(1,hk*6);
+  }
+  function swing(now){
+    if(!hgo) hgo=now;
+    hk=Math.min(1,(now-hgo)/2100); drawHero();
+    if(hk<1) requestAnimationFrame(swing);
+  }
   function fitHero(){
     if(!modern) return;
     // sized from the lettering, so "iOS 3" always shows around the phone
-    hphone.style.setProperty("--s",(parseFloat(getComputedStyle(hero.querySelector(".word")).fontSize)/495).toFixed(3));
+    hs=parseFloat(getComputedStyle(hero.querySelector(".word")).fontSize)/495;
+    hphone.style.setProperty("--s",hs.toFixed(3));
+    if(spare){ hphone.style.transform=""; hphone.parentNode.style.opacity=""; return; }
+    var w=Math.ceil(hs*1000), h=Math.ceil(hs*760), c=$("herogl");
+    if(heroGL){ heroGL.size(w,h); c.style.left=-w/2+"px"; c.style.top=-h/2+"px"; drawHero(); }
   }
-  fitHero();
   window.addEventListener("resize",fitHero,false);
   if(modern && !calm){
     // Counted in drawn frames, so it waits for you if the page opens in a background tab.
-    var flips=[1000,1090,1185,1295,1435,1625,1905], t0=0;
+    var flips=[1000,1090,1185,1295,1435,1625,1905], t0=0, lit=false;
     digit.innerHTML="9"; hero.className="hero wait";
     var tick=function(now){
       if(!t0){ t0=now; hero.className="hero play"; }
       var n=9; while(n>3 && now-t0>=flips[9-n]) n--;
       if(digit.innerHTML!==String(n)) digit.innerHTML=n;
-      if(n===3) hero.className="hero play lit"; else requestAnimationFrame(tick);
+      if(n===3){ hero.className="hero play lit"; lit=true; if(heroGL && heroGL.ok) requestAnimationFrame(swing); } else requestAnimationFrame(tick);
     };
     requestAnimationFrame(tick);
   }
@@ -100,12 +118,35 @@
   var rx=0, ry=-18, zoom=1, tx=0, ty=0;
   var POSE={slide:[0,-18,1,0,0], home:[4,20,1,0,0], pick:[0,-8,1.7,98,-109], extras:[0,8,1.7,-90,-109], back:[-34,-26,1,0,20]};
   function fitted(){ return Math.min(1,(stage.offsetHeight-44)/739); }
-  function place(){
+  var now3=null, from3=null, ft=0, white=0, cw=0; // where the phone is now, and the turn it is making
+  function show3(){
+    var s=fitted()*now3[2], x=now3[3]*s, y=now3[4]*s;
+    lookGL.draw(Phone3D.matrix(x,y,s,now3[0],now3[1],0),cw);
+    tf(phone,"translate(-50%,-50%) translate("+x+"px,"+y+"px) scale3d("+s+","+s+","+s+") rotateX("+now3[0]+"deg) rotateY("+now3[1]+"deg)");
+  }
+  function turn(now){
+    if(!from3) return;
+    if(!ft) ft=now;
+    var k=calm?1:Math.min(1,(now-ft)/1100), e=1-Math.pow(1-k,4), to=[rx,ry,zoom,tx,ty,white];
+    for(var i=0;i<5;i++) now3[i]=from3[i]+(to[i]-from3[i])*e;
+    cw=from3[5]+(white-from3[5])*e;
+    show3();
+    if(k<1) requestAnimationFrame(turn); else from3=null;
+  }
+  function move3(){ var go=!from3; from3=now3.concat(cw); ft=0; if(go) requestAnimationFrame(turn); }
+  function place(jump){
+    if(!spare){
+      if(!lookGL || !lookGL.ok) return;
+      lookGL.size(stage.offsetWidth,stage.offsetHeight);
+      if(jump===true || !now3){ from3=null; now3=[rx,ry,zoom,tx,ty]; show3(); }
+      else if(jump==="turn") move3(); else show3();
+      return;
+    }
     var s=fitted()*zoom, m="translate(-50%,-50%) ";
     if(!modern){ tf(phone,"scale("+fitted()+")"); return; }
     tf(phone,m+"translate("+(tx*s)+"px,"+(ty*s)+"px) scale3d("+s+","+s+","+s+") rotateX("+rx+"deg) rotateY("+ry+"deg)");
   }
-  function pose(k){ var p=POSE[k]; rx=p[0]; ry=ry-((ry-p[1])%360+540)%360+180; zoom=p[2]; tx=p[3]; ty=p[4]; phone.style.transitionDuration=""; place(); }
+  function pose(k){ var p=POSE[k]; rx=p[0]; ry=ry-((ry-p[1])%360+540)%360+180; zoom=p[2]; tx=p[3]; ty=p[4]; phone.style.transitionDuration=""; place("turn"); }
   each(".opt",function(o){
     o.querySelector("button").onclick=function(){
       each(".opt",function(x){ var on=x===o; x.className=on?"opt open":"opt"; x.querySelector("button").setAttribute("aria-expanded",on?"true":"false"); });
@@ -118,17 +159,31 @@
   if(modern){
     stage.addEventListener("pointerdown",function(e){
       if(e.target.closest("button")) return;
-      turning=true; lx=e.clientX; ly=e.clientY; phone.style.transitionDuration="0s"; stage.setPointerCapture(e.pointerId);
+      turning=true; if(now3){ rx=now3[0]; ry=now3[1]; } lx=e.clientX; ly=e.clientY; phone.style.transitionDuration="0s"; stage.setPointerCapture(e.pointerId);
     },false);
     stage.addEventListener("pointermove",function(e){
       if(!turning) return;
-      ry+=(e.clientX-lx)*0.5; rx=Math.max(-50,Math.min(50,rx-(e.clientY-ly)*0.3)); lx=e.clientX; ly=e.clientY; place();
+      ry+=(e.clientX-lx)*0.5; rx=Math.max(-50,Math.min(50,rx-(e.clientY-ly)*0.3)); lx=e.clientX; ly=e.clientY; if(now3){ zoom=now3[2]; tx=now3[3]; ty=now3[4]; } place(true);
     },false);
     var stop=function(){ turning=false; };
     stage.addEventListener("pointerup",stop,false); stage.addEventListener("pointercancel",stop,false);
   }
   window.addEventListener("resize",place,false);
-  place();
+  each("#colors button",function(b){ b.onclick=function(){
+    white=b.getAttribute("data-c")==="white"?1:0;
+    each("#colors button",function(x){ x.setAttribute("aria-pressed",x===b?"true":"false"); });
+    place("turn");
+  }; });
+  if(!modern) place();
+  else {
+    if(window.Phone3D){
+      document.body.className+=" gl";
+      heroGL=Phone3D($("herogl"),2300,function(ok){ if(!ok) return noGL(); setTimeout(function(){ if(spare) return; fitHero(); if(!calm && lit && !hgo) requestAnimationFrame(swing); },0); });
+      if(heroGL) lookGL=Phone3D($("lookgl"),1900,function(ok){ if(!ok) return noGL(); setTimeout(place,0); });
+      setTimeout(function(){ if(!heroGL || !heroGL.ok) noGL(); },9000);
+    }
+    if(!heroGL || !lookGL) noGL();
+  }
 
   // ---- the slider ----
   var MIN=2, MAX=219, left=MIN, startX=0, startLeft=MIN, dragging=false, busy=false, timers=[];

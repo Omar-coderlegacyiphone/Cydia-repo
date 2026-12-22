@@ -12,7 +12,7 @@
 <link rel="stylesheet" href="site/style.css">
 </head>
 <body>
-<script>document.body.className="js"</script>
+<script>document.body.className="js flat"</script>
 
 <div id="nav">
   <div class="wrap">
@@ -34,7 +34,7 @@
   <div class="beam" aria-hidden="true"></div>
   <div class="floor" aria-hidden="true"></div>
   <div class="word" aria-hidden="true">iOS <span id="digit">3</span></div>
-  <div class="hstage" aria-hidden="true"><div id="hphone" class="p3d"><div class="ph"><i class="ear"></i><i class="cam"></i><div class="scr"><img src="site/ios3.png" width="320" height="480" alt=""></div><i class="hb"><b></b></i></div></div></div>
+  <div class="hstage" aria-hidden="true"><canvas id="herogl"></canvas><div id="hphone" class="p3d"><div class="ph"><i class="ear"></i><i class="cam"></i><div class="scr"><img src="site/ios3.png" width="320" height="480" alt=""></div><i class="hb"><b></b></i></div></div></div>
   <div class="herofoot">
     <div class="herotitle">
       <p class="name">Thr0wback</p>
@@ -91,7 +91,7 @@
   <div class="wrap wide">
     <h2>Take a closer look.</h2>
     <div class="lookcard">
-      <div id="stage"><div id="phone" class="p3d"><div class="ph">
+      <div id="stage"><canvas id="lookgl" aria-hidden="true"></canvas><div id="phone" class="p3d"><div class="ph">
         <i class="ear"></i><i class="cam"></i>
         <div class="scr">
           <img class="linen" src="site/linen.jpg" width="320" height="480" alt="">
@@ -114,6 +114,7 @@
         <div class="opt" data-pose="extras"><button type="button" aria-expanded="false">Extras</button><p>Change how much space iOS 3 has, delete it, or send a report when something goes wrong.</p></div>
         <div class="opt" data-pose="back"><button type="button" aria-expanded="false">Going back</button><p>Hold Power, on the top edge, together with Home for 10 seconds. The phone restarts into iOS 4.</p></div>
       </div>
+      <div id="colors"><button type="button" data-c="black" aria-pressed="true"><i></i>Black</button><button type="button" data-c="white" aria-pressed="false"><i class="w"></i>White</button></div>
       <p id="caption" class="small" aria-live="polite">Slide to start iOS 3.</p>
       <div class="clear"></div>
     </div>
@@ -194,10 +195,12 @@
 <div class="foot">
   <div class="wrap small">
     <p>Thr0wback was made by Omar with Claude, an AI by Anthropic. Other packages belong to their authors. The iOS 3 screens on this page are drawings, not screenshots.</p>
+    <p>3D model: <a href="https://skfb.ly/onLnO">"iPhone 4"</a> by Sexy Dog, licensed under <a href="http://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution 4.0</a>. Changed: converted for the web, relit, a white version and a working screen added.</p>
     <p>Not affiliated with Apple. iPhone and iOS are trademarks of their owners. <a href="https://github.com/Omar-coderlegacyiphone/thr0wback">Thr0wback on GitHub</a></p>
   </div>
 </div>
 
+<script src="site/phone3d.js"></script>
 <script src="site/site.js"></script>
 </body>
 </html>
