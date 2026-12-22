@@ -160,17 +160,17 @@ Author: User
 Name: Thr0wback
 
 Package: com.throwback.app
-Version: 2.49
+Version: 2.50
 Architecture: iphoneos-arm
 Maintainer: User
 Installed-Size: 1884
 Depends: firmware (>= 4.0)
 Replaces: com.thr0wback.decryptrootfs (<< 0.1.80)
-Filename: debs/com.throwback.app_2.49_iphoneos-arm.deb
-Size: 639858
-MD5sum: e3906c9f1f097812f9efdb024ea73598
-SHA1: a99967d74f0ea8b2271b1e895c42c0efb62997f4
-SHA256: 4cc77b8341bb718bdc555087e8d9180761484ef67b2f63d982d0a6c5c8fecd70
+Filename: debs/com.throwback.app_2.50_iphoneos-arm.deb
+Size: 640198
+MD5sum: ac396c48236bddf3cebd221e8554da1e
+SHA1: 890441963393c5d493662981f7121eb9cf4ef2a0
+SHA256: 1a320a1979de86987b88644187b2560b7acbe1848600527a69bf689aa7fcd35b
 Section: App_Releases
 Priority: optional
 Description: All in one: makes iOS 3's space, installs iOS 3 (from Apple), then slide to start it. Extras: the screen map, get iOS 3 ready, iOS 3's space, Delete iOS 3, and New operating system (installs iOS 3 in its own space, or iOS 2 in a folder; and slide to start it: a first try). An iOS picker by the slide (iOS 3 or iOS 2). Tools: send the report, phone info, disk and test log. Includes the iOS 3 and iOS 2 tools (ios3_boot, ios3_disk, ios2_disk, RootFS decrypt).
