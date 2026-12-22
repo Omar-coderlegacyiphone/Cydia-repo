@@ -1,10 +1,155 @@
-<!DOCTYPE html><html><head><meta name="viewport" content="width=device-width,initial-scale=1"><title>Omar's Repo</title>
-<style>body{font-family:-apple-system,sans-serif;text-align:center;padding:40px 16px;background:#f2f2f7}
-img{width:96px;border-radius:22px}a.btn{display:block;max-width:280px;margin:10px auto;padding:14px;border-radius:12px;background:#007aff;color:#fff;text-decoration:none;font-weight:600}
-code{background:#fff;padding:6px 10px;border-radius:8px;display:inline-block;margin-top:12px}</style></head>
-<body><img src="CydiaIcon.png"><h1>Omar's Repo</h1><p>Tweaks and tools by Omar</p>
-<a class="btn" id="cydia">Add to Cydia</a><a class="btn" id="sileo">Add to Sileo</a><a class="btn" id="zebra">Add to Zebra</a>
-<code id="url"></code>
-<script>const u=location.href.replace(/index\.html$/,'');document.getElementById('url').textContent=u;
-cydia.href='cydia://url/https://cydia.saurik.com/api/share#?source='+u;sileo.href='sileo://source/'+u;zebra.href='zbra://sources/add/'+u;</script>
-</body></html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Omar's Repo: Thr0wback for iPhone 4</title>
+<meta name="description" content="Start iOS 3.1.3 on a jailbroken iPhone 4. Get Thr0wback and more from Omar's Repo.">
+<link rel="icon" href="site/icon.png">
+<link rel="apple-touch-icon-precomposed" href="site/icon.png">
+<!-- Everything here loads by relative address, so the page works over plain http.
+     The CSS and JS are written for iOS 4's Safari as well as new browsers: no flexbox, no fetch, no let/const. -->
+<link rel="stylesheet" href="site/style.css">
+</head>
+<body>
+
+<div id="nav">
+  <div class="wrap">
+    <a class="brand" href="#top">Omar's Repo</a>
+    <a class="navbtn" href="#add">Add repo</a>
+    <a class="navlink" href="#packages">Packages</a>
+    <a class="navlink" href="#how">How it works</a>
+  </div>
+</div>
+
+<div id="top" class="hero">
+  <div class="wrap">
+    <div class="hero-text">
+      <img class="appicon" src="site/icon.png" width="76" height="76" alt="">
+      <h1>iOS 3 is back on iPhone 4.</h1>
+      <p class="lead">Thr0wback starts iOS 3.1.3 right from the iOS 4.1 you already have. Try the slider and see.</p>
+      <p class="actions">
+        <a class="btn" data-get="com.throwback.app" href="debs/com.throwback.app_2.49_iphoneos-arm.deb">Get Thr0wback</a>
+        <a class="more" href="#add">Add the repo</a>
+      </p>
+      <p class="small">Beta <span data-version="com.throwback.app">2.49</span>. For a jailbroken iPhone 4 on iOS 4.1.</p>
+    </div>
+
+    <div class="stage">
+      <div id="phone">
+        <div class="ear"></div><div class="cam"></div>
+        <div id="screen">
+          <img class="linen" src="site/linen.jpg" width="320" height="480" alt="">
+          <img class="wordmark" src="site/wordmark.png" width="320" height="80" alt="Thr0wback">
+          <div class="pill pill-l">iOS 3 &#9662;</div>
+          <div class="pill pill-r">Extras</div>
+          <div class="bar">
+            <div id="track">
+              <div id="hint">slide to downgrade</div>
+              <button type="button" id="knob" aria-label="Slide to start iOS 3"><img src="site/arrow.png" width="27" height="16" alt=""></button>
+            </div>
+          </div>
+          <div id="black"></div>
+          <img id="ios3" src="site/ios3.png" width="320" height="480" alt="Drawing of an iOS 3 home screen">
+        </div>
+        <button type="button" id="homebtn" aria-label="Go back to Thr0wback"><span></span></button>
+      </div>
+      <p id="caption" class="small" aria-live="polite">Slide to start iOS 3.</p>
+    </div>
+    <div class="clear"></div>
+  </div>
+</div>
+
+<div id="how" class="dark">
+  <div class="wrap">
+    <h2>iOS 4 never leaves.</h2>
+    <p class="lead">Its kernel stays in charge while iOS 3 runs on top, in a space of its own. To go back, hold Power and Home for 10 seconds.</p>
+    <div class="stack">
+      <div class="slab s1"><b>iOS 3.1.3</b><span>Its home screen and apps, in their own space</span></div>
+      <div class="slab s2"><b>iOS 4.1</b><span>The kernel and launchd keep running</span></div>
+      <div class="slab s3"><b>iPhone 4</b><span>Bootchain and baseband stay as they are</span></div>
+    </div>
+  </div>
+</div>
+
+<div class="grey">
+  <div class="wrap">
+    <h2>Pick your year.</h2>
+    <p class="lead">Thr0wback downloads the firmware from Apple, straight to the phone.</p>
+    <table class="compare">
+      <thead>
+        <tr><td></td><th scope="col">iOS 3.1.3</th><th scope="col">iOS 2.2.1</th></tr>
+      </thead>
+      <tbody>
+        <tr><th scope="row">Status</th><td>Starts to its home screen</td><td>Still in progress</td></tr>
+        <tr><th scope="row">Download</th><td>291 MB</td><td>246 MB</td></tr>
+        <tr><th scope="row">Space needed</th><td>1 GB</td><td>2 GB</td></tr>
+        <tr><th scope="row">Where it lives</th><td>In its own space</td><td>In a folder</td></tr>
+      </tbody>
+    </table>
+    <p class="small">Installing iOS 3 takes about 30 to 60 minutes. Use Wi-Fi and keep the charger in.</p>
+  </div>
+</div>
+
+<div id="packages">
+  <div class="wrap">
+    <h2>More for old iPhones.</h2>
+    <div id="list">
+      <div class="pkg" data-id="com.skyglow.weatherx">
+        <a class="get" href="debs/Weather%20%26%20Stocks.deb">Download</a>
+        <h3>Weather &amp; Stocks</h3>
+        <p>Gets the built-in Weather and Stocks apps working again, widgets included.</p>
+        <p class="small meta">Version 3.6 for iOS 2.0 to 7.9, by Requis, Electimon</p>
+      </div>
+      <div class="pkg" data-id="uk.invoxiplaygames.checkmatestore">
+        <a class="get" href="debs/checkmatestore-1.2.deb">Download</a>
+        <h3>Checkmate, Store!</h3>
+        <p>Turns off the App Store's device capability limits.</p>
+        <p class="small meta">Version 1.2 for iOS 2.0 or later, by InvoxiPlayGames</p>
+      </div>
+      <div class="pkg" data-id="com.danzatt.hfsplused">
+        <a class="get" href="debs/hfs_resize_0.1.0_iphoneos-arm.deb">Download</a>
+        <h3>HFS+ editor</h3>
+        <p>Resizes the HFS partitions on your device.</p>
+        <p class="small meta">Version 0.1.0, by danzatt</p>
+      </div>
+      <div class="pkg" data-id="com.thr0wback.servefile">
+        <a class="get" href="debs/com.thr0wback.servefile_0.0.1_iphoneos-arm.deb">Download</a>
+        <h3>Serve file</h3>
+        <p>Sends one file off your iPhone over Wi-Fi, then stops.</p>
+        <p class="small meta">Version 0.0.1</p>
+      </div>
+      <div class="pkg" data-id="com.thr0wback.booter">
+        <a class="get" href="debs/thr0wback_0.1.11_iphoneos-arm.deb">Download</a>
+        <h3>Thr0wback booter</h3>
+        <p>The first, experimental Thr0wback: boots a second, older iOS with kloader.</p>
+        <p class="small meta">Version 0.1.11 for iOS 4.0 or later, by Thr0wback</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div id="add" class="grey">
+  <div class="wrap">
+    <h2>Add the repo.</h2>
+    <p class="lead">Open this page on your iPhone and choose your app, or type the address in as a new source.</p>
+    <p class="address"><span id="url">http://omar-coderlegacyiphone.github.io/Cydia-repo/</span></p>
+    <p class="actions">
+      <a class="btn" id="cydia" href="cydia://url/https://cydia.saurik.com/api/share#?source=http://omar-coderlegacyiphone.github.io/Cydia-repo/">Add to Cydia</a>
+      <a class="btn alt" id="sileo" href="sileo://source/http://omar-coderlegacyiphone.github.io/Cydia-repo/">Add to Sileo</a>
+      <a class="btn alt" id="zebra" href="zbra://sources/add/http://omar-coderlegacyiphone.github.io/Cydia-repo/">Add to Zebra</a>
+      <button type="button" class="more" id="copy">Copy address</button>
+    </p>
+  </div>
+</div>
+
+<div class="foot">
+  <div class="wrap small">
+    <p>Thr0wback was made by Omar with Claude, an AI by Anthropic. Other packages belong to their authors. The iOS 3 screen above is a drawing, not a screenshot.</p>
+    <p>Not affiliated with Apple. iPhone and iOS are trademarks of their owners. <a href="https://github.com/Omar-coderlegacyiphone/thr0wback">Thr0wback on GitHub</a></p>
+  </div>
+</div>
+
+<script src="site/site.js"></script>
+</body>
+</html>
