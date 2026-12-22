@@ -10,14 +10,26 @@
 <!-- Everything here loads by relative address, so the page works over plain http.
      The CSS and JS are written for iOS 4's Safari as well as new browsers: no flexbox, no fetch, no let/const. -->
 <link rel="stylesheet" href="site/style.css">
+<link rel="stylesheet" href="site/home.css">
 </head>
 <body class="repo">
+<script>document.body.className="repo js flat"</script>
 
-<!-- the logo, as big as the page: the bottom of an old iPhone's screen, and its Home button -->
-<div id="add" class="glass">
-  <div class="wrap">
-    <h1>Omar's Repo</h1>
+<!-- follows you down the page once the opening is gone (new browsers only) -->
+<div id="bar" aria-hidden="true"><div class="barin">
+  <a class="barname" href="#add">Omar's Repo</a>
+  <a class="btn tiny" href="#add">Add repo</a>
+  <a class="btn tiny line" href="#packages">All releases</a>
+</div></div>
+
+<!-- opens on the logo (a screen and its Home button), then pulls back to the whole phone -->
+<div id="add" class="open">
+  <div class="side1">
+    <h1>Omar's <span>Repo</span></h1>
     <p class="lead">Tweaks and tools for old iPhones.</p>
+  </div>
+  <div class="side2">
+    <p class="twin" aria-hidden="true">Repo</p>
     <p class="actions">
       <a class="btn" id="cydia" href="cydia://url/https://cydia.saurik.com/api/share#?source=http://omar-coderlegacyiphone.github.io/Cydia-repo/">Add to Cydia</a>
       <a class="btn alt" id="sileo" href="sileo://source/http://omar-coderlegacyiphone.github.io/Cydia-repo/">Add to Sileo</a>
@@ -25,43 +37,94 @@
     </p>
     <p class="address"><span id="url">http://omar-coderlegacyiphone.github.io/Cydia-repo/</span> <button type="button" class="more" id="copy">Copy address</button></p>
   </div>
+  <div id="spot"></div>
+  <div id="hst"><canvas id="homegl" aria-hidden="true"></canvas><div id="phone" class="p3d"><div class="ph">
+    <i class="ear"></i><i class="cam"></i>
+    <div class="scr">
+      <div class="icons">
+        <button type="button" class="ic" data-app="com.skyglow.weatherx"><img src="site/i-weather.png" width="72" height="72" alt="">Weather</button>
+        <button type="button" class="ic" data-app="uk.invoxiplaygames.checkmatestore"><img src="site/i-checkmate.png" width="72" height="72" alt="">Checkmate</button>
+        <button type="button" class="ic" data-app="com.danzatt.hfsplused"><img src="site/i-hfs.png" width="72" height="72" alt="">HFS+ editor</button>
+        <button type="button" class="ic" data-app="com.thr0wback.servefile"><img src="site/i-servefile.png" width="72" height="72" alt="">Serve file</button>
+        <button type="button" class="ic" data-app="com.throwback.app"><img src="site/i-thr0wback.png" width="72" height="72" alt="">Thr0wback</button>
+        <button type="button" class="ic" data-app="com.thr0wback.booter"><img src="site/i-booter.png" width="72" height="72" alt="">Booter</button>
+      </div>
+      <p class="tip">Tap an app</p>
+      <div id="app" aria-live="polite"></div>
+    </div>
+    <button type="button" class="hb" id="homebtn" aria-label="Back to the phone's home screen"><b></b></button>
+  </div></div></div>
+  <div id="logo" aria-hidden="true"><i id="lglass"></i><i id="lring"><b id="lsq"></b></i></div>
+  <div class="clear"></div>
 </div>
-<div class="chin"><a class="home" href="#packages" aria-label="Go to the releases"><b></b></a></div>
+
+<div id="releases">
+  <div class="tile t-sky" data-id="com.skyglow.weatherx"><div class="in">
+    <h2>Weather &amp; Stocks</h2>
+    <p class="what">The built-in Weather and Stocks apps work again, widgets included.</p>
+    <p class="act"><a class="btn small2" data-get="com.skyglow.weatherx" href="debs/Weather%20%26%20Stocks.deb">Download</a></p>
+    <div class="sc" aria-hidden="true"><div class="crop"><div class="ph"><div class="scr">
+      <div class="wx"><i class="sun"></i><b>22&deg;</b><span>Sunny</span></div>
+      <div class="stk"><img src="site/chart.png" width="284" height="110" alt=""><i class="veil"></i></div>
+    </div></div></div></div>
+  </div></div>
+
+  <div class="tile t-ink" data-id="uk.invoxiplaygames.checkmatestore"><div class="in">
+    <h2>Checkmate, Store!</h2>
+    <p class="what">Turns off the App Store's device capability limits.</p>
+    <p class="act"><a class="btn small2" data-get="uk.invoxiplaygames.checkmatestore" href="debs/checkmatestore-1.2.deb">Download</a></p>
+    <div class="sc" aria-hidden="true"><div class="req">
+      <p><i>&#10003;</i><span>Requires a gyroscope</span></p>
+      <p><i>&#10003;</i><span>Requires a front camera</span></p>
+      <p><i>&#10003;</i><span>Requires a camera flash</span></p>
+    </div></div>
+  </div></div>
+
+  <div class="tile t-pale" data-id="com.danzatt.hfsplused"><div class="in">
+    <h2>HFS+ editor</h2>
+    <p class="what">Resizes the partitions on your device.</p>
+    <p class="act"><a class="btn small2" data-get="com.danzatt.hfsplused" href="debs/hfs_resize_0.1.0_iphoneos-arm.deb">Download</a></p>
+    <div class="sc" aria-hidden="true"><div class="disk" id="disk"><div class="sys" id="sys"><span>System</span></div><div class="dat"><span>Data</span></div><i id="grip"></i></div></div>
+  </div></div>
+
+  <div class="tile t-sea" data-id="com.thr0wback.servefile"><div class="in">
+    <h2>Serve file</h2>
+    <p class="what">Sends one file off your iPhone over Wi-Fi, then stops.</p>
+    <p class="act"><a class="btn small2" data-get="com.thr0wback.servefile" href="debs/com.thr0wback.servefile_0.0.1_iphoneos-arm.deb">Download</a></p>
+    <div class="sc" aria-hidden="true"><div class="send"><img class="mini" src="site/front.png" width="194" height="376" alt=""><div class="mac"><i></i></div><div class="doc"><img src="site/i-servefile.png" width="72" height="72" alt=""></div></div></div>
+  </div></div>
+
+  <div class="tile t-ink" data-id="com.throwback.app"><div class="in">
+    <h2>Thr0wback</h2>
+    <p class="what">Starts iOS 3 on an iPhone 4 that runs iOS 4.1. Free beta.</p>
+    <p class="act"><a class="btn small2" data-get="com.throwback.app" href="debs/com.throwback.app_2.53_iphoneos-arm.deb">Download</a> <a class="btn small2 ghost" href="thr0wback.html">See it in 3D</a></p>
+    <div class="sc" aria-hidden="true"><img class="still" src="site/s1.jpg" width="520" height="400" alt=""></div>
+  </div></div>
+
+  <div class="tile t-pale" data-id="com.thr0wback.booter"><div class="in">
+    <h2>Thr0wback booter</h2>
+    <p class="what">An experiment: boots a second, older iOS with kloader.</p>
+    <p class="act"><a class="btn small2" data-get="com.thr0wback.booter" href="debs/thr0wback_0.1.11_iphoneos-arm.deb">Download</a></p>
+    <div class="sc" aria-hidden="true"><div class="crop"><div class="ph"><div class="scr boot"><b>iOS 4.0</b><span class="track"><span></span></span></div></div></div></div>
+  </div></div>
+  <div class="clear"></div>
+</div>
 
 <div id="packages">
   <div class="wrap">
-    <h2>Releases</h2>
+    <h2>What runs on your iOS?</h2>
+    <p class="lead">Every package in the repo. Pick your version.</p>
+    <div id="pick"></div>
+    <p class="small" id="count" aria-live="polite"></p>
     <div id="list">
-      <div class="pkg big" data-id="com.throwback.app" data-for="a jailbroken iPhone 4 on iOS 4.1" data-by="Omar">
-        <a class="get" href="debs/com.throwback.app_2.53_iphoneos-arm.deb">Download</a>
-        <img class="icon" src="site/i-thr0wback.png" width="57" height="57" alt="">
-        <h3><a href="thr0wback.html">Thr0wback</a></h3>
-        <p>Starts iOS 3.1.3 on top of the iOS 4.1 you already have. Free beta.</p>
-        <p class="small meta">Version 2.53 for a jailbroken iPhone 4 on iOS 4.1, by Omar</p>
-        <p class="tour"><a href="thr0wback.html">See it in 3D, and what works</a></p>
-      </div>
-      <div class="pkg" data-id="com.thr0wback.servefile" data-by="Omar">
-        <a class="get" href="debs/com.thr0wback.servefile_0.0.1_iphoneos-arm.deb">Download</a>
-        <img class="icon" src="site/i-servefile.png" width="57" height="57" alt="">
-        <h3>Serve file</h3>
-        <p>Sends one file off your iPhone over Wi-Fi, then stops.</p>
-        <p class="small meta">Version 0.0.1, by Omar</p>
-      </div>
-      <div class="pkg" data-id="com.thr0wback.booter" data-by="Omar">
-        <a class="get" href="debs/thr0wback_0.1.11_iphoneos-arm.deb">Download</a>
-        <img class="icon" src="site/i-booter.png" width="57" height="57" alt="">
-        <h3>Thr0wback booter</h3>
-        <p>The first, experimental Thr0wback: boots a second, older iOS with kloader.</p>
-        <p class="small meta">Version 0.1.11 for iOS 4.0 or later, by Omar</p>
-      </div>
-      <div class="pkg" data-id="com.skyglow.weatherx">
+      <div class="pkg" data-id="com.skyglow.weatherx" data-ios="2-7">
         <a class="get" href="debs/Weather%20%26%20Stocks.deb">Download</a>
         <img class="icon" src="site/i-weather.png" width="57" height="57" alt="">
         <h3>Weather &amp; Stocks</h3>
         <p>Gets the built-in Weather and Stocks apps working again, widgets included.</p>
         <p class="small meta">Version 3.6 for iOS 2.0 to 7.9, by Requis, Electimon</p>
       </div>
-      <div class="pkg" data-id="uk.invoxiplaygames.checkmatestore">
+      <div class="pkg" data-id="uk.invoxiplaygames.checkmatestore" data-ios="2-">
         <a class="get" href="debs/checkmatestore-1.2.deb">Download</a>
         <img class="icon" src="site/i-checkmate.png" width="57" height="57" alt="">
         <h3>Checkmate, Store!</h3>
@@ -74,6 +137,27 @@
         <h3>HFS+ editor</h3>
         <p>Resizes the HFS partitions on your device.</p>
         <p class="small meta">Version 0.1.0, by danzatt</p>
+      </div>
+      <div class="pkg" data-id="com.thr0wback.servefile" data-by="Omar">
+        <a class="get" href="debs/com.thr0wback.servefile_0.0.1_iphoneos-arm.deb">Download</a>
+        <img class="icon" src="site/i-servefile.png" width="57" height="57" alt="">
+        <h3>Serve file</h3>
+        <p>Sends one file off your iPhone over Wi-Fi, then stops.</p>
+        <p class="small meta">Version 0.0.1, by Omar</p>
+      </div>
+      <div class="pkg" data-id="com.throwback.app" data-for="a jailbroken iPhone 4 on iOS 4.1" data-by="Omar" data-ios="4-4" data-fixed="1">
+        <a class="get" href="debs/com.throwback.app_2.53_iphoneos-arm.deb">Download</a>
+        <img class="icon" src="site/i-thr0wback.png" width="57" height="57" alt="">
+        <h3><a href="thr0wback.html">Thr0wback</a></h3>
+        <p>Starts iOS 3.1.3 on top of the iOS 4.1 you already have. Free beta.</p>
+        <p class="small meta">Version 2.53 for a jailbroken iPhone 4 on iOS 4.1, by Omar</p>
+      </div>
+      <div class="pkg" data-id="com.thr0wback.booter" data-by="Omar" data-ios="4-">
+        <a class="get" href="debs/thr0wback_0.1.11_iphoneos-arm.deb">Download</a>
+        <img class="icon" src="site/i-booter.png" width="57" height="57" alt="">
+        <h3>Thr0wback booter</h3>
+        <p>The first, experimental Thr0wback: boots a second, older iOS with kloader.</p>
+        <p class="small meta">Version 0.1.11 for iOS 4.0 or later, by Omar</p>
       </div>
     </div>
   </div>
@@ -93,11 +177,14 @@
 
 <div class="foot">
   <div class="wrap small">
-    <p>Omar's Repo and Thr0wback were made by Omar with Claude, an AI by Anthropic. Packages by other people belong to their authors.</p>
+    <p>Omar's Repo and Thr0wback were made by Omar with Claude, an AI by Anthropic. Packages by other people belong to their authors. The screens on this page are drawings, not screenshots.</p>
+    <p>3D model: <a href="https://skfb.ly/onLnO">"iPhone 4"</a> by Sexy Dog, licensed under <a href="http://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution 4.0</a>. Changed: converted for the web, relit, and a working screen added.</p>
     <p>Not affiliated with Apple. iPhone and iOS are trademarks of their owners. <a href="https://github.com/Omar-coderlegacyiphone">Omar on GitHub</a></p>
   </div>
 </div>
 
+<script src="site/phone3d.js"></script>
+<script src="site/home.js"></script>
 <script src="site/repo.js"></script>
 </body>
 </html>

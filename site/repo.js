@@ -101,6 +101,7 @@
     }
     each("[data-version]",function(n){ var b=best[n.getAttribute("data-version")]; if(b) n.innerHTML=b.Version.replace(/[<&]/g,""); });
     each("[data-get]",function(n){ var id=n.getAttribute("data-get"); if(best[id]) link(n,id,best[id].Filename); });
+    if(window.onRepo) window.onRepo(best);
   }
 
   each(".get",function(a){ if(ios) a.innerHTML="Get"; link(a,a.parentNode.getAttribute("data-id")); });
