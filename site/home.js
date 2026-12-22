@@ -148,7 +148,7 @@
     if(n.getAttribute("data-fixed") || !f) return !m?"ask":!within(v,+m[0],+m[1])?"no":v>18?"no":v>=15?"root":"yes";
     for(i=0;i<f.length;i++){
       lo=major(/firmware \(>=? ?([\d.]+)/,f[i].Depends); hi=major(/firmware \(<= ?([\d.]+)/,f[i].Depends) || major(/firmware \(<<? ?([\d.]+)/,f[i].Depends)-1; if(hi<0) hi=0;
-      s=!within(v,lo,hi)?"no":/arm64/.test(f[i].Architecture)?(v>=15?"yes":"no"):v>18?"no":v>=15?"root":lo || hi?"yes":"ask";
+      s=!within(v,lo,hi) || (m && v<+m[0])?"no":m && +m[1] && v>+m[1]?(n.getAttribute("data-more")?"ask":"no"):/arm64/.test(f[i].Architecture)?(v>=15?"yes":"no"):v>18?"no":v>=15?"root":lo || hi?"yes":"ask";
       if(s==="yes") return s;
       if(s!=="no") got=s;
     }
@@ -185,10 +185,11 @@
   for(var i=0;i<VERS.length;i++) (function(v){
     var b=document.createElement("button"); b.type="button"; b.setAttribute("data-v",v); b.innerHTML=v||"All"; if(v) b.setAttribute("aria-label","iOS "+v); b.onclick=function(){ sort(v); }; pick.appendChild(b);
   })(VERS[i]);
+  each("[data-pick]",function(a){ a.addEventListener("click",function(){ sort(+a.getAttribute("data-pick")); },false); });
   // repo.js calls this once it has read the repo's own Packages file
   window.onRepo=function(best,all){
     for(var i=0;i<all.length;i++){ var p=all[i]; if(p.Version===best[p.Package].Version) (files[p.Package]=files[p.Package]||[]).push(p); }
-    each(".tile",function(n){ if(!best[n.getAttribute("data-id")]) n.parentNode.removeChild(n); });
+    each(".tile",function(n){ var id=n.getAttribute("data-id"); if(id && !best[id]) n.parentNode.removeChild(n); });
     each(".ic",function(n){ if(!best[n.getAttribute("data-app")]) n.parentNode.removeChild(n); });
     sort(on);
     if(ios) return;

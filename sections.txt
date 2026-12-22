@@ -13,3 +13,22 @@ com.skyglow.tlsfix  fix broken apps
 dev.playday3008.legacywififix  System
 com.mllr.mobileterminal  Extras
 com.githublegacy.app  Extras
+com.mbucc9000.qrscanner  Extras
+io.github.stivengjekaj.groovelet  Extras
+com.mbucc9000.swipetype  Tweaks
+com.mbucc9000.heicfix  fix broken apps
+com.mbucc9000.messagesearch  Tweaks
+com.mbucc9000.cameralevel  Tweaks
+com.mbucc9000.locknc  Tweaks
+com.mbucc9000.apptime  Tweaks
+com.mbucc9000.keepcydia  Tweaks
+com.mbucc9000.vnodelimit  System
+com.itsallexb.splitviewenabler  Tweaks
+com.itsallexb.defaultapps  Tweaks
+dev.traurige.batterybuddy  Tweaks
+xyz.skitty.sushi  Tweaks
+moe.waru.jikan  Tweaks
+ch.xxtou.hudapp.jb  Tweaks
+com.yves.crescendo  Tweaks
+com.aronsz26.lockscreenrestore  Tweaks
+com.burc334.hidebreadcrumbs  Tweaks

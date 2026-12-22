@@ -100,6 +100,9 @@
 .w2{left:50px;top:72px;width:160px;height:160px;-webkit-border-radius:110px;border-radius:110px}
 .w1{left:100px;top:122px;width:60px;height:60px;-webkit-border-radius:60px;border-radius:60px}
 .waves .w0{left:138px;top:162px;width:44px;height:44px;border:0;-webkit-border-radius:22px;border-radius:22px;background:#1a1206}
+.shelf{width:396px;margin:26px auto 0;text-align:center}
+.shelf span{display:inline-block;width:124px;height:94px;vertical-align:top;font-size:12px;line-height:16px}
+.shelf img{display:block;margin:0 auto 6px;-webkit-border-radius:13px;border-radius:13px}
 .lock{position:relative;width:220px;height:300px;margin:0 auto}
 .hoop{position:absolute;left:60px;top:26px;width:64px;height:90px;border:18px solid #fff;border-bottom:0;-webkit-border-top-left-radius:50px;-webkit-border-top-right-radius:50px;border-radius:50px 50px 0 0}
 .lock .body{position:absolute;left:34px;top:102px;width:152px;height:112px;-webkit-border-radius:22px;border-radius:22px;background:#8f7ff5}
@@ -159,7 +162,7 @@
 .modern .open .scr::before{content:"";position:absolute;left:0;top:0;right:0;bottom:0;background:#2fd0a5;opacity:0;transition:opacity .7s;pointer-events:none}
 .wait .scr::before{opacity:1!important}
 .icons{position:relative}
-.modern .ic:nth-child(2){transition-delay:.06s}.modern .ic:nth-child(3){transition-delay:.12s}.modern .ic:nth-child(4){transition-delay:.18s}.modern .ic:nth-child(5){transition-delay:.24s}.modern .ic:nth-child(6){transition-delay:.3s}.modern .ic:nth-child(7){transition-delay:.36s}.modern .ic:nth-child(8){transition-delay:.42s}.modern .ic:nth-child(9){transition-delay:.48s}.modern .ic:nth-child(10){transition-delay:.54s}
+.modern .ic:nth-child(2){transition-delay:.06s}.modern .ic:nth-child(3){transition-delay:.12s}.modern .ic:nth-child(4){transition-delay:.18s}.modern .ic:nth-child(5){transition-delay:.24s}.modern .ic:nth-child(6){transition-delay:.3s}.modern .ic:nth-child(7){transition-delay:.36s}.modern .ic:nth-child(8){transition-delay:.42s}.modern .ic:nth-child(9){transition-delay:.48s}.modern .ic:nth-child(10){transition-delay:.54s}.modern .ic:nth-child(11){transition-delay:.6s}.modern .ic:nth-child(12){transition-delay:.66s}
 .modern #logo{position:absolute;left:0;top:0;right:0;bottom:0;z-index:3;overflow:hidden;background:#2fd0a5;transition:opacity .35s;opacity:0;pointer-events:none}
 .modern .logo #logo{display:block;opacity:1}
 .modern #logo.show{display:block}
@@ -193,6 +196,9 @@
 .move .waves i{transition:opacity .4s}
 .move .w0{transition-delay:.3s!important}.move .w1{transition-delay:.6s!important}.move .w2{transition-delay:.9s!important}.move .w3{transition-delay:1.2s!important}
 .move .tile:not(.seen) .waves i{opacity:.14}
+.move .shelf span{transition:transform .5s cubic-bezier(.2,1.3,.4,1),opacity .3s}
+.move .shelf span:nth-child(2){transition-delay:0.07s}.move .shelf span:nth-child(3){transition-delay:0.14s}.move .shelf span:nth-child(4){transition-delay:0.21s}.move .shelf span:nth-child(5){transition-delay:0.28s}.move .shelf span:nth-child(6){transition-delay:0.35s}.move .shelf span:nth-child(7){transition-delay:0.42s}.move .shelf span:nth-child(8){transition-delay:0.49s}.move .shelf span:nth-child(9){transition-delay:0.56s}
+.move .tile:not(.seen) .shelf span{transform:scale(.4);opacity:0}
 .move .hoop{transition:transform .5s .5s cubic-bezier(.3,1.6,.5,1)}
 .move .tile:not(.seen) .hoop{transform:translateY(-22px) rotate(-14deg)}
 .move .typed{transition:max-width 1s .5s steps(8);max-width:8ch}
@@ -236,6 +242,8 @@
   .req{width:276px}
   .req p{height:64px;line-height:64px;padding-left:66px;font-size:17px}
   .req i{left:16px;top:14px}
+  .shelf{width:276px;margin-top:0}.shelf span{width:91px;height:84px;font-size:10px;line-height:14px}
+  .act [data-pick]{padding-left:11px;padding-right:11px}
   .waves,.lock{-webkit-transform:scale(.88);transform:scale(.88);-webkit-transform-origin:50% 0;transform-origin:50% 0}
   .tty{font-size:14px;padding-left:14px}
   .send{-webkit-transform:scale(.68);transform:scale(.68);-webkit-transform-origin:0 0;transform-origin:0 0;margin:0 0 0 50%;left:-150px}
@@ -243,3 +251,8 @@
   .repo #packages{padding:64px 0}
 }
 @media (max-width:760px){ .repo.modern #packages{scroll-margin-top:0} }
+@media (max-width:350px){
+  .in h2{font-size:27px}
+  .act [data-pick]{padding-left:9px;padding-right:9px;margin:0 2px;font-size:14px}
+  #bar .line{display:none}
+}
