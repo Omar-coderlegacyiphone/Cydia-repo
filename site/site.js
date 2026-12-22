@@ -29,8 +29,8 @@
   var hero=$("top"), hphone=$("hphone"), digit=$("digit");
   function fitHero(){
     if(!modern) return;
-    var w=hero.offsetWidth, h=hero.offsetHeight;
-    hphone.style.setProperty("--s",Math.min(w*(w<760?0.6:0.68)/739,h*0.92/739,1.25).toFixed(3));
+    // sized from the lettering, so "iOS 3" always shows around the phone
+    hphone.style.setProperty("--s",(parseFloat(getComputedStyle(hero.querySelector(".word")).fontSize)/495).toFixed(3));
   }
   fitHero();
   window.addEventListener("resize",fitHero,false);
