@@ -17,9 +17,9 @@
 #hst{position:relative;height:560px;margin-top:30px}
 #hst .p3d{left:50%;margin-left:-188px;top:6px;-webkit-transform:scale(.74);transform:scale(.74);-webkit-transform-origin:50% 0;transform-origin:50% 0}
 .open .scr{background:#2fd0a5;background:-webkit-gradient(linear,left top,left bottom,from(#1a9474),to(#0a4a39));background:linear-gradient(#1a9474,#0a4a39)}
-.icons{padding:44px 0 0 7px}
-.ic{float:left;width:102px;height:122px;padding:0;border:0;background:none;color:#fff;font:bold 13px/18px "Helvetica Neue",Helvetica,Arial,sans-serif;text-align:center;text-shadow:0 1px 2px rgba(0,40,28,.7);cursor:pointer}
-.ic img{margin:0 auto 7px;-webkit-border-radius:16px;border-radius:16px;-webkit-box-shadow:0 2px 5px rgba(0,30,20,.45);box-shadow:0 2px 5px rgba(0,30,20,.45)}
+.icons{padding:26px 0 0 8px}
+.ic{float:left;width:76px;height:98px;padding:0;border:0;background:none;color:#fff;font:bold 11px/15px "Helvetica Neue",Helvetica,Arial,sans-serif;text-align:center;text-shadow:0 1px 2px rgba(0,40,28,.7);cursor:pointer}
+.ic img{margin:0 auto 5px;-webkit-border-radius:13px;border-radius:13px;-webkit-box-shadow:0 2px 5px rgba(0,30,20,.45);box-shadow:0 2px 5px rgba(0,30,20,.45)}
 .ic:active img{opacity:.6}
 .tip{position:absolute;left:0;right:0;bottom:22px;font-size:17px;text-align:center;color:#d6fff2}
 #app{display:none;position:absolute;left:0;top:0;width:320px;height:480px;background:#f5f5f7;color:#1d1d1f;text-align:left}
@@ -83,15 +83,52 @@
 .boot .track{width:190px;margin:26px auto 0}
 .boot .track span{width:100%}
 
+.t-sun .in{background:#ffc04d;background:-webkit-gradient(linear,left top,left bottom,from(#ffdf9e),to(#ffb733));background:linear-gradient(#ffdf9e,#ffb733)}
+.t-sun .what{color:#4a3309}
+.t-sun .btn{background:#1a1206}
+.t-sun .btn:hover{background:#3d2c10}
+.t-vio .in{background:#221b52;color:#f6f4ff}
+.t-vio .what{color:#c9c2f5}
+.t-vio .btn{background:#fff;color:#221b52}
+.t-vio .btn:hover{background:#ddd8ff}
+.small2.grey2{background:#dcdce1;color:#0b0b0d}
+.small2.grey2:hover{background:#cbcbd1}
+.nb{white-space:nowrap}
+.waves{position:relative;width:320px;height:300px;margin:0 auto}
+.waves i{position:absolute;border:30px solid transparent;border-top-color:#1a1206}
+.w3{left:0;top:22px;width:260px;height:260px;-webkit-border-radius:160px;border-radius:160px}
+.w2{left:50px;top:72px;width:160px;height:160px;-webkit-border-radius:110px;border-radius:110px}
+.w1{left:100px;top:122px;width:60px;height:60px;-webkit-border-radius:60px;border-radius:60px}
+.waves .w0{left:138px;top:162px;width:44px;height:44px;border:0;-webkit-border-radius:22px;border-radius:22px;background:#1a1206}
+.lock{position:relative;width:220px;height:300px;margin:0 auto}
+.hoop{position:absolute;left:60px;top:26px;width:64px;height:90px;border:18px solid #fff;border-bottom:0;-webkit-border-top-left-radius:50px;-webkit-border-top-right-radius:50px;border-radius:50px 50px 0 0}
+.lock .body{position:absolute;left:34px;top:102px;width:152px;height:112px;-webkit-border-radius:22px;border-radius:22px;background:#8f7ff5}
+.lock b{position:absolute;left:0;right:0;top:240px;font-size:22px;color:#c9c2f5}
+.tty{width:82%;max-width:430px;height:220px;margin:24px auto 0;padding:20px 0 0 20px;text-align:left;font:16px/28px Menlo,Consolas,Courier,monospace;color:#d8ffe9;border:1px solid #2f3a34;-webkit-border-radius:16px;border-radius:16px;background:#07100c;overflow:hidden;white-space:nowrap;-webkit-box-sizing:border-box;box-sizing:border-box}
+.tty i{display:inline-block;width:9px;height:18px;background:#2fd0a5;vertical-align:-3px}
+.typed{display:inline-block;overflow:hidden;vertical-align:bottom}
+.scr.rel{background:#fff;color:#1d1d1f;text-align:left}
+.rel .top{height:44px;line-height:44px;text-align:center;font-size:19px;font-weight:bold;color:#fff;background:#24292e}
+.rel p{height:50px;padding:10px 16px 0;border-bottom:1px solid #d8d8dc;font-size:14px;line-height:20px;color:#6e6e73}
+.rel p b{display:block;color:#1d1d1f;font-size:16px}
+.rel .track{position:absolute;right:16px;top:131px;width:120px;height:8px;margin:0;border-color:#b9c3de;background:#e8ebf4}
+.rel .track span{height:8px;width:100%}
+
 /* the list, and which iOS each one runs on */
 .repo #packages{border-top:0;padding:104px 0}
 #pick{margin-top:30px}
-#pick button{height:44px;min-width:64px;padding:0 17px;margin:0 8px 8px 0;border:0;-webkit-border-radius:22px;border-radius:22px;background:#e8e8ed;color:#1d1d1f;font-size:17px;cursor:pointer}
+#pick button{height:44px;min-width:44px;padding:0 9px;margin:0 6px 8px 0;border:0;-webkit-border-radius:22px;border-radius:22px;background:#e8e8ed;color:#1d1d1f;font-size:17px;cursor:pointer}
 #pick button:hover{background:#d9d9de}
 #pick button.on{background:#0b0b0d;color:#fff}
-#count{margin-top:8px;min-height:20px}
+#count{margin-top:14px;font-size:21px;font-weight:600}
+#jail{margin-top:4px;min-height:20px}
+.pkg .fits{font-size:14px;font-weight:600;color:#6e6e73}
+.pkg .fits.yes{color:#1a7a35}
+.pkg .fits.yes:before{content:"\2713\00a0"}
+.pkg .fits.root{color:#8a5a00}
 .repo #list{margin-top:24px}
-.pkg.off .icon,.pkg.off h3,.pkg.off p,.pkg.off .get{opacity:.32}
+.pkg.off .icon,.pkg.off h3,.pkg.off p,.pkg.off .get{opacity:.38}
+.pkg.off .fits{opacity:1}
 
 /* ---- new browsers: the pull-back from the logo ---- */
 .modern .open{height:100vh;min-height:620px;max-height:1300px;padding:0;text-align:left}
@@ -122,7 +159,7 @@
 .modern .open .scr::before{content:"";position:absolute;left:0;top:0;right:0;bottom:0;background:#2fd0a5;opacity:0;transition:opacity .7s;pointer-events:none}
 .wait .scr::before{opacity:1!important}
 .icons{position:relative}
-.modern .ic:nth-child(2){transition-delay:.06s}.modern .ic:nth-child(3){transition-delay:.12s}.modern .ic:nth-child(4){transition-delay:.18s}.modern .ic:nth-child(5){transition-delay:.24s}.modern .ic:nth-child(6){transition-delay:.3s}
+.modern .ic:nth-child(2){transition-delay:.06s}.modern .ic:nth-child(3){transition-delay:.12s}.modern .ic:nth-child(4){transition-delay:.18s}.modern .ic:nth-child(5){transition-delay:.24s}.modern .ic:nth-child(6){transition-delay:.3s}.modern .ic:nth-child(7){transition-delay:.36s}.modern .ic:nth-child(8){transition-delay:.42s}.modern .ic:nth-child(9){transition-delay:.48s}.modern .ic:nth-child(10){transition-delay:.54s}
 .modern #logo{position:absolute;left:0;top:0;right:0;bottom:0;z-index:3;overflow:hidden;background:#2fd0a5;transition:opacity .35s;opacity:0;pointer-events:none}
 .modern .logo #logo{display:block;opacity:1}
 .modern #logo.show{display:block}
@@ -153,6 +190,17 @@
 .move .held .sys,.move .held #grip{transition:none}
 .move .doc{transition:transform 1.5s .4s cubic-bezier(.5,0,.15,1)}
 .move .tile:not(.seen) .doc{transform:translate(-239px,40px)}
+.move .waves i{transition:opacity .4s}
+.move .w0{transition-delay:.3s!important}.move .w1{transition-delay:.6s!important}.move .w2{transition-delay:.9s!important}.move .w3{transition-delay:1.2s!important}
+.move .tile:not(.seen) .waves i{opacity:.14}
+.move .hoop{transition:transform .5s .5s cubic-bezier(.3,1.6,.5,1)}
+.move .tile:not(.seen) .hoop{transform:translateY(-22px) rotate(-14deg)}
+.move .typed{transition:max-width 1s .5s steps(8);max-width:8ch}
+.move .tile:not(.seen) .typed{max-width:0}
+.move .tty .out{transition:opacity .01s 1.7s}
+.move .tile:not(.seen) .tty .out{opacity:0}
+.move .rel .track span{transition:width 2.6s .5s cubic-bezier(.3,0,.3,1)}
+.move .tile:not(.seen) .rel .track span{width:0}
 .move .still{transition:transform 1.4s cubic-bezier(.2,.8,.2,1)}
 .move .tile:not(.seen) .still{transform:translateY(50px)}
 .move .boot .track span{transition:width 3.2s .4s linear}
@@ -188,6 +236,8 @@
   .req{width:276px}
   .req p{height:64px;line-height:64px;padding-left:66px;font-size:17px}
   .req i{left:16px;top:14px}
+  .waves,.lock{-webkit-transform:scale(.88);transform:scale(.88);-webkit-transform-origin:50% 0;transform-origin:50% 0}
+  .tty{font-size:14px;padding-left:14px}
   .send{-webkit-transform:scale(.68);transform:scale(.68);-webkit-transform-origin:0 0;transform-origin:0 0;margin:0 0 0 50%;left:-150px}
   .still{width:442px;height:340px;margin-left:-221px;top:-20px}
   .repo #packages{padding:64px 0}

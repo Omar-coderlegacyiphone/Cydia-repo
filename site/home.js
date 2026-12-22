@@ -6,7 +6,7 @@
   var calm=!!(window.matchMedia && matchMedia("(prefers-reduced-motion:reduce)").matches);
   var body=document.body, open=$("add"), hst=$("hst"), phone=$("phone"), spot=$("spot"), logo=$("logo"), app=$("app");
   var ios=/iPhone|iPod|iPad/.test(navigator.userAgent) || (/Mac/.test(navigator.platform) && navigator.maxTouchPoints>1);
-  if(ios) each("#releases [data-get]",function(a){ a.innerHTML="Get"; });
+  if(ios){ each("#releases [data-get]",function(a){ a.innerHTML="Get"; }); $("gh15").style.display="none"; } // Cydia and Sileo pick the right file themselves
 
   // ---- the opening: the logo is the bottom of a phone; pull back and there is the rest of it ----
   var EYE=2600, HOME=303.5, EDGE=236.5; // how far the Home button and the screen's bottom edge sit below the phone's middle
@@ -103,7 +103,7 @@
     make("p","",words(row.querySelectorAll("p")[0]),p);
     make("p","v",words(row.querySelector(".meta")),p);
     a=make("a","btn",words(g),p); a.href=g.href;
-    app.style.webkitTransformOrigin=app.style.transformOrigin=(58+(i%3)*102)+"px "+(80+Math.floor(i/3)*122)+"px";
+    app.style.webkitTransformOrigin=app.style.transformOrigin=(b.offsetLeft+38)+"px "+(b.offsetTop+30)+"px";
     app.className="on";
     if(modern) a.focus({preventScroll:true});
   }; });
@@ -134,32 +134,71 @@
   }
 
   // ---- which iOS each package runs on ----
-  var on=0, pick=$("pick"), VERS=[0,2,3,4,5,6,7];
+  // Apple went from iOS 18 straight to 26. 26.0.1 is the newest with a jailbreak (Dopamine's own list, December 2026).
+  var VERS=[0,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,26], on=0, pick=$("pick"), list=$("list"), files={}, order=[];
+  var JAIL={15:"Jailbreaks for iOS 15: Dopamine, or palera1n on A8 to A11.",16:"Jailbreaks for iOS 16: Dopamine, or palera1n on A8 to A11.",
+    17:"Dopamine works on iOS 17 with A8 to A13. With A14 and newer, only up to 17.3.1.",
+    18:"Dopamine works up to iOS 18.7.1, on A8 to A13 only.",
+    26:"Dopamine works on iOS 26.0 and 26.0.1, on A12 and A13 only. Nothing newer has a jailbreak yet."};
+  function major(re,d){ var m=re.exec(d||""); return m?parseInt(m[1],10):0; }
+  function within(v,lo,hi){ return (!lo || v>=lo) && (!hi || v<=hi); }
+  // yes, no, root (only on a rootful jailbreak: palera1n has one up to iOS 18, Dopamine doesn't) or ask (the package doesn't say)
+  function runs(n,v){
+    var f=files[n.getAttribute("data-id")], r=n.getAttribute("data-ios"), m=r?r.split("-"):null, got="no", i, lo, hi, s;
+    if(n.getAttribute("data-fixed") || !f) return !m?"ask":!within(v,+m[0],+m[1])?"no":v>18?"no":v>=15?"root":"yes";
+    for(i=0;i<f.length;i++){
+      lo=major(/firmware \(>=? ?([\d.]+)/,f[i].Depends); hi=major(/firmware \(<= ?([\d.]+)/,f[i].Depends) || major(/firmware \(<<? ?([\d.]+)/,f[i].Depends)-1; if(hi<0) hi=0;
+      s=!within(v,lo,hi)?"no":/arm64/.test(f[i].Architecture)?(v>=15?"yes":"no"):v>18?"no":v>=15?"root":lo || hi?"yes":"ask";
+      if(s==="yes") return s;
+      if(s!=="no") got=s;
+    }
+    return got;
+  }
+  var SAY={yes:"Compatible",no:"Not compatible",root:"Rootful jailbreak only",ask:"Not tested"}, RANK={yes:0,root:1,ask:2,no:3};
   function sort(v){
-    on=v; var yes=0, all=0, vague=0;
+    on=v; var yes=0, root=0, all=0, rows=[], i;
     each("button",function(b){ var me=+b.getAttribute("data-v")===v; b.className=me?"on":""; b.setAttribute("aria-pressed",me?"true":"false"); },pick);
     each(".pkg",function(n){
-      var r=n.getAttribute("data-ios"), m=r?r.split("-"):null, ok=!v || !m || ((!m[0] || v>=+m[0]) && (!m[1] || v<=+m[1]));
-      all++; if(ok && m) yes++; if(!m) vague++;
-      n.className=ok?"pkg":"pkg off";
+      if(!n.getAttribute("data-n")) n.setAttribute("data-n",order.push(1));
+      var s=v?runs(n,v):"", b=n.querySelector(".fits");
+      if(!b){ b=document.createElement("p"); n.appendChild(b); }
+      b.className="fits "+s; b.innerHTML=s?SAY[s]+(s==="yes"?" with iOS "+v:""):"";
+      n.className=s==="no"?"pkg off":"pkg"; all++; if(s==="yes") yes++; if(s==="root") root++;
+      rows.push([RANK[s]||0,+n.getAttribute("data-n"),n]);
     });
-    $("count").innerHTML=!v?all+" packages":yes+(yes===1?" package runs":" packages run")+" on iOS "+v+"."+(vague?" "+vague+(vague===1?" more doesn't":" more don't")+" say which iOS they need.":"");
+    rows.sort(function(a,b){ return a[0]-b[0] || a[1]-b[1]; });
+    for(i=0;i<rows.length;i++) list.appendChild(rows[i][2]);
+    $("count").innerHTML=!v?all+" packages":yes?yes+" of "+all+" packages "+(yes===1?"is":"are")+" compatible with iOS "+v:root?root+" of "+all+" packages, and only on a rootful jailbreak":"No packages for iOS "+v+" yet";
+    $("jail").innerHTML=JAIL[v]||"";
+    aim(v);
+  }
+  function path(p){ var a=p.Filename.split("/"); for(var i=0;i<a.length;i++) a[i]=encodeURIComponent(a[i]); return a.join("/"); }
+  // on a computer, Download gives the file made for the version you picked
+  function aim(v){
+    if(ios) return;
+    each(".pkg",function(n){
+      var f=files[n.getAttribute("data-id")], i, best=null; if(!f) return;
+      for(i=0;i<f.length;i++) if(!best || /arm64/.test(f[i].Architecture)===(v>=15)) best=f[i];
+      n.querySelector(".get").href=path(best);
+    });
   }
   for(var i=0;i<VERS.length;i++) (function(v){
-    var b=document.createElement("button"); b.type="button"; b.setAttribute("data-v",v); b.innerHTML=v?"iOS "+v:"All"; b.onclick=function(){ sort(v); }; pick.appendChild(b);
+    var b=document.createElement("button"); b.type="button"; b.setAttribute("data-v",v); b.innerHTML=v||"All"; if(v) b.setAttribute("aria-label","iOS "+v); b.onclick=function(){ sort(v); }; pick.appendChild(b);
   })(VERS[i]);
   // repo.js calls this once it has read the repo's own Packages file
-  window.onRepo=function(best){
-    function major(re,d){ var m=re.exec(d||""); return m?parseInt(m[1],10):""; }
-    each(".pkg",function(n){
-      if(n.getAttribute("data-fixed")) return; // the page knows better than the package
-      var d=(best[n.getAttribute("data-id")]||{}).Depends, lo=major(/firmware \(>= ([\d.]+)\)/,d), hi=major(/firmware \(<= ([\d.]+)\)/,d);
-      if(lo || hi) n.setAttribute("data-ios",lo+"-"+hi); else n.removeAttribute("data-ios");
-    });
+  window.onRepo=function(best,all){
+    for(var i=0;i<all.length;i++){ var p=all[i]; if(p.Version===best[p.Package].Version) (files[p.Package]=files[p.Package]||[]).push(p); }
     each(".tile",function(n){ if(!best[n.getAttribute("data-id")]) n.parentNode.removeChild(n); });
     each(".ic",function(n){ if(!best[n.getAttribute("data-app")]) n.parentNode.removeChild(n); });
     sort(on);
+    if(ios) return;
+    each("#releases [data-get]",function(a){ // two files for one package: the tile's main button is the one for older iOS
+      var f=files[a.getAttribute("data-get")]||[]; if(f.length<2) return;
+      for(var i=0;i<f.length;i++) if(/arm64/.test(f[i].Architecture)) $("gh15").href=path(f[i]); else a.href=path(f[i]);
+    });
   };
-  var mine=/(?:iPhone|CPU) OS (\d+)_/.exec(navigator.userAgent), my=mine?+mine[1]:0;
-  sort(my>=2 && my<=7?my:0);
+  var mine=/(?:iPhone|CPU) OS (\d+)_/.exec(navigator.userAgent), my=mine?+mine[1]:0, known=0;
+  var saf=/Version\/(\d+)/.exec(navigator.userAgent); if(mine && saf && +saf[1]>=26) my=+saf[1]; // Safari 26 and later still call themselves iOS 18
+  for(i=0;i<VERS.length;i++) if(VERS[i]===my) known=my;
+  sort(known);
 })();

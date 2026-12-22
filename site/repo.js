@@ -29,6 +29,7 @@
 
   // ---- packages: read the repo's own Packages file, so a new upload shows up by itself ----
   var ios=/iPhone|iPod|iPad/.test(navigator.userAgent) || (/Mac/.test(navigator.platform) && navigator.maxTouchPoints>1);
+  var os=/OS (\d+)_/.exec(navigator.userAgent), newish=ios && (!os || +os[1]>=15); // jailbreaks for iOS 15 and later come with Sileo, not Cydia
   var HIDE={"com.thr0wback.decryptrootfs":1}; // the empty move-over package
 
   function parse(t){
@@ -69,7 +70,7 @@
     n.appendChild(document.createTextNode(text)); to.appendChild(n); return n;
   }
   function link(a,id,file){
-    if(ios) a.href="cydia://package/"+id;
+    if(ios) a.href=(newish?"sileo":"cydia")+"://package/"+id;
     else if(file) a.href=path(file);
   }
   function fill(text){
@@ -101,7 +102,7 @@
     }
     each("[data-version]",function(n){ var b=best[n.getAttribute("data-version")]; if(b) n.innerHTML=b.Version.replace(/[<&]/g,""); });
     each("[data-get]",function(n){ var id=n.getAttribute("data-get"); if(best[id]) link(n,id,best[id].Filename); });
-    if(window.onRepo) window.onRepo(best);
+    if(window.onRepo) window.onRepo(best,all);
   }
 
   each(".get",function(a){ if(ios) a.innerHTML="Get"; link(a,a.parentNode.getAttribute("data-id")); });

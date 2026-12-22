@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Omar's Repo</title>
-<meta name="description" content="Tweaks and tools for old iPhones. Add Omar's Repo to Cydia, Sileo or Zebra.">
+<meta name="description" content="Tweaks and tools for old iPhones, from iOS 2 up. Add Omar's Repo to Cydia, Sileo or Zebra.">
 <link rel="icon" href="site/icon.png">
 <link rel="apple-touch-icon-precomposed" href="site/icon.png">
 <!-- Everything here loads by relative address, so the page works over plain http.
@@ -42,12 +42,16 @@
     <i class="ear"></i><i class="cam"></i>
     <div class="scr">
       <div class="icons">
-        <button type="button" class="ic" data-app="com.skyglow.weatherx"><img src="site/i-weather.png" width="72" height="72" alt="">Weather</button>
-        <button type="button" class="ic" data-app="uk.invoxiplaygames.checkmatestore"><img src="site/i-checkmate.png" width="72" height="72" alt="">Checkmate</button>
-        <button type="button" class="ic" data-app="com.danzatt.hfsplused"><img src="site/i-hfs.png" width="72" height="72" alt="">HFS+ editor</button>
-        <button type="button" class="ic" data-app="com.thr0wback.servefile"><img src="site/i-servefile.png" width="72" height="72" alt="">Serve file</button>
-        <button type="button" class="ic" data-app="com.throwback.app"><img src="site/i-thr0wback.png" width="72" height="72" alt="">Thr0wback</button>
-        <button type="button" class="ic" data-app="com.thr0wback.booter"><img src="site/i-booter.png" width="72" height="72" alt="">Booter</button>
+        <button type="button" class="ic" data-app="com.skyglow.weatherx"><img src="site/i-weather.png" width="58" height="58" alt="">Weather</button>
+        <button type="button" class="ic" data-app="uk.invoxiplaygames.checkmatestore"><img src="site/i-checkmate.png" width="58" height="58" alt="">Checkmate</button>
+        <button type="button" class="ic" data-app="dev.playday3008.legacywififix"><img src="site/i-wifi.png" width="58" height="58" alt="">WiFi Fix</button>
+        <button type="button" class="ic" data-app="com.skyglow.tlsfix"><img src="site/i-tlsfix.png" width="58" height="58" alt="">TLSFix</button>
+        <button type="button" class="ic" data-app="com.danzatt.hfsplused"><img src="site/i-hfs.png" width="58" height="58" alt="">HFS+ editor</button>
+        <button type="button" class="ic" data-app="com.thr0wback.servefile"><img src="site/i-servefile.png" width="58" height="58" alt="">Serve file</button>
+        <button type="button" class="ic" data-app="com.mllr.mobileterminal"><img src="site/i-terminal.png" width="58" height="58" alt="">Terminal</button>
+        <button type="button" class="ic" data-app="com.githublegacy.app"><img src="site/i-github.png" width="58" height="58" alt="">GitHub</button>
+        <button type="button" class="ic" data-app="com.thr0wback.booter"><img src="site/i-booter.png" width="58" height="58" alt="">Booter</button>
+        <button type="button" class="ic" data-app="com.throwback.app"><img src="site/i-thr0wback.png" width="58" height="58" alt="">Thr0wback</button>
       </div>
       <p class="tip">Tap an app</p>
       <div id="app" aria-live="polite"></div>
@@ -80,6 +84,20 @@
     </div></div>
   </div></div>
 
+  <div class="tile t-sun" data-id="dev.playday3008.legacywififix"><div class="in">
+    <h2>Legacy WiFi Fix</h2>
+    <p class="what">Lets old iPhones join newer WPA2/WPA3 <span class="nb">Wi-Fi</span> networks.</p>
+    <p class="act"><a class="btn small2" data-get="dev.playday3008.legacywififix" href="debs/dev.playday3008.legacywififix_0.2.4_iphoneos-arm.deb">Download</a></p>
+    <div class="sc" aria-hidden="true"><div class="waves"><i class="w3"></i><i class="w2"></i><i class="w1"></i><i class="w0"></i></div></div>
+  </div></div>
+
+  <div class="tile t-vio" data-id="com.skyglow.tlsfix"><div class="in">
+    <h2>TLSFix</h2>
+    <p class="what">Makes modern secure websites work again.</p>
+    <p class="act"><a class="btn small2" data-get="com.skyglow.tlsfix" href="debs/com.skyglow.tlsfix_1.3_iphoneos-arm.deb">Download</a></p>
+    <div class="sc" aria-hidden="true"><div class="lock"><i class="hoop"></i><i class="body"></i><b>https://</b></div></div>
+  </div></div>
+
   <div class="tile t-pale" data-id="com.danzatt.hfsplused"><div class="in">
     <h2>HFS+ editor</h2>
     <p class="what">Resizes the partitions on your device.</p>
@@ -94,11 +112,18 @@
     <div class="sc" aria-hidden="true"><div class="send"><img class="mini" src="site/front.png" width="194" height="376" alt=""><div class="mac"><i></i></div><div class="doc"><img src="site/i-servefile.png" width="72" height="72" alt=""></div></div></div>
   </div></div>
 
-  <div class="tile t-ink" data-id="com.throwback.app"><div class="in">
-    <h2>Thr0wback</h2>
-    <p class="what">Starts iOS 3 on an iPhone 4 that runs iOS 4.1. Free beta.</p>
-    <p class="act"><a class="btn small2" data-get="com.throwback.app" href="debs/com.throwback.app_2.53_iphoneos-arm.deb">Download</a> <a class="btn small2 ghost" href="thr0wback.html">See it in 3D</a></p>
-    <div class="sc" aria-hidden="true"><img class="still" src="site/s1.jpg" width="520" height="400" alt=""></div>
+  <div class="tile t-ink" data-id="com.mllr.mobileterminal"><div class="in">
+    <h2>MobileTerminal Legacy</h2>
+    <p class="what">A terminal for 32-bit devices on iOS 8.</p>
+    <p class="act"><a class="btn small2" data-get="com.mllr.mobileterminal" href="debs/mobileterminal-legacy_1.0.0_iphoneos-arm.deb">Download</a></p>
+    <div class="sc" aria-hidden="true"><div class="tty"><p>iPhone:~ mobile$ <span class="typed">uname -m</span></p><p class="out">iPhone5,1</p><p class="out">iPhone:~ mobile$ <i></i></p></div></div>
+  </div></div>
+
+  <div class="tile t-pale" data-id="com.githublegacy.app"><div class="in">
+    <h2>GitHub Legacy</h2>
+    <p class="what">GitHub on old and new iPhones. Downloads .deb files too.</p>
+    <p class="act"><a class="btn small2" data-get="com.githublegacy.app" href="debs/com.githublegacy.app_2.1_iphoneos-arm.deb">Download</a> <a class="btn small2 grey2" id="gh15" href="debs/com.githublegacy.app_2.1_iphoneos-arm64.deb">For iOS 15 and up</a></p>
+    <div class="sc" aria-hidden="true"><div class="crop"><div class="ph"><div class="scr rel"><div class="top">Releases</div><p><b>checkmatestore-1.2.deb</b>5 KB</p><p><b>tlsfix-1.3.deb</b>3.3 MB<span class="track"><span></span></span></p><p><b>legacywififix-0.2.4.deb</b>9 KB</p></div></div></div></div>
   </div></div>
 
   <div class="tile t-pale" data-id="com.thr0wback.booter"><div class="in">
@@ -107,15 +132,23 @@
     <p class="act"><a class="btn small2" data-get="com.thr0wback.booter" href="debs/thr0wback_0.1.11_iphoneos-arm.deb">Download</a></p>
     <div class="sc" aria-hidden="true"><div class="crop"><div class="ph"><div class="scr boot"><b>iOS 4.0</b><span class="track"><span></span></span></div></div></div></div>
   </div></div>
+
+  <div class="tile t-ink" data-id="com.throwback.app"><div class="in">
+    <h2>Thr0wback</h2>
+    <p class="what">Starts iOS 3 on an iPhone 4 that runs iOS 4.1. Free beta.</p>
+    <p class="act"><a class="btn small2" data-get="com.throwback.app" href="debs/com.throwback.app_2.53_iphoneos-arm.deb">Download</a> <a class="btn small2 ghost" href="thr0wback.html">See it in 3D</a></p>
+    <div class="sc" aria-hidden="true"><img class="still" src="site/s1.jpg" width="520" height="400" alt=""></div>
+  </div></div>
   <div class="clear"></div>
 </div>
 
 <div id="packages">
   <div class="wrap">
     <h2>What runs on your iOS?</h2>
-    <p class="lead">Every package in the repo. Pick your version.</p>
+    <p class="lead">Every package in the repo. Pick your iOS version, up to the newest one with a jailbreak.</p>
     <div id="pick"></div>
-    <p class="small" id="count" aria-live="polite"></p>
+    <p id="count" aria-live="polite"></p>
+    <p class="small" id="jail"></p>
     <div id="list">
       <div class="pkg" data-id="com.skyglow.weatherx" data-ios="2-7">
         <a class="get" href="debs/Weather%20%26%20Stocks.deb">Download</a>
@@ -131,19 +164,47 @@
         <p>Turns off the App Store's device capability limits.</p>
         <p class="small meta">Version 1.2 for iOS 2.0 or later, by InvoxiPlayGames</p>
       </div>
-      <div class="pkg" data-id="com.danzatt.hfsplused">
+      <div class="pkg" data-id="dev.playday3008.legacywififix" data-for="iOS 3 to 12" data-ios="3-12" data-fixed="1">
+        <a class="get" href="debs/dev.playday3008.legacywififix_0.2.4_iphoneos-arm.deb">Download</a>
+        <img class="icon" src="site/i-wifi.png" width="57" height="57" alt="">
+        <h3>Legacy WiFi Fix</h3>
+        <p>Lets old iPhones join Wi-Fi that uses WPA2 and WPA3 together. <a href="https://github.com/PlayDay-iOS/LegacyWiFiFix">Source code</a></p>
+        <p class="small meta">Version 0.2.4 for iOS 3 to 12, by PlayDay</p>
+      </div>
+      <div class="pkg" data-id="com.skyglow.tlsfix" data-for="iOS 2 to 9" data-ios="2-9" data-fixed="1">
+        <a class="get" href="debs/com.skyglow.tlsfix_1.3_iphoneos-arm.deb">Download</a>
+        <img class="icon" src="site/i-tlsfix.png" width="57" height="57" alt="">
+        <h3>TLSFix</h3>
+        <p>Makes modern secure websites work again. It also needs <a href="http://tlsroot.litten.ca/">newer certificates</a>. <a href="https://github.com/nfzerox/TLSFix">Source code</a></p>
+        <p class="small meta">Version 1.3 for iOS 2 to 9, by nfzerox, Requis</p>
+      </div>
+      <div class="pkg" data-id="com.danzatt.hfsplused" data-for="iOS 4 to 10" data-ios="4-10" data-fixed="1">
         <a class="get" href="debs/hfs_resize_0.1.0_iphoneos-arm.deb">Download</a>
         <img class="icon" src="site/i-hfs.png" width="57" height="57" alt="">
         <h3>HFS+ editor</h3>
         <p>Resizes the HFS partitions on your device.</p>
-        <p class="small meta">Version 0.1.0, by danzatt</p>
+        <p class="small meta">Version 0.1.0 for iOS 4 to 10, by danzatt</p>
       </div>
-      <div class="pkg" data-id="com.thr0wback.servefile" data-by="Omar">
+      <div class="pkg" data-id="com.thr0wback.servefile" data-for="iOS 4 to 10" data-by="Omar" data-ios="4-10" data-fixed="1">
         <a class="get" href="debs/com.thr0wback.servefile_0.0.1_iphoneos-arm.deb">Download</a>
         <img class="icon" src="site/i-servefile.png" width="57" height="57" alt="">
         <h3>Serve file</h3>
         <p>Sends one file off your iPhone over Wi-Fi, then stops.</p>
-        <p class="small meta">Version 0.0.1, by Omar</p>
+        <p class="small meta">Version 0.0.1 for iOS 4 to 10, by Omar</p>
+      </div>
+      <div class="pkg" data-id="com.mllr.mobileterminal" data-for="32-bit devices on iOS 8" data-ios="8-8" data-fixed="1">
+        <a class="get" href="debs/mobileterminal-legacy_1.0.0_iphoneos-arm.deb">Download</a>
+        <img class="icon" src="site/i-terminal.png" width="57" height="57" alt="">
+        <h3>MobileTerminal Legacy</h3>
+        <p>A terminal, rebuilt so it opens on iOS 8 again. <a href="https://github.com/mllr-dev/MobileTerminal-Legacy">Source code</a></p>
+        <p class="small meta">Version 1.0.0 for 32-bit devices on iOS 8, by mllr</p>
+      </div>
+      <div class="pkg" data-id="com.githublegacy.app" data-for="iOS 3.0 or later">
+        <a class="get" href="debs/com.githublegacy.app_2.1_iphoneos-arm.deb">Download</a>
+        <img class="icon" src="site/i-github.png" width="57" height="57" alt="">
+        <h3>GitHub Legacy</h3>
+        <p>Browse GitHub and download .deb files on the phone. <a href="https://github.com/kitalev/GitHub-Legacy">Source code</a></p>
+        <p class="small meta">Version 2.1-26 for iOS 3.0 or later, by kitalev</p>
       </div>
       <div class="pkg" data-id="com.throwback.app" data-for="a jailbroken iPhone 4 on iOS 4.1" data-by="Omar" data-ios="4-4" data-fixed="1">
         <a class="get" href="debs/com.throwback.app_2.53_iphoneos-arm.deb">Download</a>
@@ -152,12 +213,12 @@
         <p>Starts iOS 3.1.3 on top of the iOS 4.1 you already have. Free beta.</p>
         <p class="small meta">Version 2.53 for a jailbroken iPhone 4 on iOS 4.1, by Omar</p>
       </div>
-      <div class="pkg" data-id="com.thr0wback.booter" data-by="Omar" data-ios="4-">
+      <div class="pkg" data-id="com.thr0wback.booter" data-for="32-bit iPhones on iOS 4 to 10" data-by="Omar" data-ios="4-10" data-fixed="1">
         <a class="get" href="debs/thr0wback_0.1.11_iphoneos-arm.deb">Download</a>
         <img class="icon" src="site/i-booter.png" width="57" height="57" alt="">
         <h3>Thr0wback booter</h3>
         <p>The first, experimental Thr0wback: boots a second, older iOS with kloader.</p>
-        <p class="small meta">Version 0.1.11 for iOS 4.0 or later, by Omar</p>
+        <p class="small meta">Version 0.1.11 for 32-bit iPhones on iOS 4 to 10, by Omar</p>
       </div>
     </div>
   </div>
@@ -177,7 +238,7 @@
 
 <div class="foot">
   <div class="wrap small">
-    <p>Omar's Repo and Thr0wback were made by Omar with Claude, an AI by Anthropic. Packages by other people belong to their authors. The screens on this page are drawings, not screenshots.</p>
+    <p>Omar's Repo and Thr0wback were made by Omar with Claude, an AI by Anthropic. Packages by other people belong to their authors (<a href="site/licenses.txt">licences</a>). The screens on this page are drawings, not screenshots.</p>
     <p>3D model: <a href="https://skfb.ly/onLnO">"iPhone 4"</a> by Sexy Dog, licensed under <a href="http://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution 4.0</a>. Changed: converted for the web, relit, and a working screen added.</p>
     <p>Not affiliated with Apple. iPhone and iOS are trademarks of their owners. <a href="https://github.com/Omar-coderlegacyiphone">Omar on GitHub</a></p>
   </div>

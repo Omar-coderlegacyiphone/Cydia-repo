@@ -9,3 +9,7 @@ com.throwback.app  App Releases
 com.danzatt.hfsplused  System
 com.thr0wback.decryptrootfs  Extras
 com.thr0wback.servefile  Extras
+com.skyglow.tlsfix  fix broken apps
+dev.playday3008.legacywififix  System
+com.mllr.mobileterminal  Extras
+com.githublegacy.app  Extras
