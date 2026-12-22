@@ -1,3 +1,76 @@
+Package: ch.xxtou.hudapp.jb
+Version: 2.0-13
+Architecture: iphoneos-arm64
+Maintainer: Lessica <82flex@gmail.com>
+Installed-Size: 640
+Depends: firmware (>= 14.0)
+Filename: debs/ch.xxtou.hudapp.jb_2.0-13_iphoneos-arm64.deb
+Size: 163526
+MD5sum: 2a4098497d0d1198a4e4d1915004d555
+SHA1: f3886f45e59cdb4c3213ea0fe9a476c409058f82
+SHA256: bf72cec5838030da646cf7d6cb0a212702326a8c9baecc4f5a9999229a61da19
+Section: Tweaks
+Priority: optional
+Description: Troll your speed, but jailbroken.
+Author: Lessica <82flex@gmail.com>
+Name: TrollSpeed JB
+
+Package: ch.xxtou.hudapp.jb
+Version: 2.0-13
+Architecture: iphoneos-arm
+Maintainer: Lessica <82flex@gmail.com>
+Installed-Size: 640
+Depends: firmware (>= 14.0)
+Filename: debs/ch.xxtou.hudapp.jb_2.0-13_iphoneos-arm.deb
+Size: 163614
+MD5sum: 832a4a99dbbf496659acc32b393be77d
+SHA1: 047aeeb122566ed71d37aaff423664653696e84c
+SHA256: 0fbb3043af6ac23917518c869388bb221c1f26eca40ef6e25484cf4d932777a5
+Section: Tweaks
+Priority: optional
+Description: Troll your speed, but jailbroken.
+Author: Lessica <82flex@gmail.com>
+Name: TrollSpeed JB
+
+Package: com.aronsz26.lockscreenrestore
+Version: 1.9.8
+Architecture: iphoneos-arm64
+Maintainer: aronsz26
+Installed-Size: 784
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 16.0), firmware (<< 17.0), preferenceloader
+Filename: debs/com.aronsz26.lockscreenrestore_1.9.8_iphoneos-arm64.deb
+Size: 133528
+MD5sum: 604c45cb5a35eb400b00c655d572c1e0
+SHA1: 060e52b81eb8d27fc2cc3747d0692cac50d8e0e0
+SHA256: fbca38110286632855e0711ddfaada38394e4d1a40cf643b3bfba2ae66d3732a
+Section: Tweaks
+Priority: optional
+Description: iOS 15 style lock screen on iOS 16: clock, date, padlock, Focus pill, notifications from the top, iOS 15 music player, unlock animation, iOS 15 icon label shadows, live and dynamic wallpapers and the iOS 15 Settings > Wallpaper page with wallpaper downloads. Each part can be switched off in Settings.
+Author: aronsz26
+Icon: https://aronsz26.github.io/depictions/lockscreenrestore/depiction/icon.png
+Name: LockScreenRestore
+Sileodepiction: https://aronsz26.github.io/depictions/lockscreenrestore/depiction/sileo.json
+
+Package: com.burc334.hidebreadcrumbs
+Version: 1.0.0
+Architecture: iphoneos-arm64
+Maintainer: burc334
+Installed-Size: 168
+Depends: ellekit, firmware (>= 18.0)
+Filename: debs/com.burc334.hidebreadcrumbs_1.0.0_iphoneos-arm64.deb
+Size: 3014
+MD5sum: fefd66a37810f6657bc1f515e86f18c6
+SHA1: 87bfab0f6f6ccdfd026b2eb2eca7a075c13c9930
+SHA256: 3b0877de94e08f3f4bcd6117499c0f2e37205a6f2c26c17d5ab5c3491fd1d38a
+Section: Tweaks
+Priority: optional
+Description: Hides the status-bar "Back to App" breadcrumb on iOS 18.
+Author: burc334
+Depiction: https://burc334.github.io/HideBreadcrumbs/
+Icon: https://burc334.github.io/HideBreadcrumbs/icon.png
+Name: Hide Breadcrumbs
+Sileodepiction: https://burc334.github.io/HideBreadcrumbs/depiction.json
+
 Package: com.danzatt.hfsplused
 Version: 0.1.0
 Architecture: iphoneos-arm
@@ -52,6 +125,193 @@ Description: A lightweight GitHub client for iOS 3.0+ devices - browse repositor
 Author: kitalev
 Icon: file:///var/jb/Applications/GitHubLegacy.app/Icon@2x.png
 Name: GitHub Legacy
+
+Package: com.itsallexb.defaultapps
+Version: 3.1.0
+Architecture: iphoneos-arm
+Maintainer: itsAllexB
+Installed-Size: 224
+Depends: mobilesubstrate, firmware (>= 12.0), firmware (<< 13.0), preferenceloader
+Filename: debs/com.itsallexb.defaultapps_3.1.0_iphoneos-arm.deb
+Size: 31478
+MD5sum: 2338c861216867c4e249d37c9d62589e
+SHA1: e56e3d755ceca12c30626329f30c768223a04a0e
+SHA256: 7282b854e33f6b10f90f8f8c2d9bdfc6a72b13a03933f9c56d684d2ebfa2cbaf
+Section: Tweaks
+Priority: optional
+Description: Choose your default browser, mail app and maps app on iOS 12, like iOS 14. Web links open in Firefox, Chrome, Brave, DuckDuckGo and more; mailto: links open in Gmail, Outlook, Spark, Yahoo Mail, Proton Mail and more; Apple Maps links open in Google Maps, Waze and more. Only installed apps are offered. Settings > Default Apps.
+Author: itsAllexB
+Name: DefaultApps (iOS 12)
+
+Package: com.itsallexb.splitviewenabler
+Version: 2.0.1
+Architecture: iphoneos-arm
+Maintainer: itsAllexB
+Installed-Size: 132
+Depends: mobilesubstrate, firmware (>= 12.0), firmware (<< 13.0), preferenceloader
+Filename: debs/com.itsallexb.splitviewenabler_2.0.1_iphoneos-arm.deb
+Size: 10532
+MD5sum: d6caf6038c58f425480881a504ca21ac
+SHA1: 3c108917d3398d0f803503c68a189b05aed20d17
+SHA256: 54f3a5616e9bde5b4370199250d1adff79b03650273ba37b359d172620b53b0a
+Section: Tweaks
+Priority: optional
+Description: Enables Split View (and Slide Over on top of Split View) on iPads that Apple limited to Slide Over, such as the iPad mini 2, on iOS 12. Settings > Split View.
+Author: itsAllexB
+Name: SplitViewEnabler (iOS 12)
+
+Package: com.mbucc9000.apptime
+Version: 1.0.0
+Architecture: iphoneos-arm
+Maintainer: mbucc9000
+Installed-Size: 136
+Depends: mobilesubstrate, preferenceloader
+Filename: debs/com.mbucc9000.apptime_1.0.0_iphoneos-arm.deb
+Size: 23266
+MD5sum: b7908b635a50f7bc5196c0b3406aa7e7
+SHA1: 6ad2d7a4cb58756ec41aae32c8d7c5bf8b6c7244
+SHA256: 4bd90c1dd5157d9619f2af8d029771af21eb66d3b48ae69642e7beffa7dfc3a4
+Section: Tweaks
+Priority: optional
+Description: Tracks how long you spend in each app (screen on and unlocked only). See Settings > App Time for Today, Last 7 Days and All Time.
+Author: mbucc9000
+Name: AppTime
+
+Package: com.mbucc9000.cameralevel
+Version: 1.0.0
+Architecture: iphoneos-arm
+Maintainer: mbucc9000
+Installed-Size: 60
+Depends: mobilesubstrate
+Filename: debs/com.mbucc9000.cameralevel_1.0.0_iphoneos-arm.deb
+Size: 8166
+MD5sum: 4c482ee8dc480e5082414e77d050af8d
+SHA1: 8f85db41801b84f614fb94c370425ce7fa287fe6
+SHA256: 0f0572f3ba17801b20bcdcfc4b1bde2fdf34cde7ca1af2cb33a85a6593122758
+Section: Tweaks
+Priority: optional
+Description: Adds the level from newer iPhones to the Camera grid. A line in the middle of the preview tilts as you tilt the phone and turns yellow when the shot is perfectly level. Shows whenever Grid is on.
+Author: mbucc9000
+Name: CameraLevel
+
+Package: com.mbucc9000.heicfix
+Version: 1.0.0
+Architecture: iphoneos-arm
+Maintainer: mbucc9000
+Installed-Size: 912
+Depends: mobilesubstrate, firmware (>= 6.0)
+Filename: debs/com.mbucc9000.heicfix_1.0.0_iphoneos-arm.deb
+Size: 359708
+MD5sum: f1db49fdb73f8172e9127950cae126e7
+SHA1: fe6b19febf82fc5ef59d1a92d0f61c94979d5244
+SHA256: eb3231430c0724f1dd88b13060a3e0f542958ed8e1e3abefd4b36a2c68eb6d80
+Section: fix_broken_apps
+Priority: optional
+Description: Shows HEIC photos in Messages. Newer iPhones send camera photos as HEIC, which iOS 6 can't open, so they arrive as broken file bubbles. HEICFix makes a JPEG copy of each one on this iPhone, and Messages shows it like any other photo: in the chat, full screen, and when you save it. The original file is never changed.
+Author: mbucc9000
+Name: HEICFix
+
+Package: com.mbucc9000.keepcydia
+Version: 1.0.3
+Architecture: iphoneos-arm
+Maintainer: mbucc9000
+Installed-Size: 56
+Depends: mobilesubstrate, com.mbucc9000.vnodelimit
+Filename: debs/com.mbucc9000.keepcydia_1.0.3_iphoneos-arm.deb
+Size: 3164
+MD5sum: 609de10ec701e2d6e0c6015cb8bd741d
+SHA1: 5298cc5a30ec1af7cecce7039852dab577f7d27d
+SHA256: b2174ec773263882793952cfeeedf7f7bff57b4e7d511de31995d73b6fc701fd
+Section: Tweaks
+Priority: optional
+Description: Cydia stays in the background when you press the home button instead of quitting, so it opens right where you left it with no "Reloading Data" wait. Uses Cydia's own iOS 8 background mode: it still reloads if packages change while it's away. iOS closes it like any other app if memory runs low. Installs Vnode Limit too, so Cydia refreshes don't run iOS 6 out of open files.
+Author: mbucc9000
+Name: KeepCydia
+
+Package: com.mbucc9000.locknc
+Version: 1.4.1
+Architecture: iphoneos-arm
+Maintainer: mbucc9000
+Installed-Size: 140
+Depends: mobilesubstrate, preferenceloader
+Filename: debs/com.mbucc9000.locknc_1.4.1_iphoneos-arm.deb
+Size: 25818
+MD5sum: 89eff0e724a021637118a4b58aaf6109
+SHA1: dc0ce8c16c9c3f3967c457780c5329334f276bc1
+SHA256: 689486a58e83eb4309d3732dd17a8055182315157108b759b7928a1e680b2307
+Section: Tweaks
+Priority: optional
+Description: Use Notification Center on the lock screen. Swipe down from the top edge to open it; swipe up from the bottom, press Home, or let the screen sleep to close it. Tapping a notification while locked just closes it, so nothing opens until you unlock. Settings > LockNC.
+Author: mbucc9000
+Name: LockNC
+
+Package: com.mbucc9000.messagesearch
+Version: 1.0.0
+Architecture: iphoneos-arm
+Maintainer: mbucc9000
+Installed-Size: 96
+Depends: mobilesubstrate
+Filename: debs/com.mbucc9000.messagesearch_1.0.0_iphoneos-arm.deb
+Size: 21886
+MD5sum: 9511075501673334b5ac0fe87a95f140
+SHA1: caf49af9d3f737636cef081d8a2da5dfa234fff5
+SHA256: aaee70c6ea0654e6bde816389bad31bf6a3fc207bb06c6579165899847b7d0ca
+Section: Tweaks
+Priority: optional
+Description: Fast search in Messages, like newer iOS. Every matching message shows (not just one per conversation), with the words in bold, plus matching conversations up top. Tap a result to jump straight to that message. Uses its own on-phone index.
+Author: mbucc9000
+Name: MessageSearch
+
+Package: com.mbucc9000.qrscanner
+Version: 1.0.0
+Architecture: iphoneos-arm
+Maintainer: mbucc9000
+Installed-Size: 180
+Depends: firmware (>= 6.0)
+Filename: debs/com.mbucc9000.qrscanner_1.0.0_iphoneos-arm.deb
+Size: 68554
+MD5sum: d244acd0e1502eccc0e99289ca54156c
+SHA1: b23a36edde975d3e7c415943135a2e5b1a094495
+SHA256: f166a93724c614db81e4fbd10f2824bc3c5af6ccbd6d15885c23ce6130de0a21
+Section: Extras
+Priority: optional
+Description: A simple QR code scanner. Point the camera at a code to read it, then open the link, call the number, or copy the text. It can also read a QR code from a photo.
+Author: mbucc9000
+Name: QR Scanner
+
+Package: com.mbucc9000.swipetype
+Version: 2.0.0
+Architecture: iphoneos-arm
+Maintainer: mbucc9000
+Installed-Size: 676
+Depends: mobilesubstrate, preferenceloader
+Conflicts: com.mbucc9000.keytick (<< 4.0.0)
+Filename: debs/com.mbucc9000.swipetype_2.0.0_iphoneos-arm.deb
+Size: 212624
+MD5sum: 4f92656ab9b84e427596c066f516bf47
+SHA1: 367d10077898eaf8cb19a950bd143b247440861e
+SHA256: ebe44b7cdfc4cf4edf8cea1598cffef8ee21b9587927cee848720257e10c74b3
+Section: Tweaks
+Priority: optional
+Description: Swipe typing for the stock keyboard. Slide across a word's letters and lift.
+Author: mbucc9000
+Name: SwipeType
+
+Package: com.mbucc9000.vnodelimit
+Version: 1.0.0
+Architecture: iphoneos-arm
+Maintainer: mbucc9000
+Depends: firmware (>= 6.0)
+Filename: debs/com.mbucc9000.vnodelimit_1.0.0_iphoneos-arm.deb
+Size: 1340
+MD5sum: d8a6c678f350cd8a8be71410c0b7b121
+SHA1: 9a415deb97fcbd0ff49e419ff195258e1bea476d
+SHA256: 79f8d16cbc44054a94972a0cd9d52e132595c79b0aab2156a0c5eb209c6e6e33
+Section: System
+Priority: optional
+Description: Raises iOS 6's open-file (vnode) limit from 1250 to 3000 at every boot. With many tweaks, a Cydia refresh fills the stock table and iOS kills apps, Cydia included, to make room. Costs about 1 MB of kernel memory. Remove it and reboot to go back to 1250.
+Author: mbucc9000
+Name: Vnode Limit
 
 Package: com.mllr.mobileterminal
 Version: 1.0.0
@@ -250,6 +510,44 @@ Description: All in one: makes iOS 3's space, installs iOS 3 (from Apple), then 
 Author: User
 Name: Thr0wback Beta
 
+Package: com.yves.crescendo
+Version: 1.1.1
+Architecture: iphoneos-arm
+Maintainer: Yves <85767885+Yves000@users.noreply.github.com>
+Installed-Size: 672
+Depends: ellekit | mobilesubstrate (>= 0.9.5000), firmware (>= 16.0), preferenceloader
+Filename: debs/com.yves.crescendo_1.1.1_iphoneos-arm.deb
+Size: 118394
+MD5sum: 37af7938bb134360671a1118834654ae
+SHA1: ce3c2c288c9cedaac1d7f6ecc09d84191a83121a
+SHA256: c53094ed40e49af9361f83de6b500c5012556ff7bcaf61ca9dddb0066b1d70c5
+Section: Tweaks
+Priority: optional
+Homepage: https://github.com/Yves000/Crescendo
+Description: Brings back the Lock Screen volume slider
+ Adds the volume slider back to the Lock Screen and the Dynamic Island.
+Author: Yves <85767885+Yves000@users.noreply.github.com>
+Name: Crescendo
+
+Package: com.yves.crescendo
+Version: 1.1.1
+Architecture: iphoneos-arm64
+Maintainer: Yves <85767885+Yves000@users.noreply.github.com>
+Installed-Size: 672
+Depends: ellekit | mobilesubstrate (>= 0.9.5000), firmware (>= 16.0), preferenceloader
+Filename: debs/com.yves.crescendo_1.1.1_iphoneos-arm64.deb
+Size: 118412
+MD5sum: 188c406dcb29b854903fb66f16b3112f
+SHA1: 50c0dc60b2c1fa222aaec366f1b718648c304695
+SHA256: 8a632f3266b6cb7215ed023ce2be19dfcdde81edd17e1c382029d291703792a4
+Section: Tweaks
+Priority: optional
+Homepage: https://github.com/Yves000/Crescendo
+Description: Brings back the Lock Screen volume slider
+ Adds the volume slider back to the Lock Screen and the Dynamic Island.
+Author: Yves <85767885+Yves000@users.noreply.github.com>
+Name: Crescendo
+
 Package: dev.playday3008.legacywififix
 Version: 0.2.4
 Architecture: iphoneos-arm
@@ -266,6 +564,94 @@ Priority: optional
 Description: Fixes the RSN IE AKM-selection bug on iOS 3.x-12.x: strips AKM suites outside the range the OS supports (1..2 on iOS 3-5, 1..4 on iOS 6-7, 1..6 on iOS 8+) from IE_KEY_RSN_AUTHSELS so the AKM selector picks a supported AKM instead of being poisoned by a later unknown one (e.g. SAE=8). Restores association with WPA2/WPA3 transitional networks.
 Author: PlayDay
 Name: Legacy WiFi Fix
+
+Package: dev.traurige.batterybuddy
+Version: 1.3.5
+Architecture: iphoneos-arm64
+Maintainer: Traurige <hello@traurige.dev>
+Installed-Size: 432
+Depends: firmware (>= 13.0), mobilesubstrate, preferenceloader
+Conflicts: love.litten.batterybuddy
+Filename: debs/dev.traurige.batterybuddy_1.3.5_iphoneos-arm64.deb
+Size: 36712
+MD5sum: cc6961e7809026f7a49c102a395509e4
+SHA1: a294d55e74a07a4aef183eff7aa09fe6d092908c
+SHA256: f8a4b362aca4dafa42b14de3cee1873c607c2f8863c7381c26919afb0c0e0705
+Section: Tweaks
+Priority: optional
+Description: Battery indicator, but cute
+Author: Traurige & neilsardesai <hello@traurige.dev>
+Name: BatteryBuddy
+
+Package: dev.traurige.batterybuddy
+Version: 1.3.5
+Architecture: iphoneos-arm
+Maintainer: Traurige <hello@traurige.dev>
+Installed-Size: 432
+Depends: firmware (>= 13.0), mobilesubstrate, preferenceloader
+Conflicts: love.litten.batterybuddy
+Filename: debs/dev.traurige.batterybuddy_1.3.5_iphoneos-arm.deb
+Size: 38980
+MD5sum: c68be205b392010e4bd305058b7fa678
+SHA1: f518b1e1476d05e9b20772fe684416e7af5dcbb1
+SHA256: 1df82ee5c70bc0b2e4d542a924874bd6f94eb4dbd038ab2edeb6be90a5cbfd38
+Section: Tweaks
+Priority: optional
+Description: Battery indicator, but cute
+Author: Traurige & neilsardesai <hello@traurige.dev>
+Name: BatteryBuddy
+
+Package: io.github.stivengjekaj.groovelet
+Version: 1.0.2
+Architecture: iphoneos-arm
+Maintainer: Stiven Gjekaj <stivenagostingjekaj@gmail.com>
+Depends: firmware (>= 6.0)
+Filename: debs/io.github.stivengjekaj.groovelet_1.0.2_iphoneos-arm.deb
+Size: 1544496
+MD5sum: 1138d0a2c6b17ba51139069e46afc90d
+SHA1: 7bbc7f1f45b2829f3744f4216f9745669e7706e1
+SHA256: c167d57b77a2f686a3f0bec4b24e6a891d22c178a408dce2de71a75a3e67226b
+Section: Extras
+Priority: optional
+Homepage: https://github.com/Stiven-Gjekaj/Groovelet
+Description: A light music player for iOS 6. It plays MP3, AAC, ALAC, FLAC, Opus, and more from the phone.
+Author: Stiven Gjekaj <stivenagostingjekaj@gmail.com>
+Icon: file:///Applications/Groovelet.app/Icon@2x.png
+Name: Groovelet
+
+Package: moe.waru.jikan
+Version: 1.2.1
+Architecture: iphoneos-arm
+Maintainer: waruhachi
+Installed-Size: 2616
+Depends: firmware (>= 14.0), mobilesubstrate (>= 0.9.5000), preferenceloader
+Filename: debs/moe.waru.jikan_1.2.1_iphoneos-arm.deb
+Size: 395176
+MD5sum: 6f1e55c8b0266e4d1f4876ccca845724
+SHA1: b9cac4efa810d86ca83c61407c41b216f2ac4db4
+SHA256: 0e68252dd1ca390e03166d00ade884923162bc70a2924ed800bf3d86fdbbbf35
+Section: Tweaks
+Priority: optional
+Description: Show time left to full charge on your lock screen
+Author: waruhachi
+Name: Jikan
+
+Package: moe.waru.jikan
+Version: 1.2.1
+Architecture: iphoneos-arm64
+Maintainer: waruhachi
+Installed-Size: 2712
+Depends: firmware (>= 14.0), mobilesubstrate (>= 0.9.5000), preferenceloader
+Filename: debs/moe.waru.jikan_1.2.1_iphoneos-arm64.deb
+Size: 399200
+MD5sum: 97672741b786bb9bf44137df5b6f3b33
+SHA1: 0851ea0070f0864fb5709ed81e605d465b27bbf1
+SHA256: 383f78e258fb3eb9471184f603a7f6569156f095b391a6791f421966d8efb901
+Section: Tweaks
+Priority: optional
+Description: Show time left to full charge on your lock screen
+Author: waruhachi
+Name: Jikan
 
 Package: uk.invoxiplaygames.checkmatestore
 Version: 1.0.1
@@ -320,4 +706,44 @@ Description: Disable capability limits in the App Store.
 Author: InvoxiPlayGames <webmaster@invoxiplaygames.uk>
 Depiction: http://cydia.invoxiplaygames.uk/dp/checkmatestore.php
 Name: Checkmate, Store!
+
+Package: xyz.skitty.sushi
+Version: 1.0.1
+Architecture: iphoneos-arm
+Maintainer: Skitty
+Installed-Size: 704
+Depends: mobilesubstrate, firmware (>= 13.0)
+Filename: debs/xyz.skitty.sushi_1.0.1_iphoneos-arm.deb
+Size: 119498
+MD5sum: 42c0707e0f6d4024a2404d6daff05838
+SHA1: 2a24d4d641a527fbb8db63c46a3073357e304488
+SHA256: 8d89416ec67c9cc75fac0fe2270f0dc5a572d2c2f0db668bed825a39c03f69f6
+Section: Tweaks
+Priority: optional
+Description: Now playing banner with integrated media controls!
+Author: Skitty
+Depiction: https://skitty.xyz/repo/depictions/xyz.skitty.sushi/
+Icon: https://skitty.xyz/repo/icons/xyz.skitty.sushi.png
+Name: Sushi
+Sileodepiction: https://skitty.xyz/repo/depictions/xyz.skitty.sushi/sileo.json
+
+Package: xyz.skitty.sushi
+Version: 1.0.1
+Architecture: iphoneos-arm64
+Maintainer: Skitty
+Installed-Size: 704
+Depends: mobilesubstrate, firmware (>= 13.0)
+Filename: debs/xyz.skitty.sushi_1.0.1_iphoneos-arm64.deb
+Size: 119406
+MD5sum: c028e8038d8af0abdb9ce2e86a7fcfef
+SHA1: 7f6265b7bb185028d2cb142cdae65017383b7ad7
+SHA256: 9b6b1be3c11ef3083a0350e0ebf180fc92513f85ff3187fbb01f9852bc1bfe14
+Section: Tweaks
+Priority: optional
+Description: Now playing banner with integrated media controls!
+Author: Skitty
+Depiction: https://skitty.xyz/repo/depictions/xyz.skitty.sushi/
+Icon: https://skitty.xyz/repo/icons/xyz.skitty.sushi.png
+Name: Sushi
+Sileodepiction: https://skitty.xyz/repo/depictions/xyz.skitty.sushi/sileo.json
 
