@@ -339,3 +339,42 @@ canvas,#colors{display:none}
 .crop .ph .scr,.flat .p3d .scr{left:34px;top:132px}
 .crop .ear,.crop .cam,.crop .hb,.flat .ear,.flat .cam,.flat .hb b,.flat i.hb{display:none}
 .flat button.hb{left:161px;top:646px;border-color:transparent;background:none}
+
+/* ---- the repo's own page: the logo's screen, glass and Home button ---- */
+.glass{background:#2fd0a5;color:#0b0b0d;text-align:center;padding:84px 0 64px;border-bottom:10px solid #0b0b0d}
+.glass h1{font-size:92px;letter-spacing:-0.04em}
+.glass .lead{margin:14px auto 0;color:#0b2f25}
+.glass .btn{background:#17181b;margin:0 5px 12px}
+.glass .btn:hover{background:#34353a}
+.glass .btn.alt{background:none;color:#0b0b0d;border:2px solid #17181b;height:40px;line-height:40px}
+.glass .btn.alt:hover{background:#17181b;color:#fff}
+.glass .address{margin-top:16px;font-size:19px;-webkit-user-select:text;user-select:text}
+#url{-webkit-user-select:all;user-select:all}
+.glass .more{color:#0b0b0d;text-decoration:underline;height:auto;line-height:inherit;font-size:17px}
+.chin{background:#17181b;padding:34px 0}
+.home{display:block;width:108px;height:108px;margin:0 auto;border:3px solid #45464c;-webkit-border-radius:57px;border-radius:57px;background:#060607}
+.home:active{background:#1d1e22}
+.home b{display:block;width:34px;height:34px;margin:31px auto 0;border:6px solid #f3f1ea;-webkit-border-radius:13px;border-radius:13px}
+.repo #packages{border-top:0;padding:84px 0}
+.repo #help{background:#f5f5f7}
+.pkg .icon{float:left;width:57px;height:57px;margin:2px 20px 0 0;-webkit-border-radius:13px;border-radius:13px}
+.pkg h3,.pkg p{margin-left:77px}
+.pkg h3 a{color:inherit}
+.pkg.big{border-top:0;padding-top:0}
+.pkg .tour{margin-top:10px}
+@media (max-width:760px){
+  .glass{padding:52px 0 40px}
+  .glass h1{font-size:52px}
+  .glass .address{font-size:16px}
+  .glass .more{display:block;margin:12px auto 0}
+  .chin{padding:22px 0}
+  .home{width:78px;height:78px;-webkit-border-radius:42px;border-radius:42px}
+  .home b{width:24px;height:24px;margin-top:22px;border-width:5px;-webkit-border-radius:10px;border-radius:10px}
+  .repo #packages{padding:52px 0}
+  .pkg .icon{margin-right:14px}
+  .pkg h3,.pkg p{margin-left:71px}
+}
+@media (max-width:374px){
+  .glass h1{font-size:46px}
+  .glass .lead{font-size:18px}
+}
