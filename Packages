@@ -109,68 +109,17 @@ Author: User
 Name: Serve file
 
 Package: com.throwback.app
-Version: 1.0
-Architecture: iphoneos-arm
-Maintainer: User
-Installed-Size: 84
-Depends: firmware (>= 4.0)
-Filename: debs/com.throwback.app_1.0_iphoneos-arm.deb
-Size: 9734
-MD5sum: f9568969b1b305dbe70c59b320b23b18
-SHA1: 3ab8a9cecbc61bbb574140954c9913bff9be043a
-SHA256: 1a6dc33d0f006c1e4dfb0c040bd6c0b6467267c99bb562843451a4e468b718a9
-Section: App_Releases
-Priority: optional
-Description: Standalone Thr0wback setup-screen app (UIWebView wrapper around the JailbreakMe-slider-based HTML).
-Author: User
-Name: Thr0wback
-
-Package: com.throwback.app
-Version: 1.2
-Architecture: iphoneos-arm
-Maintainer: User
-Installed-Size: 84
-Depends: firmware (>= 4.0)
-Filename: debs/com.throwback.app_1.2_iphoneos-arm.deb
-Size: 12438
-MD5sum: 23d314740bab2978b1d37efb930b0d27
-SHA1: 405bc7a185cae87f3053acde0c244d9ec2da3e2b
-SHA256: bdce9471ac9ed1fd68860102cd01f18a52393515168027c040bbc18d43b024da
-Section: App_Releases
-Priority: optional
-Description: Standalone Thr0wback setup-screen app (UIWebView wrapper around the JailbreakMe-slider-based HTML).
-Author: User
-Name: Thr0wback
-
-Package: com.throwback.app
-Version: 1.3
-Architecture: iphoneos-arm
-Maintainer: User
-Installed-Size: 84
-Depends: firmware (>= 4.0)
-Filename: debs/com.throwback.app_1.3_iphoneos-arm.deb
-Size: 12602
-MD5sum: 02e83da2688606da4f2a0ca973cf1a5e
-SHA1: c2f25e62c3787d78cd72be4f92526d6da303112f
-SHA256: aec835ba0cd2bca52e111a02edd8c58ef0f8c579a4d243f9e741eaea40ab80e0
-Section: App_Releases
-Priority: optional
-Description: Standalone Thr0wback setup-screen app (UIWebView wrapper around the JailbreakMe-slider-based HTML).
-Author: User
-Name: Thr0wback
-
-Package: com.throwback.app
-Version: 2.48
+Version: 2.49
 Architecture: iphoneos-arm
 Maintainer: User
 Installed-Size: 1884
 Depends: firmware (>= 4.0)
 Replaces: com.thr0wback.decryptrootfs (<< 0.1.80)
-Filename: debs/com.throwback.app_2.48_iphoneos-arm.deb
-Size: 638524
-MD5sum: 5bf7c536bb4cd923ae3c104b5e3bdc89
-SHA1: 28dc20c134c9f3564e08318a7ae72fe981b112fa
-SHA256: 9d91b7b2f74ce033b2af48f36cf86cb2eb485367f4cacfc0d43eb03f46eba871
+Filename: debs/com.throwback.app_2.49_iphoneos-arm.deb
+Size: 639858
+MD5sum: e3906c9f1f097812f9efdb024ea73598
+SHA1: a99967d74f0ea8b2271b1e895c42c0efb62997f4
+SHA256: 4cc77b8341bb718bdc555087e8d9180761484ef67b2f63d982d0a6c5c8fecd70
 Section: App_Releases
 Priority: optional
 Description: All in one: makes iOS 3's space, installs iOS 3 (from Apple), then slide to start it. Extras: the screen map, get iOS 3 ready, iOS 3's space, Delete iOS 3, and New operating system (installs iOS 3 in its own space, or iOS 2 in a folder; and slide to start it: a first try). An iOS picker by the slide (iOS 3 or iOS 2). Tools: send the report, phone info, disk and test log. Includes the iOS 3 and iOS 2 tools (ios3_boot, ios3_disk, ios2_disk, RootFS decrypt).
