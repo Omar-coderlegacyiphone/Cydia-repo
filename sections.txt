@@ -38,3 +38,5 @@ org.xbmc.xbmc-ios  Extras
 org.xbmc.kodi-ios  Extras
 ru.computershik.venetium  Extras
 local.perfoverlay  Tweaks
+com.yourepo.speedmx.localiapstore  Tweaks
+iosgods.com.iapcracker  Tweaks
