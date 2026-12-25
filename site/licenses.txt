@@ -1660,3 +1660,9 @@ iTunesStoreX 2.5-1
   and the version is 2.5-1 instead of 2.5. The tweak itself is unchanged.
 This uses the GNU General Public License, version 3, printed in full above.
 ========================================================================
+TLS Roots 1.0
+  The certificate list (roots.plist inside the .deb) is Mozilla's, from certifi 2026.11.20:
+  https://github.com/certifi/python-certifi
+  It is under the Mozilla Public License 2.0: https://mozilla.org/MPL/2.0/
+  Not made or checked by Mozilla. The certificates themselves are unchanged.
+========================================================================
