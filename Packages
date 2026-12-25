@@ -32,6 +32,26 @@ Description: Troll your speed, but jailbroken.
 Author: Lessica <82flex@gmail.com>
 Name: TrollSpeed JB
 
+Package: com.aoi.storefix
+Version: 1.0-6
+Architecture: iphoneos-arm
+Maintainer: aoi_satou
+Depends: firmware  (<= 6.1.6)
+Conflicts: com.aoi.storefix
+Filename: debs/com.aoi.storefix_1.0-6_iphoneos-arm.deb
+Size: 1274
+MD5sum: 2ff8ef76c4dd5af8b78e2f0406b98ec7
+SHA1: 831c742b49579ed450939e658dc87426ef4e7877
+SHA256: 8a094eb229141c08fc8342c39c8e9d0673409dc145513975a4472d532cb34cdf
+Section: fix_broken_apps
+Priority: optional
+Description: Fixed an issue where iOS 6 and earlier could not connect to the App Store. (Only the host file is rewritten. A restart may be required after installation.) If you applied the patch in the previous version, you may not be able to log in with your Apple ID, so we recommend initializing it.
+Tag: purpose::extension
+Author: aoi_satou
+Depiction: http://aoiblog.jp/repo/
+Dev: satou@aoiblog.jp
+Name: AppStoreFix
+
 Package: com.aronsz26.lockscreenrestore
 Version: 1.9.8
 Architecture: iphoneos-arm64
@@ -739,6 +759,40 @@ Priority: optional
 Description: Show time left to full charge on your lock screen
 Author: waruhachi
 Name: Jikan
+
+Package: net.nekokawa.storeetcfix
+Version: 0.0.8-8+debug
+Architecture: iphoneos-arm
+Maintainer: nekokawa
+Installed-Size: 132
+Depends: mobilesubstrate (>= 0.9.5000), firmware (<= 6.1.6)
+Filename: debs/net.nekokawa.storeetcfix_0.0.8-8_iphoneos-arm.deb
+Size: 14714
+MD5sum: 3c6f0e3edf4f1d68bd3c053fdf5d9934
+SHA1: 255ef2f0af89c6ea378bee4527943f2297dfbf65
+SHA256: 4bbb81dc2a1dfe9cf76930902ddb1662cc9f081064a8c16ea106d156d2f96a67
+Section: fix_broken_apps
+Priority: optional
+Description: Legacy iTunes Store patch Tweak
+Author: nekokawa
+Name: LegacyStorePatcher
+
+Package: net.nekokawa.storeloginfix
+Version: 0.0.4-1+debug
+Architecture: iphoneos-arm
+Maintainer: nekokawa
+Installed-Size: 124
+Depends: mobilesubstrate (>= 0.9.5000), firmware (<= 5.1.1)
+Filename: debs/net.nekokawa.storeloginfix_0.0.4-1_iphoneos-arm.deb
+Size: 8762
+MD5sum: 61b5d30f7efe2ef5f217723ee3cfdcc9
+SHA1: ba32d0f4cb3e3cf9be15a5aec97be34f15ad50aa
+SHA256: f71f89f7e372ff20d06b15d0fac5ade1fcfd55d1eac6c228d559408cc9d830d3
+Section: fix_broken_apps
+Priority: optional
+Description: Fix login the AppStore for iOS 5 and older
+Author: nekokawa
+Name: StoreLoginFix
 
 Package: org.scummvm.scummvm
 Version: 2.2.0-1
