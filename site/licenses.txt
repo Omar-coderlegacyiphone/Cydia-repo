@@ -1653,3 +1653,10 @@ Performance Overlay 0.1.12
 The .deb files here are the authors' own releases, unchanged.
 These use the GNU General Public License, version 3, printed in full above.
 ========================================================================
+iTunesStoreX 2.5-1
+  Source code: https://github.com/ObscureMosquito/iTunesStoreX
+  By Requis and Bag.xml. Changed here on 2026-12-25: the control file said
+  "firmware(<==7.9)", which can't be installed. It now says "firmware (<= 7.9)",
+  and the version is 2.5-1 instead of 2.5. The tweak itself is unchanged.
+This uses the GNU General Public License, version 3, printed in full above.
+========================================================================

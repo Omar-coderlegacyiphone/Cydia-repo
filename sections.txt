@@ -43,3 +43,4 @@ iosgods.com.iapcracker  Tweaks
 net.nekokawa.storeloginfix  fix broken apps
 net.nekokawa.storeetcfix  fix broken apps
 com.aoi.storefix  fix broken apps
+com.skyglow.itunesstorex  fix broken apps
