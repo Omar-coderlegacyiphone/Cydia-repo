@@ -148,25 +148,6 @@ Name: GitHub Legacy
 
 Package: com.ios4music.tempo
 Version: 1.7.4
-Architecture: iphoneos-arm
-Maintainer: georgewoodall82
-Installed-Size: 5648
-Depends: firmware (>= 4.0)
-Filename: debs/com.ios4music.tempo_1.7.4_iphoneos-arm.deb
-Size: 2550454
-MD5sum: d4188825571c626bb5b08c0b10da1ccd
-SHA1: b65af9c804815defc19433a299c95fb1fd67274e
-SHA256: 7162a702848e689bd61671a65ca1f813a5431427ad149ad9a20deeb47f3ea995
-Section: Extras
-Priority: optional
-Homepage: https://github.com/georgewoodall82/cadenza
-Description: Fast, beautiful, gapless music player for iPhone and iPod touch (iOS 4.2.1 - 17). MP3, AAC, ALAC, Opus, FLAC, with an equalizer.
-Author: georgewoodall82
-Icon: file:///Applications/Tempo.app/Icon@2x.png
-Name: Cadenza
-
-Package: com.ios4music.tempo
-Version: 1.7.4
 Architecture: iphoneos-arm64
 Maintainer: georgewoodall82
 Installed-Size: 2048
@@ -182,6 +163,25 @@ Homepage: https://github.com/georgewoodall82/cadenza
 Description: Fast, beautiful, gapless music player for iPhone and iPod touch (iOS 4.2.1 - 17). MP3, AAC, ALAC, Opus, FLAC, with an equalizer.
 Author: georgewoodall82
 Icon: file:///var/jb/Applications/Tempo.app/Icon@2x.png
+Name: Cadenza
+
+Package: com.ios4music.tempo
+Version: 1.7.4
+Architecture: iphoneos-arm
+Maintainer: georgewoodall82
+Installed-Size: 5648
+Depends: firmware (>= 4.0)
+Filename: debs/com.ios4music.tempo_1.7.4_iphoneos-arm.deb
+Size: 2550454
+MD5sum: d4188825571c626bb5b08c0b10da1ccd
+SHA1: b65af9c804815defc19433a299c95fb1fd67274e
+SHA256: 7162a702848e689bd61671a65ca1f813a5431427ad149ad9a20deeb47f3ea995
+Section: Extras
+Priority: optional
+Homepage: https://github.com/georgewoodall82/cadenza
+Description: Fast, beautiful, gapless music player for iPhone and iPod touch (iOS 4.2.1 - 17). MP3, AAC, ALAC, Opus, FLAC, with an equalizer.
+Author: georgewoodall82
+Icon: file:///Applications/Tempo.app/Icon@2x.png
 Name: Cadenza
 
 Package: com.itsallexb.defaultapps
@@ -605,15 +605,15 @@ Name: LocalIAPStore
 
 Package: com.yves.crescendo
 Version: 1.1.1
-Architecture: iphoneos-arm
+Architecture: iphoneos-arm64
 Maintainer: Yves <85767885+Yves000@users.noreply.github.com>
 Installed-Size: 672
 Depends: ellekit | mobilesubstrate (>= 0.9.5000), firmware (>= 16.0), preferenceloader
-Filename: debs/com.yves.crescendo_1.1.1_iphoneos-arm.deb
-Size: 118394
-MD5sum: 37af7938bb134360671a1118834654ae
-SHA1: ce3c2c288c9cedaac1d7f6ecc09d84191a83121a
-SHA256: c53094ed40e49af9361f83de6b500c5012556ff7bcaf61ca9dddb0066b1d70c5
+Filename: debs/com.yves.crescendo_1.1.1_iphoneos-arm64.deb
+Size: 118412
+MD5sum: 188c406dcb29b854903fb66f16b3112f
+SHA1: 50c0dc60b2c1fa222aaec366f1b718648c304695
+SHA256: 8a632f3266b6cb7215ed023ce2be19dfcdde81edd17e1c382029d291703792a4
 Section: Tweaks
 Priority: optional
 Homepage: https://github.com/Yves000/Crescendo
@@ -624,15 +624,15 @@ Name: Crescendo
 
 Package: com.yves.crescendo
 Version: 1.1.1
-Architecture: iphoneos-arm64
+Architecture: iphoneos-arm
 Maintainer: Yves <85767885+Yves000@users.noreply.github.com>
 Installed-Size: 672
 Depends: ellekit | mobilesubstrate (>= 0.9.5000), firmware (>= 16.0), preferenceloader
-Filename: debs/com.yves.crescendo_1.1.1_iphoneos-arm64.deb
-Size: 118412
-MD5sum: 188c406dcb29b854903fb66f16b3112f
-SHA1: 50c0dc60b2c1fa222aaec366f1b718648c304695
-SHA256: 8a632f3266b6cb7215ed023ce2be19dfcdde81edd17e1c382029d291703792a4
+Filename: debs/com.yves.crescendo_1.1.1_iphoneos-arm.deb
+Size: 118394
+MD5sum: 37af7938bb134360671a1118834654ae
+SHA1: ce3c2c288c9cedaac1d7f6ecc09d84191a83121a
+SHA256: c53094ed40e49af9361f83de6b500c5012556ff7bcaf61ca9dddb0066b1d70c5
 Section: Tweaks
 Priority: optional
 Homepage: https://github.com/Yves000/Crescendo
@@ -747,23 +747,6 @@ Name: Performance Overlay
 
 Package: moe.waru.jikan
 Version: 1.2.1
-Architecture: iphoneos-arm
-Maintainer: waruhachi
-Installed-Size: 2616
-Depends: firmware (>= 14.0), mobilesubstrate (>= 0.9.5000), preferenceloader
-Filename: debs/moe.waru.jikan_1.2.1_iphoneos-arm.deb
-Size: 395176
-MD5sum: 6f1e55c8b0266e4d1f4876ccca845724
-SHA1: b9cac4efa810d86ca83c61407c41b216f2ac4db4
-SHA256: 0e68252dd1ca390e03166d00ade884923162bc70a2924ed800bf3d86fdbbbf35
-Section: Tweaks
-Priority: optional
-Description: Show time left to full charge on your lock screen
-Author: waruhachi
-Name: Jikan
-
-Package: moe.waru.jikan
-Version: 1.2.1
 Architecture: iphoneos-arm64
 Maintainer: waruhachi
 Installed-Size: 2712
@@ -773,6 +756,23 @@ Size: 399200
 MD5sum: 97672741b786bb9bf44137df5b6f3b33
 SHA1: 0851ea0070f0864fb5709ed81e605d465b27bbf1
 SHA256: 383f78e258fb3eb9471184f603a7f6569156f095b391a6791f421966d8efb901
+Section: Tweaks
+Priority: optional
+Description: Show time left to full charge on your lock screen
+Author: waruhachi
+Name: Jikan
+
+Package: moe.waru.jikan
+Version: 1.2.1
+Architecture: iphoneos-arm
+Maintainer: waruhachi
+Installed-Size: 2616
+Depends: firmware (>= 14.0), mobilesubstrate (>= 0.9.5000), preferenceloader
+Filename: debs/moe.waru.jikan_1.2.1_iphoneos-arm.deb
+Size: 395176
+MD5sum: 6f1e55c8b0266e4d1f4876ccca845724
+SHA1: b9cac4efa810d86ca83c61407c41b216f2ac4db4
+SHA256: 0e68252dd1ca390e03166d00ade884923162bc70a2924ed800bf3d86fdbbbf35
 Section: Tweaks
 Priority: optional
 Description: Show time left to full charge on your lock screen
@@ -951,15 +951,15 @@ Name: Checkmate, Store!
 
 Package: xyz.skitty.sushi
 Version: 1.0.1
-Architecture: iphoneos-arm
+Architecture: iphoneos-arm64
 Maintainer: Skitty
 Installed-Size: 704
 Depends: mobilesubstrate, firmware (>= 13.0)
-Filename: debs/xyz.skitty.sushi_1.0.1_iphoneos-arm.deb
-Size: 119498
-MD5sum: 42c0707e0f6d4024a2404d6daff05838
-SHA1: 2a24d4d641a527fbb8db63c46a3073357e304488
-SHA256: 8d89416ec67c9cc75fac0fe2270f0dc5a572d2c2f0db668bed825a39c03f69f6
+Filename: debs/xyz.skitty.sushi_1.0.1_iphoneos-arm64.deb
+Size: 119406
+MD5sum: c028e8038d8af0abdb9ce2e86a7fcfef
+SHA1: 7f6265b7bb185028d2cb142cdae65017383b7ad7
+SHA256: 9b6b1be3c11ef3083a0350e0ebf180fc92513f85ff3187fbb01f9852bc1bfe14
 Section: Tweaks
 Priority: optional
 Description: Now playing banner with integrated media controls!
@@ -971,15 +971,15 @@ Sileodepiction: https://skitty.xyz/repo/depictions/xyz.skitty.sushi/sileo.json
 
 Package: xyz.skitty.sushi
 Version: 1.0.1
-Architecture: iphoneos-arm64
+Architecture: iphoneos-arm
 Maintainer: Skitty
 Installed-Size: 704
 Depends: mobilesubstrate, firmware (>= 13.0)
-Filename: debs/xyz.skitty.sushi_1.0.1_iphoneos-arm64.deb
-Size: 119406
-MD5sum: c028e8038d8af0abdb9ce2e86a7fcfef
-SHA1: 7f6265b7bb185028d2cb142cdae65017383b7ad7
-SHA256: 9b6b1be3c11ef3083a0350e0ebf180fc92513f85ff3187fbb01f9852bc1bfe14
+Filename: debs/xyz.skitty.sushi_1.0.1_iphoneos-arm.deb
+Size: 119498
+MD5sum: 42c0707e0f6d4024a2404d6daff05838
+SHA1: 2a24d4d641a527fbb8db63c46a3073357e304488
+SHA256: 8d89416ec67c9cc75fac0fe2270f0dc5a572d2c2f0db668bed825a39c03f69f6
 Section: Tweaks
 Priority: optional
 Description: Now playing banner with integrated media controls!
