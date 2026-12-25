@@ -27,7 +27,7 @@
 <!-- follows you down the page once the opening is gone (new browsers only) -->
 <div id="bar" aria-hidden="true"><div class="barin">
   <a class="barname" href="#top">Thr0wback</a>
-  <a class="btn tiny" data-get="com.throwback.app" href="debs/com.throwback.app_2.64_iphoneos-arm.deb">Get</a>
+  <a class="btn tiny" data-get="com.throwback.app" href="debs/com.throwback.app_2.65_iphoneos-arm.deb">Get</a>
   <a class="btn tiny line" href="index.html">All releases</a>
 </div></div>
 
@@ -42,8 +42,8 @@
       <h1>Rewind your iPhone 4.</h1>
     </div>
     <div class="buy">
-      <p>Free beta <span data-version="com.throwback.app">2.64</span><br>For a jailbroken iPhone 4 on iOS 4.1</p>
-      <a class="btn" data-get="com.throwback.app" href="debs/com.throwback.app_2.64_iphoneos-arm.deb">Get</a>
+      <p>Free beta <span data-version="com.throwback.app">2.65</span><br>For a jailbroken iPhone 4 on iOS 4.1</p>
+      <a class="btn" data-get="com.throwback.app" href="debs/com.throwback.app_2.65_iphoneos-arm.deb">Get</a>
     </div>
   </div>
 </div>
@@ -164,7 +164,7 @@
           <li>The screen still flashes black sometimes in iOS 3. A bit less since 2.60. Being worked on.</li>
           <li>Choosing a Wi-Fi network in iOS 3's Settings: the list is empty. Choose it in iOS 4.</li>
           <li>Apps don't open in iOS 2.</li>
-          <li>iOS 1. It does not start yet. 2.64 only tests if its programs can run.</li>
+          <li>iOS 1. It does not start yet. 2.65 only tests if its programs can run.</li>
           <li>Phone calls and mobile data are off in iOS 3 and iOS 2, on purpose.</li>
           <li>The graphics chip isn't used. The main chip draws the screen, so it's slower than iOS 4.</li>
         </ul>
@@ -190,6 +190,7 @@
   <div class="wrap">
     <h2>What's new.</h2>
     <dl class="news">
+      <dt>2.65</dt><dd>iOS 1's loader now starts our small test program, and loads iOS 1's first libraries. Then it ran out of room, because it spread each library over 128 MB. This update puts each library at its own address, side by side. iOS 1 does not start yet.</dd>
       <dt>2.64</dt><dd>iOS 1's loader now runs on the iPhone 4, but it didn't know the iPhone 4's chip and stopped. This update writes the right chip in iOS 1's programs, and gives their signatures to iOS 4. The test also tries more of iOS 1. iOS 1 does not start yet.</dd>
       <dt>2.63</dt><dd>Two more fixes for the iOS 1 test: its folder now has the devices a program needs to start, and iOS 1's loader (the part that starts its programs) is changed so an iPhone 4 can read it. iOS 1 does not start yet.</dd>
       <dt>2.62</dt><dd>A fix for the iOS 1 test: its programs could not get any memory, so all of them stopped. The report now also shows where an iOS 1 program stops. iOS 1 does not start yet.</dd>
