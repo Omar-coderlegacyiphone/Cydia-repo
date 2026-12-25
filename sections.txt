@@ -40,3 +40,6 @@ ru.computershik.venetium  Extras
 local.perfoverlay  Tweaks
 com.yourepo.speedmx.localiapstore  Tweaks
 iosgods.com.iapcracker  Tweaks
+net.nekokawa.storeloginfix  fix broken apps
+net.nekokawa.storeetcfix  fix broken apps
+com.aoi.storefix  fix broken apps
