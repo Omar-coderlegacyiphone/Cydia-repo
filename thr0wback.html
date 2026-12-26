@@ -27,7 +27,7 @@
 <!-- follows you down the page once the opening is gone (new browsers only) -->
 <div id="bar" aria-hidden="true"><div class="barin">
   <a class="barname" href="#top">Thr0wback</a>
-  <a class="btn tiny" data-get="com.throwback.app" href="debs/com.throwback.app_2.74_iphoneos-arm.deb">Get</a>
+  <a class="btn tiny" data-get="com.throwback.app" href="debs/com.throwback.app_2.75_iphoneos-arm.deb">Get</a>
   <a class="btn tiny line" href="index.html">All releases</a>
 </div></div>
 
@@ -42,8 +42,8 @@
       <h1>Rewind your iPhone 4.</h1>
     </div>
     <div class="buy">
-      <p>Free beta <span data-version="com.throwback.app">2.74</span><br>For a jailbroken iPhone 4 on iOS 4.1</p>
-      <a class="btn" data-get="com.throwback.app" href="debs/com.throwback.app_2.74_iphoneos-arm.deb">Get</a>
+      <p>Free beta <span data-version="com.throwback.app">2.75</span><br>For a jailbroken iPhone 4 on iOS 4.1</p>
+      <a class="btn" data-get="com.throwback.app" href="debs/com.throwback.app_2.75_iphoneos-arm.deb">Get</a>
     </div>
   </div>
 </div>
@@ -78,9 +78,9 @@
 <div id="how" class="dark center">
   <div class="wrap">
     <h2 class="huge">iOS 4 never leaves.</h2>
-    <p class="say" id="say">Thr0wback starts iOS 3 on top of the iOS 4.1 you already have. The kernel and launchd keep running underneath, and iOS 3 lives in a space of its own. The bootchain and the baseband stay exactly as they are.</p>
+    <p class="say" id="say">Thr0wback starts iOS 3 on top of the iOS 4.1 you already have. The kernel and launchd keep running underneath, and iOS 3 lives in a folder. The bootchain and the baseband stay exactly as they are.</p>
     <div class="facts">
-      <div><b>1 GB</b><span>of space for iOS 3</span></div>
+      <div><b>1.5 GB</b><span>free to install iOS 3</span></div>
       <div><b>30 to 60 min</b><span>to install, on Wi-Fi</span></div>
       <div><b>10 seconds</b><span>to go back to iOS 4</span></div>
       <div class="clear"></div>
@@ -110,9 +110,9 @@
       </div></div></div>
       <div id="pills">
         <div class="opt open" data-pose="slide"><button type="button" aria-expanded="true">Slide to start</button><p>Drag the slider on the phone. iOS 3 starts, just like in the app. Press Home to go back.</p></div>
-        <div class="opt" data-pose="home"><button type="button" aria-expanded="false">Home screen</button><p>iOS 3.1.3 runs its own home screen and apps, in its own space.</p></div>
+        <div class="opt" data-pose="home"><button type="button" aria-expanded="false">Home screen</button><p>iOS 3.1.3 runs its own home screen and apps, in a folder.</p></div>
         <div class="opt" data-pose="pick"><button type="button" aria-expanded="false">iOS picker</button><p>Choose which iOS the slider starts: iOS 3, or iOS 2 while it's in progress.</p></div>
-        <div class="opt" data-pose="extras"><button type="button" aria-expanded="false">Extras</button><p>Change how much space iOS 3 has, delete it, or send a report when something goes wrong.</p></div>
+        <div class="opt" data-pose="extras"><button type="button" aria-expanded="false">Extras</button><p>Install or delete an old iOS, or send a report when something goes wrong.</p></div>
         <div class="opt" data-pose="back"><button type="button" aria-expanded="false">Going back</button><p>Hold Power, on the top edge, together with Home for 10 seconds. The phone restarts into iOS 4.</p></div>
       </div>
       <div id="colors"><button type="button" data-c="black" aria-pressed="true"><i></i>Black</button><button type="button" data-c="white" aria-pressed="false"><i class="w"></i>White</button></div>
@@ -133,8 +133,8 @@
       <tbody>
         <tr><th scope="row">Status</th><td>Home screen, apps and Wi-Fi</td><td>Home screen only, still in progress</td></tr>
         <tr><th scope="row">Download</th><td>291 MB</td><td>246 MB</td></tr>
-        <tr><th scope="row">Space needed</th><td>1 GB</td><td>1.5 GB</td></tr>
-        <tr><th scope="row">Where it lives</th><td>In its own space</td><td>In a folder</td></tr>
+        <tr><th scope="row">Space needed</th><td>1.5 GB</td><td>1.5 GB</td></tr>
+        <tr><th scope="row">Where it lives</th><td>In a folder</td><td>In a folder</td></tr>
       </tbody>
     </table>
     <p class="small">Installing iOS 3 takes about 30 to 60 minutes. Use Wi-Fi and keep the charger in.</p>
@@ -164,7 +164,7 @@
           <li>The screen still flashes black sometimes in iOS 3. A bit less since 2.60. Being worked on.</li>
           <li>Choosing a Wi-Fi network in iOS 3's Settings: the list is empty. Choose it in iOS 4.</li>
           <li>Apps don't open in iOS 2.</li>
-          <li>iOS 1. Its lock screen shows up on the iPhone 4! Touch doesn't work yet.</li>
+          <li>iOS 1. Its lock screen shows up on the iPhone 4! The slider moves with your finger now, but it can get stuck, and its home screen doesn't show.</li>
           <li>Phone calls and mobile data are off in iOS 3 and iOS 2, on purpose.</li>
           <li>The graphics chip isn't used. The main chip draws the screen, so it's slower than iOS 4.</li>
         </ul>
@@ -190,7 +190,8 @@
   <div class="wrap">
     <h2>What's new.</h2>
     <dl class="news">
-      <dt>2.74</dt><dd>iOS 1 no longer goes back to iOS 4 after 3 minutes. To leave it, hold Power and Home for 10 seconds. The first try at touch and the Home button in iOS 1: iOS 4 reads your finger and tells iOS 1. The picture is updated faster. Touch is not tested on the phone yet.</dd>
+      <dt>2.75</dt><dd>iOS 3 can live in a folder, like iOS 2. New installs go there, so they need no partition and no restart. Already have iOS 3? Extras, New operating system, iOS 3, Move to a folder: it is copied and every file is checked, and the old one stays as a spare. Not tested on the phone yet.</dd>
+      <dt>2.74</dt><dd>iOS 1 no longer goes back to iOS 4 after 3 minutes. To leave it, hold Power and Home for 10 seconds. The first try at touch and the Home button in iOS 1: iOS 4 reads your finger and tells iOS 1. The picture is updated faster. Seen on an iPhone 4: the slider follows your finger. It can still get stuck.</dd>
       <dt>2.73</dt><dd>With 2.72, iOS 1's home screen program ran for the full 3 minutes on the iPhone 4 and never crashed. But it can't find a screen to draw on. In 2.73 iOS 1 draws its picture into a file, and iOS 4 puts that on the screen. Three dots come first, then iOS 1's own lock screen, with the Earth and slide to unlock. Seen working on an iPhone 4. No touch yet.</dd>
       <dt>2.72</dt><dd>Cydia now shows a Restart SpringBoard button when it's done installing. Before, it restarted by itself.</dd>
       <dt>2.71</dt><dd>We found why iOS 1's home screen program crashes: it writes small pieces of code into normal memory and runs them. The first iPhone allowed that, iOS 4 doesn't. 2.71 lets iOS 1's programs do it. Not tested on the phone yet, and still no home screen.</dd>
