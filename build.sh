@@ -14,6 +14,8 @@ for dir in src/*/; do
   rm -f debs/${id}_*.deb
   dpkg-deb -Zgzip --root-owner-group -b "$tmp" "debs/${id}_${ver}_${arch}.deb" >/dev/null; rm -rf "$tmp"
 done
+# Thr0wback's releases page: every version, the new one too (the index is still made if this fails)
+python3 releases.py || echo "releases.html not updated"
 # Add any package missing from sections.txt, using the section from its .deb
 touch sections.txt
 for deb in debs/*.deb; do
