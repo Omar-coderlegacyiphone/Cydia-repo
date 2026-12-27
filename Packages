@@ -535,6 +535,22 @@ Description: Adds the certificates modern secure websites need, with no profile 
 Author: Omar
 Name: TLS Roots
 
+Package: com.thr0wback.tubeback
+Version: 1.0
+Architecture: iphoneos-arm
+Maintainer: Omar
+Depends: mobilesubstrate, firmware (>= 4.0), firmware (<< 5.0)
+Filename: debs/com.thr0wback.tubeback_1.0_iphoneos-arm.deb
+Size: 16646
+MD5sum: 925058d3b7859d73bdcdc6c4e39310ae
+SHA1: c97fea876735c1685ba31e3e12185bfb438366e6
+SHA256: a0e6372aa6e1a51ba47d7b60b77e95abdff424883fe7a6545250feebcb4e8773
+Section: fix_broken_apps
+Priority: optional
+Description: For iOS 4's own YouTube app: it asks a TubeRepair server for videos, because Google turned the old one off. Beta, not tested on every iPhone. The free server is made by kevinf100. Your Google password is never sent to it. You can type another server in Settings, TubeBack.
+Author: Omar
+Name: TubeBack
+
 Package: com.throwback.app
 Version: 1.0
 Architecture: iphoneos-arm
