@@ -390,5 +390,9 @@
  "2.82": {
   "date": "2026-12-27",
   "note": "Pick any iPhone version from 1.0 to 3.1.3 (18 of them): Extras, New operating system. There's one iOS 1, one iOS 2 and one iOS 3 at a time. Only 1.0, 2.2.1 and 3.1.3 have been started on a phone so far. The other 15 are new and may not work yet."
+ },
+ "2.83": {
+  "date": "2026-12-27",
+  "note": "For iOS 2.1, which stopped before it started: its loader doesn't know the iPhone 4's chip, so Thr0wback now writes the right chip in iOS 2's own programs, in its folder only. The first start takes a minute or two longer. Not tried on a phone yet. Send report now also says why a start stopped."
  }
 }
