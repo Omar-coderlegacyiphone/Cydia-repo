@@ -382,5 +382,9 @@
  "2.80": {
   "date": "2026-12-26",
   "note": "iOS 1: we found why it got stuck with things in the wrong places. When a window closed (after the slide, or Cancel), or when you pressed the Home button, our drawing helper crashed iOS 1's home screen program. Both are fixed, and it should stop less often to look for a computer. Not tested on the phone yet."
+ },
+ "2.81": {
+  "date": "2026-12-27",
+  "note": "iOS 1: when the screen turned off and on again, it stayed frozen, because it waited for an answer that never comes. Now it doesn't wait: the power button turns the screen off, and Power or Home brings it back. The phone also stays awake while iOS 1 runs. Not tested on the phone yet."
  }
 }
