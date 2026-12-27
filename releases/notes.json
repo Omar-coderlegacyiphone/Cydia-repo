@@ -398,5 +398,9 @@
  "2.84": {
   "date": "2026-12-27",
   "note": "Each version keeps its own folder. A new one doesn't delete the old one any more: it stays, with its settings and apps, and you can change back without a download (Extras, New operating system). Each one takes space until you delete it. New, not tried on a phone yet."
+ },
+ "2.85": {
+  "date": "2026-12-27",
+  "note": "For iOS 2.1: on a phone it started 14 of its own programs, then the iPhone restarted. Now iOS 2 can't restart the iPhone by itself while it starts, and Send report says which program stopped and where. iOS 2.1 doesn't show its home screen yet."
  }
 }
