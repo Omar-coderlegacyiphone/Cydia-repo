@@ -406,5 +406,9 @@
  "2.86": {
   "date": "2026-12-28",
   "note": "For iOS 2.1: the report showed two things that went wrong. iOS 2.1 made copies of its first program, and they got no memory and stopped. And our own tool stopped after 8 seconds. Both have a fix now, but it hasn't been tried on a phone yet. iOS 2.1 still doesn't show its home screen."
+ },
+ "2.87": {
+  "date": "2026-12-28",
+  "note": "A second device: the iPod touch 4 can try it now. It has the iPhone 4's chip and screen, but only half its memory. Old iOS is told it runs on a phone it knows, and it only goes in a folder. This is a first test: nobody has started it on an iPod touch 4 yet. It needs a jailbreak and iOS 4.1. If you try it, use Send report."
  }
 }
