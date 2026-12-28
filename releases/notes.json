@@ -438,5 +438,9 @@
  "2.94": {
   "date": "2026-12-28",
   "note": "Leave Fewer flashes off in this version. It's a test, off at first, and it didn't work: tried on a phone, iOS 3's screen stays black and the picture only blinks on 2 times a second. With it off, iOS 3 is redrawn the usual way."
+ },
+ "2.95": {
+  "date": "2026-12-28",
+  "note": "2.94's report shows that something else redraws iOS 3's screen too, about 45 times a second. Fewer flashes (a test, off at first) now looks for which program it is: it lets iOS 3's programs sleep for 4 seconds, one at a time, so something can stop for a moment. If it's the Phone app, that sleeps 2 minutes more. The usual 55 redraws a second are back. The screen can still flash. Not tried on a phone yet."
  }
 }
