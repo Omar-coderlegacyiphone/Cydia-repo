@@ -434,5 +434,9 @@
  "2.93": {
   "date": "2026-12-28",
   "note": "2.92's test still flashed: 34 times in 21 seconds. So Fewer flashes (a test, off at first) works in a new way: iOS 3's screen is redrawn on the screen's own clock. Not tried on a phone yet: it could flash less, or more."
+ },
+ "2.94": {
+  "date": "2026-12-28",
+  "note": "2.93's test didn't help. Two videos show that the flashes come by count: one for every 30 to 48 redraws. So Fewer flashes (a test, off at first) now redraws iOS 3's screen only 2 times a second. Not tried on a phone yet: it could flash less, or more."
  }
 }
