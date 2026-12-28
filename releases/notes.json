@@ -410,5 +410,9 @@
  "2.87": {
   "date": "2026-12-28",
   "note": "A second device: the iPod touch 4 can try it now. It has the iPhone 4's chip and screen, but only half its memory. Old iOS is told it runs on a phone it knows, and it only goes in a folder. This is a first test: nobody has started it on an iPod touch 4 yet. It needs a jailbreak and iOS 4.1. If you try it, use Send report."
+ },
+ "2.88": {
+  "date": "2026-12-28",
+  "note": "A shared folder. Put a file in /var/mobile/Media/Shared in iOS 4, start iOS 3, and open the new app Shared: it's there. It works the other way too, and deleting a file deletes it in both. Texts, pictures, web pages, PDFs and sounds are made to open in it. For iOS 3 only. New, and not tried on a phone yet."
  }
 }
