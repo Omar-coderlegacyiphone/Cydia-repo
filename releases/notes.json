@@ -414,5 +414,9 @@
  "2.88": {
   "date": "2026-12-28",
   "note": "A shared folder. Put a file in /var/mobile/Media/Shared in iOS 4, start iOS 3, and open the new app Shared: it's there. It works the other way too, and deleting a file deletes it in both. Texts, pictures, web pages, PDFs and sounds are made to open in it. For iOS 3 only. New, and not tried on a phone yet."
+ },
+ "2.89": {
+  "date": "2026-12-28",
+  "note": "Styles: New, OG (how 1.0 looked), Aero, Aqua, Retro and Hacker. And a Settings page in Extras: the style, the slide text, the start timer, a question before starting, iOS's own top bar, and animations on or off. New, and not tried on a phone yet."
  }
 }
