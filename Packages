@@ -603,20 +603,20 @@ Author: User
 Name: Thr0wback
 
 Package: com.throwback.app
-Version: 2.89
+Version: 2.90
 Architecture: iphoneos-arm
 Maintainer: User
-Installed-Size: 3436
+Installed-Size: 3440
 Depends: firmware (>= 4.0)
 Replaces: com.thr0wback.decryptrootfs (<< 0.1.80)
-Filename: debs/com.throwback.app_2.89_iphoneos-arm.deb
-Size: 1378112
-MD5sum: e159bc79800175180acf2ebec2138289
-SHA1: 6f74dec5998363ed6f711cb163afef7bc9c8d591
-SHA256: 3f52617f566663e7980e614f772fee5417f5551c5ff8ce5b39bdbd2919c52a55
+Filename: debs/com.throwback.app_2.90_iphoneos-arm.deb
+Size: 1379208
+MD5sum: 9a0e0d050b9ba82ea284c07c87728665
+SHA1: db25d576fcb3e648cd60b523acd1ba3b0e400786
+SHA256: d1ef623e4dc7fa9ec2452cdc1ff1eb38e96857b8a02fef839252b994424717be
 Section: App_Releases
 Priority: optional
-Description: Run iOS 3, iOS 2 and iOS 1 (beta) on an iPhone 4 with iOS 4.1. The iPod touch 4 is a first test. Pick one, then slide to start it. Each one is downloaded from Apple and lives in a folder. Extras: install or delete an old iOS, and send a report. Hold Power + Home for 10 seconds to go back to iOS 4.
+Description: Run iOS 3, iOS 2 and iOS 1 (beta) on an iPhone 4 with iOS 4.1. The iPod touch 4 is a first test. Pick one, then slide to start it. Each one is downloaded from Apple and lives in a folder. Extras: install or delete an old iOS, and send a report. Hold Power + Home for 10 seconds to go back to iOS 4. Warning: the screen of the old iOS can flash. Not for people who get seizures from flashing lights.
 Author: User
 Name: Thr0wback Beta
 

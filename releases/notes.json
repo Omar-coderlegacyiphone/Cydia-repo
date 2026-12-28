@@ -418,5 +418,9 @@
  "2.89": {
   "date": "2026-12-28",
   "note": "Styles: New, OG (how 1.0 looked), Aero, Aqua, Retro and Hacker. And a Settings page in Extras: the style, the slide text, the start timer, a question before starting, iOS's own top bar, and animations on or off. New, and not tried on a phone yet."
+ },
+ "2.90": {
+  "date": "2026-12-28",
+  "note": "A warning before the first start, because the old iOS's screen can flash. And Calm screen (on; Extras, Settings): the old iOS starts with a weaker light, to make a flash weaker. This doesn't fix the flashing. Not tried on a phone yet."
  }
 }
