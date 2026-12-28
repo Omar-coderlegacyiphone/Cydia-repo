@@ -437,6 +437,6 @@
  },
  "2.94": {
   "date": "2026-12-28",
-  "note": "2.93's test didn't help. Two videos show that the flashes come by count: one for every 30 to 48 redraws. So Fewer flashes (a test, off at first) now redraws iOS 3's screen only 2 times a second. Not tried on a phone yet: it could flash less, or more."
+  "note": "Leave Fewer flashes off in this version. It's a test, off at first, and it didn't work: tried on a phone, iOS 3's screen stays black and the picture only blinks on 2 times a second. With it off, iOS 3 is redrawn the usual way."
  }
 }
