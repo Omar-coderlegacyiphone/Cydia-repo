@@ -442,5 +442,9 @@
  "2.95": {
   "date": "2026-12-28",
   "note": "2.94's report shows that something else redraws iOS 3's screen too, about 45 times a second. Fewer flashes (a test, off at first) now looks for which program it is: it lets iOS 3's programs sleep for 4 seconds, one at a time, so something can stop for a moment. If it's the Phone app, that sleeps 2 minutes more. The usual 55 redraws a second are back. The screen can still flash. Not tried on a phone yet."
+ },
+ "2.96": {
+  "date": "2026-12-28",
+  "note": "2.95 still flashed, but its report shows it isn't the Phone app or 5 other programs. Only our redrawer and SpringBoard (the home screen) have the screen open. So Fewer flashes (a test, off at first) now checks SpringBoard first, then its parts, one at a time: iOS 3 can stand still for 3 seconds, a few times. If it finds the part that does it, that part sleeps 2 minutes more. The screen can still flash. Not tried on a phone yet."
  }
 }
