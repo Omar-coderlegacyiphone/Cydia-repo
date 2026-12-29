@@ -450,5 +450,9 @@
  "2.97": {
   "date": "2026-12-28",
   "note": "2.96's test, tried on a phone, found where the black pictures come from: the main part of SpringBoard (the home screen). When it sleeps, they stop. iOS 3's own animations and our drawing helper both run in there. So Fewer flashes (a test, off at first) now changes one thing in it at a time, and keeps the change that stops them. iOS 3 can stand still for 3 seconds, twice. The screen can still flash. Not tried on a phone yet."
+ },
+ "2.98": {
+  "date": "2026-12-29",
+  "note": "New: a first test of a real iPod's software (2004, black and white), in a folder like the old iOS versions. The phone gets it from Apple (3 MB). Then it tests two things while iOS 4 stays on: can that kind of code run straight on this phone, and how far does the iPod start? After that the slide can start it. It may show nothing at all. Extras, New operating system, iPod. Not tried on a phone yet."
  }
 }
