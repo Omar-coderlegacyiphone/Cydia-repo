@@ -454,5 +454,9 @@
  "2.98": {
   "date": "2026-12-29",
   "note": "New: a first test of a real iPod's software (2004, black and white), in a folder like the old iOS versions. The phone gets it from Apple (3 MB). Then it tests two things while iOS 4 stays on: can that kind of code run straight on this phone, and how far does the iPod start? After that the slide can start it. It may show nothing at all. Extras, New operating system, iPod. Not tried on a phone yet."
+ },
+ "2.99": {
+  "date": "2026-12-29",
+  "note": "The iPod test is new inside: its code now runs on the iPhone's own chip, if iOS 4 lets it. Only the parts an iPhone doesn't have (click wheel, its screen, its disk) are still pretend. If it's not allowed, or it crashes, the old way with a pretend chip takes over by itself. The test in Extras tries both, 20 seconds each. It works in tests on a computer, not tried on a phone yet."
  }
 }
