@@ -462,5 +462,9 @@
  "2.99.1": {
   "date": "2026-12-29",
   "note": "The iPod test ran on an iPhone 4 for the first time. The click wheel shows, but the iPod's screen stays empty: its software starts, then asks for a restart. The way on the iPhone's own chip stopped at once, that should be fixed. The iPod now keeps its power and clock settings when it restarts. And the test tries a few ways and writes down why it restarts. Not tried on a phone yet."
+ },
+ "3.0": {
+  "date": "2026-12-29",
+  "note": "A real iPod's menu on an iPhone 4! Apple's own 2004 iPod software started and shows its first menu, Language. Its code runs on the iPhone's own chip. It asked for a restart when it started, now it just goes on. The click wheel didn't move the menu yet: this version should fix that. It looks for the right wire by itself while you turn, and the test in Extras turns the wheel too. The wheel isn't tried on a phone yet."
  }
 }
