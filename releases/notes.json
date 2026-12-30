@@ -469,6 +469,6 @@
  },
  "3.0.1": {
   "date": "2026-12-30",
-  "note": "For the iPod's click wheel. On a phone, the iPod heard the wheel but ignored it: its software never switched the wheel on. The iPod's test (Extras, New operating system, about 3 minutes) now looks for the step that skips it and tries the other way. If the menu moves, it keeps that for the next start. Not tried on a phone yet."
+  "note": "For the iPod's click wheel. On a phone, the iPod heard the wheel but ignored it: its software never switched the wheel on. The iPod's test (Extras, New operating system, about 3 minutes) now looks for the step that skips it and tries the other way. If the menu moves, it keeps that for the next start. It worked: the wheel moves the menus, and Brick can be played on an iPhone 4."
  }
 }
