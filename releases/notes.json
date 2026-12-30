@@ -478,5 +478,9 @@
  "3.0.3": {
   "date": "2026-12-30",
   "note": "A Buzz & sound test in Tools, for the iPod: short buzzes, and clicks from the speaker or the earphones. It runs while iOS 4 runs. Not tried on a phone yet."
+ },
+ "3.0.4": {
+  "date": "2026-12-30",
+  "note": "The Buzz & sound test stopped after its first line. Now each of its 5 tests runs on its own: if one breaks, the others still run, and it says which one broke. Not tried on a phone yet."
  }
 }
