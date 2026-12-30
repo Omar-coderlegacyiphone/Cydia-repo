@@ -490,5 +490,9 @@
  "3.0.6": {
   "date": "2026-12-30",
   "note": "The iPod buzzes and clicks. On a phone, the 3.0.5 test gave short buzzes (the long buzz, cut off short) and iOS 4's keyboard click. Now the iPod uses them: press a button, a short buzz; let go, another; a quick tap, one buzz. The iPod's own click plays as a sound, on the earphones when they are in. For this, iOS 4's sound program stays on while the iPod runs (nothing in it is changed). Not tried on a phone yet."
+ },
+ "3.0.7": {
+  "date": "2026-12-30",
+  "note": "A shorter buzz in the iPod (3.0.6's felt too long on a phone), cut off by its own timer. A new setting, Settings, iPod buzz: Buttons, Swipe only (little buzzes when you turn the wheel), Both, or Off. And when you hold Home, the iPod turns itself off first (it holds Play), so it can save its settings, like the language. Then it goes back to iOS 4. Not tried on a phone yet."
  }
 }
