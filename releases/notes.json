@@ -466,5 +466,9 @@
  "3.0": {
   "date": "2026-12-29",
   "note": "A real iPod's menu on an iPhone 4! Apple's own 2004 iPod software started and shows its first menu, Language. Its code runs on the iPhone's own chip. It asked for a restart when it started, now it just goes on. The click wheel didn't move the menu yet: this version should fix that. It looks for the right wire by itself while you turn, and the test in Extras turns the wheel too. The wheel isn't tried on a phone yet."
+ },
+ "3.0.1": {
+  "date": "2026-12-30",
+  "note": "For the iPod's click wheel. On a phone, the iPod heard the wheel but ignored it: its software never switched the wheel on. The iPod's test in Tools (about 3 minutes) now looks for the step that skips it and tries the other way. If the menu moves, it keeps that for the next start. Not tried on a phone yet."
  }
 }

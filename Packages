@@ -603,17 +603,17 @@ Author: User
 Name: Thr0wback
 
 Package: com.throwback.app
-Version: 3.0
+Version: 3.0.1
 Architecture: iphoneos-arm
 Maintainer: User
 Installed-Size: 3800
 Depends: firmware (>= 4.0)
 Replaces: com.thr0wback.decryptrootfs (<< 0.1.80)
-Filename: debs/com.throwback.app_3.0_iphoneos-arm.deb
-Size: 1570778
-MD5sum: 9e56d2a4606816692ff036dce4d82362
-SHA1: 3735cc1dfd8380cbb6dc272446e8c3f35e709468
-SHA256: 6ae78c2996a4171e75208e67f0c2d56c0292a57293a4b0e92ad36f2fa812d896
+Filename: debs/com.throwback.app_3.0.1_iphoneos-arm.deb
+Size: 1579836
+MD5sum: c8ed8d9963f2cb5db2d939285177bb54
+SHA1: b742ed23b49bbe8857594c23ad12cdaf05036396
+SHA256: 4f4b6bd1d41681a847f849eab59c346464fb2014fbc4e645e373ec4ae94265fc
 Section: App_Releases
 Priority: optional
 Description: Run iOS 3, iOS 2 and iOS 1 (beta) on an iPhone 4 with iOS 4.1. The iPod touch 4 is a first test. Pick one, then slide to start it. A real iPod's software is a first test too. Each one is downloaded from Apple and lives in a folder. Extras: install or delete an old iOS, and send a report. Hold Power + Home for 10 seconds to go back to iOS 4. Warning: the screen of the old iOS can flash. Not for people who get seizures from flashing lights.
