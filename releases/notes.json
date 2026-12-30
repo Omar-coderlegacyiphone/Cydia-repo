@@ -482,5 +482,9 @@
  "3.0.4": {
   "date": "2026-12-30",
   "note": "The Buzz & sound test stopped after its first line. Now each of its 5 tests runs on its own: if one breaks, the others still run, and it says which one broke. Not tried on a phone yet."
+ },
+ "3.0.5": {
+  "date": "2026-12-30",
+  "note": "A bigger Buzz & sound test. On a phone, 3.0.4 gave the long buzz only: no short buzzes and no clicks. Now it tries other ways: the long buzz cut off short, the buzzer's switch two more ways, a look at the buzzer's driver, loud beeps, iOS 4's own keyboard click, and 3 clicks from the app itself. It also says if the side switch is on silent, and the volume. Not tried on a phone yet."
  }
 }
