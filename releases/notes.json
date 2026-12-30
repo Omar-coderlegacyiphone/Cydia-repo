@@ -470,5 +470,9 @@
  "3.0.1": {
   "date": "2026-12-30",
   "note": "For the iPod's click wheel. On a phone, the iPod heard the wheel but ignored it: its software never switched the wheel on. The iPod's test (Extras, New operating system, about 3 minutes) now looks for the step that skips it and tries the other way. If the menu moves, it keeps that for the next start. It worked: the wheel moves the menus, and Brick can be played on an iPhone 4."
+ },
+ "3.0.2": {
+  "date": "2026-12-30",
+  "note": "The iPod's click wheel is built in now: no test needed before the first start. The iPod isn't told anymore that a charger is in. If it doesn't start without one, it tries again with one by itself. When the iPod switches itself off, a tap switches it on again. Not tried on a phone yet."
  }
 }
