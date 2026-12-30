@@ -494,5 +494,9 @@
  "3.0.7": {
   "date": "2026-12-30",
   "note": "A shorter buzz in the iPod (3.0.6's felt too long on a phone), cut off by its own timer. A new setting, Settings, iPod buzz: Buttons, Swipe only (little buzzes when you turn the wheel), Both, or Off. And when you hold Home, the iPod turns itself off first (it holds Play), so it can save its settings, like the language. Then it goes back to iOS 4. Not tried on a phone yet."
+ },
+ "3.0.8": {
+  "date": "2026-12-30",
+  "note": "New: a first test of Linux! A real Linux (6.8) with a text screen and a keyboard on the glass. It has ls, vi, top, the Lua language, and a small game: type snake. It runs in a pretend computer, a program on iOS 4, so the iPhone's own kernel and how the phone starts aren't changed. It comes with Thr0wback: no download. Install it in Extras, New operating system, Linux. It makes a 32 MB disk for your files and starts Linux once as a test. Back to iOS 4: type poweroff, or hold Home for 3 seconds. No internet in it yet. Not tried on a phone yet."
  }
 }
