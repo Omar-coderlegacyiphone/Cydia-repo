@@ -510,5 +510,9 @@
  "3.0.11": {
   "date": "2026-12-31",
   "note": "A better report for iOS 1. With 3.0.10 the slider opened the emergency number screen on the iPhone 4, but the numbers didn't show up and Cancel froze iOS 1. The report left out the part that says where iOS 1 waits. Now that part comes first, and it says how long each touch takes. This isn't the fix yet: it's for finding it."
+ },
+ "3.0.12": {
+  "date": "2026-12-31",
+  "note": "iOS 1: a fix for the emergency number screen. The new report showed two things. After Power and Home, iOS 1 froze for 10 seconds, because it waited for Bluetooth, and that's off in our iOS 1. Now it gets its answer at once. And our helper told iOS 1 about your finger with the wrong word, one from newer iOS versions. That's probably why the numbers and Cancel didn't listen. Now it uses iOS 1's own words. Also, a slider that stays at the right end goes back by itself. Not tested on the phone yet. Please don't press the call button there, and don't type a real emergency number."
  }
 }
