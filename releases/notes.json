@@ -502,5 +502,9 @@
  "3.0.9": {
   "date": "2026-12-31",
   "note": "New: Linux gets a desktop! Windows and a mouse, like on a PC. Hold the phone on its side, with Home on the right. Slide a finger to move the arrow, tap to click, hold for the right button, and tap, then slide to drag. In it: Files, a Terminal, Notes, Paint, a Calculator, Blocks, Mines, Snake, Eyes, and a page that shows how busy it is. The keyboard comes when you need it. To start it: tap the button left of Extras, pick Linux desktop, then slide. The text Linux is still there, the same as before. Back to iOS 4: hold Home for 3 seconds, or use the power button in the bar. Not tried on a phone yet."
+ },
+ "3.0.10": {
+  "date": "2026-12-31",
+  "note": "iOS 1: fixes for its slider, which could get stuck. If iOS 1 misses that your finger went up, the next touch lets go of the slider. Touches from before a restart aren't played again. One stop while you touch doesn't turn touch off any more. iOS 1 should hear that you're there, so its screen doesn't go off while you slide. If iOS 1 stops, the three dots come back, not its old picture. Not tried on a phone yet."
  }
 }
