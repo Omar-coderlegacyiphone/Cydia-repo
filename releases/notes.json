@@ -513,6 +513,6 @@
  },
  "3.0.12": {
   "date": "2026-12-31",
-  "note": "iOS 1: a fix for the emergency number screen. The new report showed two things. After Power and Home, iOS 1 froze for 10 seconds, because it waited for Bluetooth, and that's off in our iOS 1. Now it gets its answer at once. And our helper told iOS 1 about your finger with the wrong word, one from newer iOS versions. That's probably why the numbers and Cancel didn't listen. Now it uses iOS 1's own words. Also, a slider that stays at the right end goes back by itself. Not tested on the phone yet. Please don't press the call button there, and don't type a real emergency number."
+  "note": "iOS 1: a fix for the emergency number screen. The new report showed two things. After Power and Home, iOS 1 froze for 10 seconds, because it waited for Bluetooth, and that's off in our iOS 1. Now it gets its answer at once. And our helper told iOS 1 about your finger with the wrong word, one from newer iOS versions. That's probably why the numbers and Cancel didn't listen. Now it uses iOS 1's own words. Also, a slider that stays at the right end goes back by itself. Seen on the iPhone 4: the freeze is gone and Cancel works, but the numbers still don't show up. Please don't press the call button there, and don't type a real emergency number."
  }
 }
